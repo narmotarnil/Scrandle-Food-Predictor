@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Margherita pizza",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/GTRB57RXQAAuCcs.webp",
+        "percentage": "66.79%"
+    },
+    {
+        "round": 1,
+        "caption": "Meatballs and pasta",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FQY5busX0AUAy86.webp",
+        "percentage": "72.07%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dog and a pint",
+        "price_text": "CZE \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FRl_2ZNWUAA_B9b.webp",
+        "percentage": "63.11%"
+    },
+    {
+        "round": 2,
+        "caption": "Pigs in blankets",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Ge1_icuWYAAIXzi.webp",
+        "percentage": "42.31%"
+    },
+    {
+        "round": 3,
+        "caption": "Salt beef bagel",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FN5vKcCXIAg7pJM.webp",
+        "percentage": "31.51%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheesy chips",
+        "price_text": "IRL \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/GsxJHLrX0AARFkB.webp",
+        "percentage": "6.51%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/Fp_gOMJX0AAf32c.webp",
+        "percentage": "6.4%"
+    },
+    {
+        "round": 4,
+        "caption": "Prime and a hot dog",
+        "price_text": "ENG \u2022 \u00a311.20",
+        "image_url": "https://scrandle.com/media/o/FjZn-CSWQBAUXsB.webp",
+        "percentage": "40.8%"
+    },
+    {
+        "round": 5,
+        "caption": "Sausage in lompe",
+        "price_text": "NOR \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/GW8uOsHXYAE3OHI.webp",
+        "percentage": "31.48%"
+    },
+    {
+        "round": 5,
+        "caption": "Nothing",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKx9YKeWYAY9Ho5.webp",
+        "percentage": "26.42%"
+    },
+    {
+        "round": 6,
+        "caption": "Hotdog",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GYlBy9uWYAEdLDt.webp",
+        "percentage": "39.76%"
+    },
+    {
+        "round": 6,
+        "caption": "Chocolate donut",
+        "price_text": "MEX \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Fx4jJOMWYAEHAQM.webp",
+        "percentage": "54.75%"
+    },
+    {
+        "round": 7,
+        "caption": "Octopus sandwich",
+        "price_text": "ITA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GlJMxEjXEAAxqCy_8LrXjwl.webp",
+        "percentage": "41.83%"
+    },
+    {
+        "round": 7,
+        "caption": "Japanese Scran",
+        "price_text": "JPN \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GtKH9CDbMAIXzgX.webp",
+        "percentage": "61.79%"
+    },
+    {
+        "round": 8,
+        "caption": "Sausages, chips and curry sauce",
+        "price_text": "WAL \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GlNr1KpWUAA4bZx.webp",
+        "percentage": "59.62%"
+    },
+    {
+        "round": 8,
+        "caption": "Beef pie",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FE42QUVXsAoUAXf.webp",
+        "percentage": "15.33%"
+    },
+    {
+        "round": 9,
+        "caption": "Bratwurst",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GuCJC7dWEAACmiI.webp",
+        "percentage": "64.83%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken curry and rice",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FGfqazpXoAEug-r.webp",
+        "percentage": "70.31%"
+    },
+    {
+        "round": 10,
+        "caption": "Poutine",
+        "price_text": "CAN \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/GzUosQ0XUAAPVwB.webp",
+        "percentage": "89.38%"
+    },
+    {
+        "round": 10,
+        "caption": "German doner kebab",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GgN8pJ5WEAArWnV.webp",
+        "percentage": "80.76%"
+    }
+]

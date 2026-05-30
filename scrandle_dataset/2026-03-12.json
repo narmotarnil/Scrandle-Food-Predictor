@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Chicken curry and chips",
+        "price_text": "IRL \u2022 \u00a36.20",
+        "image_url": "https://scrandle.com/media/o/FRrOv90WUAMSzTR.webp",
+        "percentage": "33.24%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash and gravy",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Gk9hf2cWUAAnRtD.webp",
+        "percentage": "41.55%"
+    },
+    {
+        "round": 2,
+        "caption": "Steak pie",
+        "price_text": "SCO \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GifEGkdXMAAnO1l.webp",
+        "percentage": "9.06%"
+    },
+    {
+        "round": 2,
+        "caption": "Sausage and bread",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GQhgGyCXAAIrY9K.webp",
+        "percentage": "15.41%"
+    },
+    {
+        "round": 3,
+        "caption": "Ice cream sandwich",
+        "price_text": "IDN \u2022 \u00a30.50",
+        "image_url": "https://scrandle.com/media/o/GYzVi6wWIAUWRPz.webp",
+        "percentage": "35.21%"
+    },
+    {
+        "round": 3,
+        "caption": "Ice cream sandwich",
+        "price_text": "IDN \u2022 \u00a30.50",
+        "image_url": "https://scrandle.com/media/o/GvmUh-gWwAA65Fk.webp",
+        "percentage": "29.31%"
+    },
+    {
+        "round": 4,
+        "caption": "Monterey Jack cheese burger",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FD6ytzgWUAY3sAK.webp",
+        "percentage": "67.3%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "USA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FdVuojCWQAM6m4O.webp",
+        "percentage": "46.77%"
+    },
+    {
+        "round": 5,
+        "caption": "Nacho sharer",
+        "price_text": "ENG \u2022 \u00a320.00",
+        "image_url": "https://scrandle.com/media/o/FzEH4wrX0AAZB-h.webp",
+        "percentage": "34.8%"
+    },
+    {
+        "round": 5,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FspEsMRXsAESWhZ.webp",
+        "percentage": "10.7%"
+    },
+    {
+        "round": 6,
+        "caption": "Two slices of pizza",
+        "price_text": "ITA \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/FOEyk_tWQAUQDCZ.webp",
+        "percentage": "53%"
+    },
+    {
+        "round": 6,
+        "caption": "Foot long hot dog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/F72LPMKWIAAMb6R.webp",
+        "percentage": "80.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Pie in a doughnut",
+        "price_text": "SCO \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FaCRaeiXkAIn2Jp.webp",
+        "percentage": "39.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Turkey schnitzel",
+        "price_text": "GER \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/F3Lt0kTXwAA__s_.webp",
+        "percentage": "86.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Pie and mash",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/F4JDiWea0AAGpTB.webp",
+        "percentage": "42.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Hot dog",
+        "price_text": "NED \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F9dppGpXsAAe5oU.webp",
+        "percentage": "18.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken wrap with loaded fries",
+        "price_text": "ENG \u2022 \u00a36.95",
+        "image_url": "https://scrandle.com/media/o/F5hTG4RWQAAFBv1.webp",
+        "percentage": "90%"
+    },
+    {
+        "round": 9,
+        "caption": "Double cheeseburger jumbo hot dog",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FuZWnxSX0AA7ULC.webp",
+        "percentage": "79%"
+    },
+    {
+        "round": 10,
+        "caption": "Pollo a la Brasa",
+        "price_text": "USA \u2022 \u00a314.50",
+        "image_url": "https://scrandle.com/media/o/FWXFJN2WYAQDcKT.webp",
+        "percentage": "72.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheesy bacon fries",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FSBt_9_XwAAC1-S.webp",
+        "percentage": "92.6%"
+    }
+]

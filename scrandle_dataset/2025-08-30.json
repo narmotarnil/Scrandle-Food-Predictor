@@ -1,0 +1,128 @@
+[
+    {
+        "round": 1,
+        "caption": "Sausages, mash and gravy",
+        "price_text": "AUS \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FoHXFKnWAAAXXMS.webp",
+        "percentage": "83.6%"
+    },
+    {
+        "round": 1,
+        "caption": "O-nuts",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FO23uRTX0Ac1dZV.webp",
+        "percentage": "58.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Choripan",
+        "price_text": "ARG \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/GASASI_XMAI9ztc.webp",
+        "percentage": "88.2%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheese dog",
+        "price_text": "NIR \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FiRgFI4XEAQBglT.webp",
+        "percentage": "21.2%"
+    },
+    {
+        "round": 3,
+        "caption": "Double bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/FNbGJZlXoAQld1f.webp",
+        "percentage": "89.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Steak sandwich",
+        "price_text": "ENG \u2022 \u00a327.00",
+        "image_url": "https://scrandle.com/media/o/GESObpLWgAAKbQN.webp",
+        "percentage": "45.5%"
+    },
+    {
+        "round": 4,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FNldmM3WYAA99qE.webp",
+        "percentage": "40.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "NED \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F9dppGpXsAAe5oU.webp",
+        "percentage": "18.6%"
+    },
+    {
+        "round": 5,
+        "caption": "Sausage and rice cake skewer",
+        "price_text": "KOR \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/F3il7xxXAAANNZB.webp",
+        "percentage": "65%"
+    },
+    {
+        "round": 5,
+        "caption": "Double bacon beef burger",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/Fg0wuwUWIAA6FoH.webp",
+        "percentage": "85.6%"
+    },
+    {
+        "round": 6,
+        "caption": "Short rib poutine",
+        "price_text": "CAN \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GU5YL5nW4AA-Zg6.webp",
+        "percentage": "88.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Pulled pork and doner crunch wraps",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FLGMsoRXEAcEFZe.webp",
+        "percentage": "80.6%"
+    },
+    {
+        "round": 8,
+        "caption": "Pulled pork nachos",
+        "price_text": "USA \u2022 \u00a38.30",
+        "image_url": "https://scrandle.com/media/o/FoZPDbsXwAEy6p-.webp",
+        "percentage": "38.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Horseradish and red onion on bread",
+        "price_text": "CZE \u2022 \u00a31.40",
+        "image_url": "https://scrandle.com/media/o/Fn0qXKnXoA8w9A4.webp",
+        "percentage": "40.6%"
+    },
+    {
+        "round": 9,
+        "caption": "BBQ bacon loaded fries",
+        "price_text": "ENG \u2022 \u00a34.95",
+        "image_url": "https://scrandle.com/media/o/Feo-JgTXoAYtYo6.webp",
+        "percentage": "85%"
+    },
+    {
+        "round": 9,
+        "caption": "Cannolli",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/F2ZMlkaXMAUnB97.webp",
+        "percentage": "81.5%"
+    },
+    {
+        "round": 10,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/FNl1iJvXwAMxM1s.webp",
+        "percentage": "19.8%"
+    },
+    {
+        "round": 10,
+        "caption": "Roast potatoes and beef gravy",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/F7c37Y4XIAAhLYn.webp",
+        "percentage": "84.3%"
+    }
+]

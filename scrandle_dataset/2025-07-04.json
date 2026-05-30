@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "The Bahama Mama",
+        "price_text": "USA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/F2uorikXYAA4z1A.webp",
+        "percentage": "27.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Cheeseburger",
+        "price_text": "USA \u2022 \u00a310.50",
+        "image_url": "https://scrandle.com/media/o/F2TEaLAW8AA34-S.webp",
+        "percentage": "17.7%"
+    },
+    {
+        "round": 2,
+        "caption": "22oz beer boot",
+        "price_text": "USA \u2022 \u00a38.30",
+        "image_url": "https://scrandle.com/media/o/Fq-3SqdX0AE-pg7.webp",
+        "percentage": "38.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Sonoran hot dog",
+        "price_text": "USA \u2022 \u00a36.80",
+        "image_url": "https://scrandle.com/media/o/FNR8saiXwAEfOhA.webp",
+        "percentage": "26.3%"
+    },
+    {
+        "round": 3,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/FNl1iJvXwAMxM1s.webp",
+        "percentage": "19.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Pulled pork sandwich",
+        "price_text": "USA \u2022 \u00a39.20",
+        "image_url": "https://scrandle.com/media/o/Fp7GO22WYAEORa9.webp",
+        "percentage": "10.4%"
+    },
+    {
+        "round": 4,
+        "caption": "Two pork belly sandwiches",
+        "price_text": "USA \u2022 \u00a342.50",
+        "image_url": "https://scrandle.com/media/o/GH8ws_vXAAAVo0c.webp",
+        "percentage": "32.8%"
+    },
+    {
+        "round": 4,
+        "caption": "Sicilian pizza slice",
+        "price_text": "USA \u2022 \u00a310.20",
+        "image_url": "https://scrandle.com/media/o/F29FfzsXsAAHXw1.webp",
+        "percentage": "5.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Mystery scran",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKNio4-WYAEp20t.webp",
+        "percentage": "8.4%"
+    },
+    {
+        "round": 5,
+        "caption": "Pulled pork nachos",
+        "price_text": "USA \u2022 \u00a38.30",
+        "image_url": "https://scrandle.com/media/o/FoZPDbsXwAEy6p-.webp",
+        "percentage": "38.3%"
+    },
+    {
+        "round": 6,
+        "caption": "Hot dog, loaded fries and a beer",
+        "price_text": "USA \u2022 \u00a332.50",
+        "image_url": "https://scrandle.com/media/o/FsvWc9tWwAE-hX_.webp",
+        "percentage": "10.9%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza and beer",
+        "price_text": "USA \u2022 \u00a318.00",
+        "image_url": "https://scrandle.com/media/o/F6AmfI4XEAA3l8n.webp",
+        "percentage": "21.9%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicago style hot dog",
+        "price_text": "USA \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/F2euz8qbQAMyaif.webp",
+        "percentage": "16.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Bacon on a stick",
+        "price_text": "USA \u2022 \u00a35.30",
+        "image_url": "https://scrandle.com/media/o/FNwz1d2XoAUbeMx.webp",
+        "percentage": "30.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Beef kafta",
+        "price_text": "USA \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FLLHrWdXsAAKxxS.webp",
+        "percentage": "17.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Purple Philly cheesesteak",
+        "price_text": "USA \u2022 \u00a312.20",
+        "image_url": "https://scrandle.com/media/o/F6QWqWxW4AA2Lxn.webp",
+        "percentage": "13%"
+    },
+    {
+        "round": 9,
+        "caption": "Pulled pork sandwich",
+        "price_text": "USA \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FSFjb0MWUAIVFoy.webp",
+        "percentage": "20.7%"
+    },
+    {
+        "round": 9,
+        "caption": "Sonoran hot dog",
+        "price_text": "USA \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/F3DNoDyXkAEV3G0.webp",
+        "percentage": "32.4%"
+    },
+    {
+        "round": 10,
+        "caption": "Garlic fries and cheese pizza",
+        "price_text": "USA \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/FLUYMpBX0AIBUIw.webp",
+        "percentage": "32.7%"
+    },
+    {
+        "round": 10,
+        "caption": "The Skyrosa",
+        "price_text": "USA \u2022 \u00a39.50",
+        "image_url": "https://scrandle.com/media/o/F2ZpbdqX0AA3hJD.webp",
+        "percentage": "37.2%"
+    }
+]

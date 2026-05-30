@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Pepperoni pizza",
+        "price_text": "ENG \u2022 \u00a39.50",
+        "image_url": "https://scrandle.com/media/o/GneFCptXYAAu0Cw.webp",
+        "percentage": "50.26%"
+    },
+    {
+        "round": 1,
+        "caption": "Korean BBQ chicken waffle cone",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GKFDvHqXwAAalFb.webp",
+        "percentage": "70.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Sausage",
+        "price_text": "GER \u2022 \u00a33.30",
+        "image_url": "https://scrandle.com/media/o/GnPJFyTWMAEZ_c2.webp",
+        "percentage": "50.8%"
+    },
+    {
+        "round": 2,
+        "caption": "Pie in a doughnut",
+        "price_text": "SCO \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FaCRaeiXkAIn2Jp.webp",
+        "percentage": "39.3%"
+    },
+    {
+        "round": 3,
+        "caption": "Currywurst and fries",
+        "price_text": "GER \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GQHzc6eXUAAYbzP.webp",
+        "percentage": "79.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheese dog",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GZdgZMIXQAAG8aj.webp",
+        "percentage": "30.2%"
+    },
+    {
+        "round": 4,
+        "caption": "Kick off combo box",
+        "price_text": "ENG \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/GjsNurWXAAALv7y.webp",
+        "percentage": "90.9%"
+    },
+    {
+        "round": 4,
+        "caption": "Pie, mash and gravy",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FMDkXhXXsAEfUWi.webp",
+        "percentage": "66.6%"
+    },
+    {
+        "round": 5,
+        "caption": "Bocadillo con bacon y queso",
+        "price_text": "ESP \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/GykUvNzX0AAjjTq.webp",
+        "percentage": "79.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Pork bap",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FLvd1kPXIAkKcYn.webp",
+        "percentage": "74.8%"
+    },
+    {
+        "round": 6,
+        "caption": "Kuro Burger",
+        "price_text": "UAE \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FKskV4tXEAIY9JM.webp",
+        "percentage": "50.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Churros with Nutella",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FqZa82sWcAMW-t-.webp",
+        "percentage": "79.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicharrones M\u00e9ndez",
+        "price_text": "MEX \u2022 \u00a34.60",
+        "image_url": "https://scrandle.com/media/o/F2j6mwUXQAAJZrc.webp",
+        "percentage": "90.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Munchie Box",
+        "price_text": "SCO \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FNWhFJHXoAE59Bx.webp",
+        "percentage": "82.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Fischbr\u00f6tchen",
+        "price_text": "GER \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F7m4PJRWcAASTzt.webp",
+        "percentage": "27.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Purple Philly cheesesteak",
+        "price_text": "USA \u2022 \u00a312.20",
+        "image_url": "https://scrandle.com/media/o/F6QWqWxW4AA2Lxn.webp",
+        "percentage": "13%"
+    },
+    {
+        "round": 9,
+        "caption": "Kiwi and sausage pizza",
+        "price_text": "JPN \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Fq3pMt9XgAAeBuo.webp",
+        "percentage": "34.8%"
+    },
+    {
+        "round": 9,
+        "caption": "Korean fried chicken",
+        "price_text": "USA \u2022 \u00a329.00",
+        "image_url": "https://scrandle.com/media/o/FwhubCxWIAEARKm.webp",
+        "percentage": "46.8%"
+    },
+    {
+        "round": 10,
+        "caption": "Coeur de Canard",
+        "price_text": "FRA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FqeH5B4WAAYH_14.webp",
+        "percentage": "52.2%"
+    }
+]

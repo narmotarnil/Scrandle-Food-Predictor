@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Cheeseburger and cheesy chips",
+        "price_text": "FRA \u2022 \u00a318.00",
+        "image_url": "https://scrandle.com/media/o/FLtPmfgXIAEnWVz.webp",
+        "percentage": "32.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Sweet chili and lime shredded chicken flatbread",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/F7b0sDsXIAA5f_1.webp",
+        "percentage": "92.3%"
+    },
+    {
+        "round": 2,
+        "caption": "Sri Lankan food platter",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FR2_o7PXwAIkq09.webp",
+        "percentage": "93.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Double bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FgUkWWeXkAUTRxW.webp",
+        "percentage": "88.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Christmas chips",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FjJlUMOWYAIqPan.webp",
+        "percentage": "86.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Scotch egg",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FZfcjNzWAAAasQJ.webp",
+        "percentage": "73.2%"
+    },
+    {
+        "round": 4,
+        "caption": "Fully loaded fries",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GY_VHRMWMAARcta.webp",
+        "percentage": "76.45%"
+    },
+    {
+        "round": 4,
+        "caption": "Chicken curry chip butty",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GfBTV6tXIAAWFJe.webp",
+        "percentage": "52.46%"
+    },
+    {
+        "round": 5,
+        "caption": "Pork, chips, stuffing and gravy",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FQZ1N-bWUAQS8ef.webp",
+        "percentage": "76.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken and bacon pizza",
+        "price_text": "ENG \u2022 \u00a34.99",
+        "image_url": "https://scrandle.com/media/o/Fu96u3QXsAEkJnP.webp",
+        "percentage": "83.7%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza as ordered by Lionel Messi",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G2cKsByWIAADecY.webp",
+        "percentage": "26.15%"
+    },
+    {
+        "round": 6,
+        "caption": "Sausages, chips and curry sauce",
+        "price_text": "WAL \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GlNr1KpWUAA4bZx.webp",
+        "percentage": "64.34%"
+    },
+    {
+        "round": 7,
+        "caption": "Bacon and egg roll",
+        "price_text": "AUS \u2022 \u00a33.30",
+        "image_url": "https://scrandle.com/media/o/Fwt37CjWAAE3XPU.webp",
+        "percentage": "76.9%"
+    },
+    {
+        "round": 7,
+        "caption": "Chips, cheese and curry sauce",
+        "price_text": "ENG \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FL42iDdXoA0Fpac.webp",
+        "percentage": "50.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Popcorn chicken katsu",
+        "price_text": "ENG \u2022 \u00a39.50",
+        "image_url": "https://scrandle.com/media/o/GJ7FrghWgAEbh5e.webp",
+        "percentage": "74%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheese panini",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/F2x4LyFXwAAVRLS.webp",
+        "percentage": "19.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheesy brisket chips",
+        "price_text": "ENG \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/G0AGc3vWUAAM9WH.webp",
+        "percentage": "82.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Lychee and blueberry ice lolly",
+        "price_text": "QAT \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FilZYoVWAAQ8lW5.webp",
+        "percentage": "55.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Meatzza Pizza Fries",
+        "price_text": "USA \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/GluAFAUXEAAA1ZJ.webp",
+        "percentage": "48.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Sausages, chips and curry sauce in a cob",
+        "price_text": "WAL \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FKS5t4MWYAcW7hS.webp",
+        "percentage": "73.6%"
+    }
+]

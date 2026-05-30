@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Steak and ale pie",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/Fo3K6XuXwAUuk8U.webp",
+        "percentage": "79.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Pepperoni pizza",
+        "price_text": "USA \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/Fv4nydxWwAEcK-p.webp",
+        "percentage": "72.1%"
+    },
+    {
+        "round": 2,
+        "caption": "Ultimate Burger with chips",
+        "price_text": "ENG \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/FOiMRWGX0AMnNsI.webp",
+        "percentage": "91%"
+    },
+    {
+        "round": 2,
+        "caption": "Salt and pepper chicken",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GW-DmtnXgAAQ5WT.webp",
+        "percentage": "93.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Pulled pork and beef brisket roll",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FLZj6twXIAIgqy8.webp",
+        "percentage": "82.3%"
+    },
+    {
+        "round": 3,
+        "caption": "Hot dog",
+        "price_text": "NED \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F9dppGpXsAAe5oU.webp",
+        "percentage": "18.6%"
+    },
+    {
+        "round": 4,
+        "caption": "Spicy chicken flatbread",
+        "price_text": "NED \u2022 \u00a39.90",
+        "image_url": "https://scrandle.com/media/o/Fx3Hl5vX0AIPY8g.webp",
+        "percentage": "91.5%"
+    },
+    {
+        "round": 4,
+        "caption": "Sausage",
+        "price_text": "BEL \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FfmMPyCXkAEmo0d.webp",
+        "percentage": "83.4%"
+    },
+    {
+        "round": 5,
+        "caption": "Currywurst",
+        "price_text": "GER \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/GPVDZ4ZWcAEgS9L.webp",
+        "percentage": "89.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Shawarma",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FN1L3UdWUAAhfTZ.webp",
+        "percentage": "29%"
+    },
+    {
+        "round": 6,
+        "caption": "Pork ramen",
+        "price_text": "JPN \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/Fccf4s6WAAA8s1f.webp",
+        "percentage": "72.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Pulled pork sandwich",
+        "price_text": "BRA \u2022 \u00a33.60",
+        "image_url": "https://scrandle.com/media/o/F10SFicXoAUsHMb.webp",
+        "percentage": "87.7%"
+    },
+    {
+        "round": 7,
+        "caption": "Pizza",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GG4gi94WcAAxlay.webp",
+        "percentage": "80.8%"
+    },
+    {
+        "round": 7,
+        "caption": "The Bulpit Beast",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FuVWANqWcAIax2j.webp",
+        "percentage": "96.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Churros with Nutella",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FqZa82sWcAMW-t-.webp",
+        "percentage": "79.6%"
+    },
+    {
+        "round": 8,
+        "caption": "Garlic fries and cheese pizza",
+        "price_text": "USA \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/FLUYMpBX0AIBUIw.webp",
+        "percentage": "32.7%"
+    },
+    {
+        "round": 9,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FXOKAS3WAAEzulc.webp",
+        "percentage": "12.4%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FLpAgyVXIAYAFSp.webp",
+        "percentage": "87.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Curry in a cup",
+        "price_text": "ENG \u2022 \u00a37.65",
+        "image_url": "https://scrandle.com/media/o/FmnbTcqXEAI5TzC.webp",
+        "percentage": "76.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Soy and honey beef brisket size 7 sandwich",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/Fonslb4WIAECjYv.webp",
+        "percentage": "91.4%"
+    }
+]

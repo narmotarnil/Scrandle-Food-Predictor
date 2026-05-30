@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Schinkenfleckerlauflauf",
+        "price_text": "AUT \u2022 \u00a34.35",
+        "image_url": "https://scrandle.com/media/o/132ff1bbb1931ec325626bd86075dbfa.webp",
+        "percentage": "49.23%"
+    },
+    {
+        "round": 1,
+        "caption": "H\u00fchnergeschnetzeltes",
+        "price_text": "AUT \u2022 \u00a34.35",
+        "image_url": "https://scrandle.com/media/o/ae974075501d9b539cc3e84bcba3cfc3.webp",
+        "percentage": "50.77%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicken pizza",
+        "price_text": "USA \u2022 \u00a313.00",
+        "image_url": "https://scrandle.com/media/o/30600f905300a1819cbceda9b0e09fee.webp",
+        "percentage": "19.93%"
+    },
+    {
+        "round": 2,
+        "caption": "Pizza dog",
+        "price_text": "NED \u2022 \u00a34.35",
+        "image_url": "https://scrandle.com/media/o/89ff6cd1a21b0743ab5fc11ae10d5845.webp",
+        "percentage": "80.07%"
+    },
+    {
+        "round": 3,
+        "caption": "Burger Banjir\u300cFlooded Burger\u300d",
+        "price_text": "MAS \u2022 \u00a31.85",
+        "image_url": "https://scrandle.com/media/o/4790277a4f65ffeb5d83dc769cd4fac2.webp",
+        "percentage": "53.64%"
+    },
+    {
+        "round": 3,
+        "caption": "Kebab pizza",
+        "price_text": "SWE \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/34db773fb9531ac59c069f4eb472e37e.webp",
+        "percentage": "46.36%"
+    },
+    {
+        "round": 4,
+        "caption": "Weetabix 'n' jam",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/7733ec32a0b8e78f3fbc6be6c213a2e0.webp",
+        "percentage": "74.78%"
+    },
+    {
+        "round": 4,
+        "caption": "Sausage and vegan cheese sandwich",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/88e14de01fc1cbc9adbf6a4c9b2cd493.webp",
+        "percentage": "25.22%"
+    },
+    {
+        "round": 5,
+        "caption": "Angus beef cheeseburger",
+        "price_text": "USA \u2022 \u00a35.95",
+        "image_url": "https://scrandle.com/media/o/112a91d7fb076425517e547972985976.webp",
+        "percentage": "80.99%"
+    },
+    {
+        "round": 5,
+        "caption": "Ham sandwich",
+        "price_text": "ENG \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/6e791bf59595ac9a366e20de9a82ee79.webp",
+        "percentage": "19.01%"
+    },
+    {
+        "round": 6,
+        "caption": "Sweet Potato Fry Hot dog",
+        "price_text": "\u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/76ff4d7e9593180693aca4d002829c68.webp",
+        "percentage": "32.13%"
+    },
+    {
+        "round": 6,
+        "caption": "\"sandwich\"",
+        "price_text": "ISL \u2022 \u00a31.20",
+        "image_url": "https://scrandle.com/media/o/a479ceda9ed9e27789031b1f745784ab.webp",
+        "percentage": "67.87%"
+    },
+    {
+        "round": 7,
+        "caption": "Halal Snack Pack",
+        "price_text": "AUS \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/cdbe4e00822f46d6e05e1ba29c466fa0.webp",
+        "percentage": "42.68%"
+    },
+    {
+        "round": 7,
+        "caption": "Roti chicken curry",
+        "price_text": "SUR \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/b421929ae26b3b0a4ec955ba5aecadb3.webp",
+        "percentage": "57.32%"
+    },
+    {
+        "round": 8,
+        "caption": "Really easy dinner",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/063f78c787ecd5bfb00aff54cb78e532.webp",
+        "percentage": "31.88%"
+    },
+    {
+        "round": 8,
+        "caption": "Macaroni and cheese",
+        "price_text": "CAN \u2022 \u00a35.45",
+        "image_url": "https://scrandle.com/media/o/10d6d9cdbdba6a63e75a0d2c76583413.webp",
+        "percentage": "68.12%"
+    },
+    {
+        "round": 9,
+        "caption": "K\u00e4seleberk\u00e4sesemmel",
+        "price_text": "AUT \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/71ee46142b07968c008f313250c218e7.webp",
+        "percentage": "76.54%"
+    },
+    {
+        "round": 9,
+        "caption": "Messed-up sandwich",
+        "price_text": "\u2022 \u00a38.65",
+        "image_url": "https://scrandle.com/media/o/1211019b3e16d672ffb3e5719d2e6a9d.webp",
+        "percentage": "23.46%"
+    },
+    {
+        "round": 10,
+        "caption": "Charcuterie board",
+        "price_text": "EST \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/3069321fb53ad46b4687a8d86356d347.webp",
+        "percentage": "23.02%"
+    },
+    {
+        "round": 10,
+        "caption": "Tasting menu",
+        "price_text": "CAN \u2022 \u00a34.40",
+        "image_url": "https://scrandle.com/media/o/6d1163bd28c7c3342365d41691e020e1.webp",
+        "percentage": "76.98%"
+    }
+]

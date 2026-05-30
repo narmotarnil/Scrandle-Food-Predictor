@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Sausage",
+        "price_text": "GER \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GAAPqwhXkAAUnAw.webp",
+        "percentage": "14.6%"
+    },
+    {
+        "round": 1,
+        "caption": "Vegan curry sausage",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FraREefXsAEN3n2.webp",
+        "percentage": "37.1%"
+    },
+    {
+        "round": 2,
+        "caption": "Four beef baozi",
+        "price_text": "CHN \u2022 \u00a31.45",
+        "image_url": "https://scrandle.com/media/o/FuOUPuAWAAIw9Il.webp",
+        "percentage": "87.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Singapore Hainanese chicken rice",
+        "price_text": "CHN \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/F224YQAWEAAADug.webp",
+        "percentage": "93.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Dumplings",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FpWxCBHWIAER8uf.webp",
+        "percentage": "13.6%"
+    },
+    {
+        "round": 3,
+        "caption": "Maultaschen (Swabian dumplings)",
+        "price_text": "GER \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/FsSywvEXgAIqfJV.webp",
+        "percentage": "16.9%"
+    },
+    {
+        "round": 4,
+        "caption": "Vegan Oriental Dream Bowl",
+        "price_text": "GER \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FohbYSfWIAAPYXW.webp",
+        "percentage": "84.6%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "GER \u2022 \u00a34.85",
+        "image_url": "https://scrandle.com/media/o/Fod4HK1WcAEFCaq.webp",
+        "percentage": "60.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Glass noodles",
+        "price_text": "GER \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/FW6lBpWWYAAAA1n.webp",
+        "percentage": "39%"
+    },
+    {
+        "round": 5,
+        "caption": "Lentils with soy pea cream",
+        "price_text": "GER \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/FvTGijPXoAAdMLE.webp",
+        "percentage": "27.7%"
+    },
+    {
+        "round": 6,
+        "caption": "Jumbo laugen hot dog bonanza",
+        "price_text": "GER \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/FoMWgZ1XkAEeDLO.webp",
+        "percentage": "71.6%"
+    },
+    {
+        "round": 6,
+        "caption": "Vegan curry sausage",
+        "price_text": "GER \u2022 \u00a34.80",
+        "image_url": "https://scrandle.com/media/o/F3kZiYcX0AIBA8x.webp",
+        "percentage": "73%"
+    },
+    {
+        "round": 7,
+        "caption": "Kitsune udon",
+        "price_text": "JPN \u2022 \u00a31.05",
+        "image_url": "https://scrandle.com/media/o/FpHIuHBWcAIBSRO.webp",
+        "percentage": "93.2%"
+    },
+    {
+        "round": 7,
+        "caption": "Chikuwa-ten soba",
+        "price_text": "JPN \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/Fr0euYgWIAAZoNl.webp",
+        "percentage": "90.5%"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza speciale",
+        "price_text": "GER \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FrbuOMCWAAEYYTO.webp",
+        "percentage": "83%"
+    },
+    {
+        "round": 8,
+        "caption": "Vegetarian pizza",
+        "price_text": "GER \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/FuJXmGbXgAkiuJO.webp",
+        "percentage": "92.8%"
+    },
+    {
+        "round": 9,
+        "caption": "Cuban rice",
+        "price_text": "ESP \u2022 \u00a33.05",
+        "image_url": "https://scrandle.com/media/o/F_2GPLtW4AAAa4P.webp",
+        "percentage": "79.1%"
+    },
+    {
+        "round": 9,
+        "caption": "Chili con carne",
+        "price_text": "GER \u2022 \u00a32.40",
+        "image_url": "https://scrandle.com/media/o/F9sHkjWWoAAxMng.webp",
+        "percentage": "80.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Wrap with guacamole",
+        "price_text": "GER \u2022 \u00a33.05",
+        "image_url": "https://scrandle.com/media/o/Fn8_LtEXgAAz6ms.webp",
+        "percentage": "18.3%"
+    },
+    {
+        "round": 10,
+        "caption": "Scrambled eggs",
+        "price_text": "GER \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Fqnp5u9WcAMvjRM.webp",
+        "percentage": "36.9%"
+    }
+]

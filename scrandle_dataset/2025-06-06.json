@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GV2qdZWWcAAXZZU.webp",
+        "percentage": "44.5%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FNldmM3WYAA99qE.webp",
+        "percentage": "40.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Zs\u00edros keny\u00e9r",
+        "price_text": "HUN \u2022 \u00a30.85",
+        "image_url": "https://scrandle.com/media/o/F_TYRmyWcAA_r_D.webp",
+        "percentage": "22.1%"
+    },
+    {
+        "round": 2,
+        "caption": "Kacsazsiros kenyer",
+        "price_text": "HUN \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FvtL6rhXgAALo6K.webp",
+        "percentage": "31.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Sausage water",
+        "price_text": "NOR \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FPb7fnCXMA8EP8x.webp",
+        "percentage": "20.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Bovril ice lolly",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FUwHJrQWUAM_Q0H.webp",
+        "percentage": "27.4%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog and prime",
+        "price_text": "ENG \u2022 \u00a311.20",
+        "image_url": "https://scrandle.com/media/o/FragQ89X0AA8CXz.webp",
+        "percentage": "34.3%"
+    },
+    {
+        "round": 4,
+        "caption": "Prime and a hot dog",
+        "price_text": "ENG \u2022 \u00a311.20",
+        "image_url": "https://scrandle.com/media/o/FjZn-CSWQBAUXsB.webp",
+        "percentage": "40.8%"
+    },
+    {
+        "round": 5,
+        "caption": "Meatball sandwich",
+        "price_text": "NED \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/F-RItAnWkAAB3xr.webp",
+        "percentage": "12.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Meatball sandwich",
+        "price_text": "NED \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/GkUexpJW4AAxVA5.webp",
+        "percentage": "31.8%"
+    },
+    {
+        "round": 6,
+        "caption": "Philly cheesesteak",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/F-q3B3ZXsAA-D5W.webp",
+        "percentage": "14.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Philly cheesesteak",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/Gh68HVIWIAAQbv7.webp",
+        "percentage": "11.8%"
+    },
+    {
+        "round": 7,
+        "caption": "Mushy peas",
+        "price_text": "ENG \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/FRxOi7zX0AE8JPW.webp",
+        "percentage": "20.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Cup of mushy peas",
+        "price_text": "ENG \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/FMJQFaAXsAEtqrs.webp",
+        "percentage": "42%"
+    },
+    {
+        "round": 8,
+        "caption": "Mystery scran",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKNio4-WYAEp20t.webp",
+        "percentage": "8.4%"
+    },
+    {
+        "round": 8,
+        "caption": "Meat (Unknown) sandwich",
+        "price_text": "VIE \u2022 \u00a30.67",
+        "image_url": "https://scrandle.com/media/o/F89iOy8WQAAmhD_.webp",
+        "percentage": "24.4%"
+    },
+    {
+        "round": 9,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a34.25",
+        "image_url": "https://scrandle.com/media/o/FPaliYgX0AUZ1Q0.webp",
+        "percentage": "11.8%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/FQUACPWVQA8XXc4.webp",
+        "percentage": "21.1%"
+    },
+    {
+        "round": 10,
+        "caption": "French hot dog",
+        "price_text": "DEN \u2022 \u00a33.30",
+        "image_url": "https://scrandle.com/media/o/FOTWSQ3XwAEHZUk.webp",
+        "percentage": "46.3%"
+    },
+    {
+        "round": 10,
+        "caption": "Hot dog",
+        "price_text": "DEN \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FeOfxl3WIAMdFR2.webp",
+        "percentage": "67.8%"
+    }
+]

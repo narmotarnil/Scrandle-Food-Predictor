@@ -1,0 +1,114 @@
+[
+    {
+        "round": 1,
+        "caption": "Cheese panini",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/F2x4LyFXwAAVRLS.webp",
+        "percentage": "19.9%"
+    },
+    {
+        "round": 1,
+        "caption": "Sausage and bread",
+        "price_text": "SUI \u2022 \u00a37.20",
+        "image_url": "https://scrandle.com/media/o/F2XrvLCWcAArVZO.webp",
+        "percentage": "10.9%"
+    },
+    {
+        "round": 2,
+        "caption": "Coxinha",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/FTyQZUBWQAEjluj.webp",
+        "percentage": "82%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicken coxinha",
+        "price_text": "BRA \u2022 \u00a31.30",
+        "image_url": "https://scrandle.com/media/o/GTHmL-GXcAEkx7Z.webp",
+        "percentage": "83.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheese and onion panini",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FZ4n77naAAATShW.webp",
+        "percentage": "17.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Fish finger sandwich",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FNp9JYEXsAA6KDw.webp",
+        "percentage": "44.5%"
+    },
+    {
+        "round": 4,
+        "caption": "Fish finger sandwich",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FKdM-tWWUAAaWzp.webp",
+        "percentage": "51.3%"
+    },
+    {
+        "round": 5,
+        "caption": "Beef kafta",
+        "price_text": "USA \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FLLHrWdXsAAKxxS.webp",
+        "percentage": "17.3%"
+    },
+    {
+        "round": 6,
+        "caption": "Mixed worms and insects",
+        "price_text": "THA \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/GNSdIT6XoAAWQUh.webp",
+        "percentage": "29.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Malang Meatball",
+        "price_text": "IDN \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/F_n9akfXkAAPvfX.webp",
+        "percentage": "52.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Pork and stuffing roll",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FIMbXfLXsAA44os.webp",
+        "percentage": "18.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FigWO2zWIAIS2D8.webp",
+        "percentage": "13.8%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FQJ_9cXXoAk9QJO.webp",
+        "percentage": "26.1%"
+    },
+    {
+        "round": 9,
+        "caption": "Macaroni pie",
+        "price_text": "SCO \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FKCzr9PXsAYX4xa.webp",
+        "percentage": "59.2%"
+    },
+    {
+        "round": 9,
+        "caption": "Macaroni cheese pie",
+        "price_text": "SCO \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/GEH8xKnWYAAK4FQ.webp",
+        "percentage": "74.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheese sandwich",
+        "price_text": "FRA \u2022 \u00a39.80",
+        "image_url": "https://scrandle.com/media/o/GldqGd3WUAAqMIT.webp",
+        "percentage": "22.3%"
+    }
+]

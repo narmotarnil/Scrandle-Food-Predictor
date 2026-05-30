@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Sweet chili and lime shredded chicken flatbread",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Gg8OgyeW0AAXh2Q.webp",
+        "percentage": "89.12%"
+    },
+    {
+        "round": 1,
+        "caption": "Jockey whopper burger",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Gog1zH_XcAAr5Ek.webp",
+        "percentage": "89.07%"
+    },
+    {
+        "round": 2,
+        "caption": "Double bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/GrAq9LAWoAA29st.webp",
+        "percentage": "89.49%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicken katsu fries",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FUaC5azWAAAEDQp.webp",
+        "percentage": "89.44%"
+    },
+    {
+        "round": 3,
+        "caption": "Flatbreads",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GZys3ubXIAEmQfe.webp",
+        "percentage": "89.89%"
+    },
+    {
+        "round": 3,
+        "caption": "Disco fries",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GmL2OKOWoAAxHah.webp",
+        "percentage": "89.56%"
+    },
+    {
+        "round": 4,
+        "caption": "Buffalo chicken fries",
+        "price_text": "USA \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FbSBr1wXkAYlbet.webp",
+        "percentage": "90.12%"
+    },
+    {
+        "round": 4,
+        "caption": "Lebanese chicken flatbread",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FFnnUotXwAsFHVu.webp",
+        "percentage": "90.34%"
+    },
+    {
+        "round": 5,
+        "caption": "Double smash burger",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/GZ78HC5WsAAT9Ij.webp",
+        "percentage": "90.59%"
+    },
+    {
+        "round": 5,
+        "caption": "Loaded buttermilk chicken",
+        "price_text": "ENG \u2022 \u00a311.90",
+        "image_url": "https://scrandle.com/media/o/GgIhGI1W4AAEagZ.webp",
+        "percentage": "90.39%"
+    },
+    {
+        "round": 6,
+        "caption": "Slider box",
+        "price_text": "USA \u2022 \u00a320.80",
+        "image_url": "https://scrandle.com/media/o/GZOdCPTWQAApMo-.webp",
+        "percentage": "90.84%"
+    },
+    {
+        "round": 6,
+        "caption": "Two lamb yiros",
+        "price_text": "AUS \u2022 \u00a36.15",
+        "image_url": "https://scrandle.com/media/o/GZYRBMiWkAAx9cf.webp",
+        "percentage": "91.2%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicken box",
+        "price_text": "JPN \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GtvOi98WsAABIii.webp",
+        "percentage": "91.9%"
+    },
+    {
+        "round": 7,
+        "caption": "Ruby Special",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GEIu5ahW8AAEMV9.webp",
+        "percentage": "91.83%"
+    },
+    {
+        "round": 8,
+        "caption": "Dirty canary",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gli7h70XYAA5f8d.webp",
+        "percentage": "92.68%"
+    },
+    {
+        "round": 8,
+        "caption": "Crispy Korean chicken in spicy glaze",
+        "price_text": "ENG \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/Gaw3mPrXUAAFc-y.webp",
+        "percentage": "92.03%"
+    },
+    {
+        "round": 9,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GAXUt5gXoAEDKA0.webp",
+        "percentage": "92.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GahCTIQXoAAqg8a.webp",
+        "percentage": "95.15%"
+    },
+    {
+        "round": 10,
+        "caption": "Buffalo chicken",
+        "price_text": "NZL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gw9nSsiXoAAK0L1.webp",
+        "percentage": "95.63%"
+    },
+    {
+        "round": 10,
+        "caption": "Double bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FT3zccIWUAIvNHu.webp",
+        "percentage": "95.89%"
+    }
+]

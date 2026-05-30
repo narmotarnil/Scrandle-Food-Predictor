@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Cool skull",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle5.webp",
+        "percentage": "59.81%"
+    },
+    {
+        "round": 1,
+        "caption": "Cool skull",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle6.webp",
+        "percentage": "40.19%"
+    },
+    {
+        "round": 2,
+        "caption": "Apple with a friendly worm",
+        "price_text": "USA \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle3.webp",
+        "percentage": "50.31%"
+    },
+    {
+        "round": 2,
+        "caption": "Apple with an evil worm",
+        "price_text": "JPN \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle4.webp",
+        "percentage": "49.69%"
+    },
+    {
+        "round": 3,
+        "caption": "Evil pie",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle2.webp",
+        "percentage": "23.13%"
+    },
+    {
+        "round": 3,
+        "caption": "Evil pint",
+        "price_text": "GER \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle1.webp",
+        "percentage": "76.87%"
+    },
+    {
+        "round": 4,
+        "caption": "Sausage stuffed with a man's soul",
+        "price_text": "FRA \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle12.webp",
+        "percentage": "54.71%"
+    },
+    {
+        "round": 4,
+        "caption": "Skeleton with cheese",
+        "price_text": "USA \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle11.webp",
+        "percentage": "45.29%"
+    },
+    {
+        "round": 5,
+        "caption": "Mexican jumping beans",
+        "price_text": "MEX \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle15.webp",
+        "percentage": "47.83%"
+    },
+    {
+        "round": 5,
+        "caption": "Bacon water",
+        "price_text": "NOR \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle16.webp",
+        "percentage": "52.17%"
+    },
+    {
+        "round": 6,
+        "caption": "Nachos topped with melancholy",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle19.webp",
+        "percentage": "16.93%"
+    },
+    {
+        "round": 6,
+        "caption": "Baked potato topped with jumpscare",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle20.webp",
+        "percentage": "83.07%"
+    },
+    {
+        "round": 7,
+        "caption": "Mushy peas in a cup with added Creature",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle22.webp",
+        "percentage": "25.95%"
+    },
+    {
+        "round": 7,
+        "caption": "Seemingly ordinary cheese pa-",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle21.webp",
+        "percentage": "74.05%"
+    },
+    {
+        "round": 8,
+        "caption": "Craig",
+        "price_text": "SCO \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle23.webp",
+        "percentage": "86.36%"
+    },
+    {
+        "round": 8,
+        "caption": "Witches' stew",
+        "price_text": "AUS \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle24.webp",
+        "percentage": "13.64%"
+    },
+    {
+        "round": 9,
+        "caption": "Worms",
+        "price_text": "ESP \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle26.webp",
+        "percentage": "68.74%"
+    },
+    {
+        "round": 9,
+        "caption": "Spiders",
+        "price_text": "ITA \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle25.webp",
+        "percentage": "31.26%"
+    },
+    {
+        "round": 10,
+        "caption": "Pie in pond water",
+        "price_text": "ENG \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle27.webp",
+        "percentage": "39.04%"
+    },
+    {
+        "round": 10,
+        "caption": "Veggie burger",
+        "price_text": "GRE \u2022 \u00a36.66",
+        "image_url": "https://scrandle.com/media/o/halloweenscrandle28.webp",
+        "percentage": "60.96%"
+    }
+]

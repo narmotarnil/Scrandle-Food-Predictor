@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Two battered sausages",
+        "price_text": "IRL \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/GY-2IzPWIAAu-Lk.webp",
+        "percentage": "6.71%"
+    },
+    {
+        "round": 1,
+        "caption": "Peri peri chicken wrap",
+        "price_text": "IRL \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FeerLEnXkAMNf4X.webp",
+        "percentage": "93.29%"
+    },
+    {
+        "round": 2,
+        "caption": "Battered sausages and chips",
+        "price_text": "IRL \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FMyRk19XoAUYdFJ.webp",
+        "percentage": "7.89%"
+    },
+    {
+        "round": 2,
+        "caption": "Loaded fries",
+        "price_text": "IRL \u2022 \u00a37.75",
+        "image_url": "https://scrandle.com/media/o/GS3rRe2XMAA4Rmq.webp",
+        "percentage": "92.11%"
+    },
+    {
+        "round": 3,
+        "caption": "Steak and kidney pie",
+        "price_text": "IRL \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FzY4s9HXoAQdYCG.webp",
+        "percentage": "17.85%"
+    },
+    {
+        "round": 3,
+        "caption": "Katsu curry fries",
+        "price_text": "IRL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GcDRR0AWgAAc1aR.webp",
+        "percentage": "82.15%"
+    },
+    {
+        "round": 4,
+        "caption": "Tacos",
+        "price_text": "IRL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GMHbFSnWsAAX4YV.webp",
+        "percentage": "39.8%"
+    },
+    {
+        "round": 4,
+        "caption": "Chicken, chips and curry sauce",
+        "price_text": "IRL \u2022 \u00a36.05",
+        "image_url": "https://scrandle.com/media/o/IMG_3261.webp",
+        "percentage": "60.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Curry cheese chips",
+        "price_text": "IRL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FWWhk41WAAEegRR.webp",
+        "percentage": "27.75%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken curry and rice",
+        "price_text": "IRL \u2022 \u00a39.95",
+        "image_url": "https://scrandle.com/media/o/GTMPEW8WUAAf-OK.webp",
+        "percentage": "72.25%"
+    },
+    {
+        "round": 6,
+        "caption": "\"Hooper Special\"",
+        "price_text": "IRL \u2022 \u00a38.60",
+        "image_url": "https://scrandle.com/media/o/GoUIfuIWQAAbp-i.webp",
+        "percentage": "39.98%"
+    },
+    {
+        "round": 6,
+        "caption": "Chips and nuggets",
+        "price_text": "NIR \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FJIpKscXoAQv_GZ.webp",
+        "percentage": "60.02%"
+    },
+    {
+        "round": 7,
+        "caption": "Jumbo hot dog",
+        "price_text": "NIR \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GmpuP0lX0AAUY1Q.webp",
+        "percentage": "68.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Chips with curry sauce",
+        "price_text": "IRL \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/GoCCL6vXwAAvtiu.webp",
+        "percentage": "31.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Hot Dog",
+        "price_text": "IRL \u2022 \u00a35.60",
+        "image_url": "https://scrandle.com/media/o/Glg3fFMWEAAHSU8.webp",
+        "percentage": "44%"
+    },
+    {
+        "round": 8,
+        "caption": "Chicken curry and chips",
+        "price_text": "IRL \u2022 \u00a36.20",
+        "image_url": "https://scrandle.com/media/o/FRrOv90WUAMSzTR.webp",
+        "percentage": "56%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheese dog",
+        "price_text": "NIR \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FiRgFI4XEAQBglT.webp",
+        "percentage": "14.57%"
+    },
+    {
+        "round": 9,
+        "caption": "Burger",
+        "price_text": "IRL \u2022 \u00a39.05",
+        "image_url": "https://scrandle.com/media/o/Gsx_SE_X0AAMzwr.webp",
+        "percentage": "85.43%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheesy chips",
+        "price_text": "IRL \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/GsxJHLrX0AARFkB.webp",
+        "percentage": "28.61%"
+    },
+    {
+        "round": 10,
+        "caption": "Hot dog",
+        "price_text": "IRL \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FzA2tOsWYAMieTQ.webp",
+        "percentage": "71.39%"
+    }
+]

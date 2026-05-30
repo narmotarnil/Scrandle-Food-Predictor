@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Chicken strips and waffle fries",
+        "price_text": "ENG \u2022 \u00a39.95",
+        "image_url": "https://scrandle.com/media/o/F4dSMHmXMAAnmhD.webp",
+        "percentage": "82.6%"
+    },
+    {
+        "round": 1,
+        "caption": "Sausage",
+        "price_text": "GER \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FhHjpkiX0AI-_99.webp",
+        "percentage": "80.8%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicken tikka kebab",
+        "price_text": "WAL \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FQJnBPVX0AIVCsY.webp",
+        "percentage": "75.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Salt and pepper chicken loaded fries",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/F0gijaFXoAArycf.webp",
+        "percentage": "95.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Two pork belly sandwiches",
+        "price_text": "USA \u2022 \u00a342.50",
+        "image_url": "https://scrandle.com/media/o/GH8ws_vXAAAVo0c.webp",
+        "percentage": "32.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken and chips",
+        "price_text": "POL \u2022 \u00a33.30",
+        "image_url": "https://scrandle.com/media/o/FL-k7j3WQAAv69H.webp",
+        "percentage": "93%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Fh3nmn3X0AI-jvh.webp",
+        "percentage": "22.5%"
+    },
+    {
+        "round": 4,
+        "caption": "Pie, chips and gravy",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FjT3i9QXwAQpxlO.webp",
+        "percentage": "80.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Jalapeno fried chicken",
+        "price_text": "ENG \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/FSt0u5FWQAI5e4G.webp",
+        "percentage": "75.7%"
+    },
+    {
+        "round": 5,
+        "caption": "Smash cheeseburger with bacon",
+        "price_text": "BRA \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/Fih2pLkXEAEtI2r.webp",
+        "percentage": "91.1%"
+    },
+    {
+        "round": 6,
+        "caption": "Coeur de Canard",
+        "price_text": "FRA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FqeH5B4WAAYH_14.webp",
+        "percentage": "52.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Sausage, chips and curry sauce",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/F72gdgoXAAAPqs2.webp",
+        "percentage": "88.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Peri chicken and halloumi wrap",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/F76gKjwXcAAfg3z.webp",
+        "percentage": "89.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Feij\u00e3o tropeiro",
+        "price_text": "BRA \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FUHdey6WUAIqriW.webp",
+        "percentage": "84.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Bratwurst and pretzel",
+        "price_text": "GER \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FX7_MjcXoAE_knt.webp",
+        "percentage": "72.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Teriyaki pork skewer",
+        "price_text": "KOR \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/F8ZcHOUX0AA9bQp.webp",
+        "percentage": "91.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FNldmM3WYAA99qE.webp",
+        "percentage": "40.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Pie, mash, peas and gravy",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FRXO4psWYAMSoEF.webp",
+        "percentage": "69.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Zapiekanka",
+        "price_text": "POL \u2022 \u00a32.60",
+        "image_url": "https://scrandle.com/media/o/FOoLpyVXsAkpwvB.webp",
+        "percentage": "60.7%"
+    }
+]

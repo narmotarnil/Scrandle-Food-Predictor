@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Pizza and beer",
+        "price_text": "BRA \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/F7t4cEUXgAAVqHz.webp",
+        "percentage": "62%"
+    },
+    {
+        "round": 1,
+        "caption": "Mini pizza",
+        "price_text": "BRA \u2022 \u00a32.30",
+        "image_url": "https://scrandle.com/media/o/FlLe_fwXwAUCThq.webp",
+        "percentage": "65.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Margherita pizza",
+        "price_text": "ITA \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/FnooEGrWQAEUZqC.webp",
+        "percentage": "53.6%"
+    },
+    {
+        "round": 2,
+        "caption": "Slice of Dominos pizza",
+        "price_text": "ESP \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/Fdgyt8JX0AgKuYD.webp",
+        "percentage": "61.9%"
+    },
+    {
+        "round": 3,
+        "caption": "Pizza",
+        "price_text": "BRA \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Fe40Rl2WAAIv-HJ.webp",
+        "percentage": "39.1%"
+    },
+    {
+        "round": 3,
+        "caption": "Two slices of pizza",
+        "price_text": "ITA \u2022 \u00a32.90",
+        "image_url": "https://scrandle.com/media/o/FOEyk_tWQAUQDCZ.webp",
+        "percentage": "53%"
+    },
+    {
+        "round": 4,
+        "caption": "Garlic fries and cheese pizza",
+        "price_text": "USA \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/FLUYMpBX0AIBUIw.webp",
+        "percentage": "32.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Pepperoni pizza",
+        "price_text": "SCO \u2022 \u00a36.70",
+        "image_url": "https://scrandle.com/media/o/Fqx7_r9XoAEYE_w.webp",
+        "percentage": "38.3%"
+    },
+    {
+        "round": 5,
+        "caption": "Kiwi and sausage pizza",
+        "price_text": "JPN \u2022 \u00a36.20",
+        "image_url": "https://scrandle.com/media/o/FOw-MWnXwAMn2Qc.webp",
+        "percentage": "32.5%"
+    },
+    {
+        "round": 5,
+        "caption": "Pizza",
+        "price_text": "ITA \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/Fv2J05yX0AE0W1E.webp",
+        "percentage": "30.7%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FhCNFxcWIAExQmp.webp",
+        "percentage": "29.6%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza slice",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FRM6KnIX0AMQsAF.webp",
+        "percentage": "25.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/FNl1iJvXwAMxM1s.webp",
+        "percentage": "19.8%"
+    },
+    {
+        "round": 7,
+        "caption": "Pizza and beer",
+        "price_text": "USA \u2022 \u00a318.00",
+        "image_url": "https://scrandle.com/media/o/F6AmfI4XEAA3l8n.webp",
+        "percentage": "21.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza",
+        "price_text": "ENG \u2022 \u00a319.95",
+        "image_url": "https://scrandle.com/media/o/FRBao9tX0AAy42N.webp",
+        "percentage": "18.6%"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza",
+        "price_text": "SCO \u2022 \u00a36.70",
+        "image_url": "https://scrandle.com/media/o/FeEbU57WQAAGDjh.webp",
+        "percentage": "17.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Pizza slice",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FL9m0UmWUAAmTv_.webp",
+        "percentage": "17.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Pizza with olives",
+        "price_text": "FRA \u2022 \u00a33.45",
+        "image_url": "https://scrandle.com/media/o/F6PuyfBWkAAeziq.webp",
+        "percentage": "15.9%"
+    },
+    {
+        "round": 10,
+        "caption": "Sicilian pizza slice",
+        "price_text": "USA \u2022 \u00a310.20",
+        "image_url": "https://scrandle.com/media/o/F29FfzsXsAAHXw1.webp",
+        "percentage": "5.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Pizza slice",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FTYKWU2WAAIePIB.webp",
+        "percentage": "12.6%"
+    }
+]

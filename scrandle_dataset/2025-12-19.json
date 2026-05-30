@@ -1,0 +1,79 @@
+[
+    {
+        "round": 1,
+        "caption": "Poutine",
+        "price_text": "CAN \u2022 \u00a38.95",
+        "image_url": "https://scrandle.com/media/o/GI_Xqd-W8AAY2IZ.webp",
+        "percentage": "30.93%"
+    },
+    {
+        "round": 1,
+        "caption": "Nothing",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKx9YKeWYAY9Ho5.webp",
+        "percentage": "27.69%"
+    },
+    {
+        "round": 2,
+        "caption": "M&M's",
+        "price_text": "USA \u2022 \u00a34.60",
+        "image_url": "https://scrandle.com/media/o/GZO9ARgWQAAPO88.webp",
+        "percentage": "23.69%"
+    },
+    {
+        "round": 3,
+        "caption": "Fish fingers and mushy peas hot dog",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FKX9SyVX0AkYsF5.webp",
+        "percentage": "32.11%"
+    },
+    {
+        "round": 4,
+        "caption": "Pie, mash and gravy",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Gk9hf2cWUAAnRtD.webp",
+        "percentage": "30.52%"
+    },
+    {
+        "round": 5,
+        "caption": "Fish sandwich",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Gn2vdQtWsAEeKLs_gyX7GZl.webp",
+        "percentage": "21.69%"
+    },
+    {
+        "round": 6,
+        "caption": "Mushroom, spinach and truffle pie",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GbYzss-XMAAfY3c.webp",
+        "percentage": "23.7%"
+    },
+    {
+        "round": 7,
+        "caption": "Bovril",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GwfFKCRXYAA2PHZ.webp",
+        "percentage": "20.82%"
+    },
+    {
+        "round": 8,
+        "caption": "Salted pretzel",
+        "price_text": "USA \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/Pretzel_with_Cheese.webp",
+        "percentage": "31.08%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/Fdb6pP-XEAY86_d.webp",
+        "percentage": "20.6%"
+    },
+    {
+        "round": 10,
+        "caption": "Chicken burger",
+        "price_text": "IRL \u2022 \u00a311.25",
+        "image_url": "https://scrandle.com/media/o/GpaVcCUWYAAZ4tw.webp",
+        "percentage": "32.18%"
+    }
+]

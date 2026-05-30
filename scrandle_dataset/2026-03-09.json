@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FoYyLawWYAA9Jsw.webp",
+        "percentage": "10.3%"
+    },
+    {
+        "round": 1,
+        "caption": "Cheesy hot dog",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/F0IeCYDX0AAVD22.webp",
+        "percentage": "23.3%"
+    },
+    {
+        "round": 2,
+        "caption": "Burger and chips",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FQogjfTXwAEHGkH.webp",
+        "percentage": "88%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dogs",
+        "price_text": "GER \u2022 \u00a38.60",
+        "image_url": "https://scrandle.com/media/o/Fg4yuRgX0AIi8dK.webp",
+        "percentage": "79.2%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken and halloumi souvlaki",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/Fg5OpqPXkAAvHLn.webp",
+        "percentage": "86.3%"
+    },
+    {
+        "round": 3,
+        "caption": "Double cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Fnk92LrWAAEbnc9.webp",
+        "percentage": "94.5%"
+    },
+    {
+        "round": 4,
+        "caption": "Chicken burger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GVMBvogWMAAK5i_.webp",
+        "percentage": "62.86%"
+    },
+    {
+        "round": 4,
+        "caption": "Hotdog",
+        "price_text": "USA \u2022 \u00a34.85",
+        "image_url": "https://scrandle.com/media/o/PXL_20251017_004249240.webp",
+        "percentage": "25.36%"
+    },
+    {
+        "round": 5,
+        "caption": "Zapiekanka",
+        "price_text": "POL \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/GaMNcSqXEAAdlj4.webp",
+        "percentage": "25.21%"
+    },
+    {
+        "round": 5,
+        "caption": "Hot Dog Meal",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GvcGg0LWgAADk6f.webp",
+        "percentage": "36.36%"
+    },
+    {
+        "round": 6,
+        "caption": "Scotch pie",
+        "price_text": "SCO \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GbdtF5gaoAA-ND_.webp",
+        "percentage": "20.13%"
+    },
+    {
+        "round": 6,
+        "caption": "2 inch sausage roll",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/GYEXgEWWgAAy0DM.webp",
+        "percentage": "33.14%"
+    },
+    {
+        "round": 7,
+        "caption": "Garlic Octopus Roll",
+        "price_text": "ITA \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GldhJe6WwAEfbtq.webp",
+        "percentage": "39.01%"
+    },
+    {
+        "round": 7,
+        "caption": "Bratwurst",
+        "price_text": "USA \u2022 \u00a39.20",
+        "image_url": "https://scrandle.com/media/o/Fp-1PS3WcAEf7z6.webp",
+        "percentage": "28.21%"
+    },
+    {
+        "round": 8,
+        "caption": "Fish and chips",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FUprV7eX0AUlOZo.webp",
+        "percentage": "67.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Burger with gherkins",
+        "price_text": "ENG \u2022 \u00a35.80",
+        "image_url": "https://scrandle.com/media/o/FrSBicoWcAoer-C.webp",
+        "percentage": "11.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/FK1h43yXoAEKUHj.webp",
+        "percentage": "10.74%"
+    },
+    {
+        "round": 9,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/FoY2w3HXoAEhE15.webp",
+        "percentage": "46.59%"
+    },
+    {
+        "round": 10,
+        "caption": "Devon Steak Pasty",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GdA5FYVXsAA4vpX.webp",
+        "percentage": "51.18%"
+    }
+]

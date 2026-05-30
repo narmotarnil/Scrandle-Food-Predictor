@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Lemon tart",
+        "price_text": "FRA \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FOI0xN4XwAArio0.webp",
+        "percentage": "79.7%"
+    },
+    {
+        "round": 1,
+        "caption": "Slice of Chocolate Cake",
+        "price_text": "ENG \u2022 \u00a30.30",
+        "image_url": "https://scrandle.com/media/o/GEDD8e9WYAA8TBd.webp",
+        "percentage": "94.4%"
+    },
+    {
+        "round": 2,
+        "caption": "Warm toffee apple crumble",
+        "price_text": "ENG \u2022 \u00a35.85",
+        "image_url": "https://scrandle.com/media/o/GAWTU5VWkAAvKaB.webp",
+        "percentage": "92.9%"
+    },
+    {
+        "round": 2,
+        "caption": "Homemade banana and chocolate cake",
+        "price_text": "SCO \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/F84hVOiWUAAHFtA.webp",
+        "percentage": "85.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Frozen strawberries with ice cream",
+        "price_text": "JPN \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F5k2G-6XIAAjuYZ.webp",
+        "percentage": "86.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Chocolate and nut covered banana",
+        "price_text": "GUA \u2022 \u00a30.50",
+        "image_url": "https://scrandle.com/media/o/F37UfECWAAABB_Z.webp",
+        "percentage": "75%"
+    },
+    {
+        "round": 4,
+        "caption": "Berries",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/F3ltS9iWIAMCRkv.webp",
+        "percentage": "73.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Botervlaai",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FooKrvzWACI2zbf.webp",
+        "percentage": "87.5%"
+    },
+    {
+        "round": 5,
+        "caption": "Fried apple pancake",
+        "price_text": "GER \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/FoPH9k_XgAE70VW.webp",
+        "percentage": "78.5%"
+    },
+    {
+        "round": 5,
+        "caption": "Jaffa cake doughnut",
+        "price_text": "GRE \u2022 \u00a32.20",
+        "image_url": "https://scrandle.com/media/o/FhTFcKdXwAAFzA2.webp",
+        "percentage": "83.9%"
+    },
+    {
+        "round": 6,
+        "caption": "Homemade chocolate cake",
+        "price_text": "FRO \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FUE1K5zWQAE16Nj.webp",
+        "percentage": "80.9%"
+    },
+    {
+        "round": 6,
+        "caption": "Fried banana",
+        "price_text": "BRA \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FSQusofXsAAdSf8.webp",
+        "percentage": "65.7%"
+    },
+    {
+        "round": 7,
+        "caption": "S\u2019mores Quesadilla",
+        "price_text": "USA \u2022 \u00a39.60",
+        "image_url": "https://scrandle.com/media/o/GmbGsCXWYAAtaAW.webp",
+        "percentage": "83.74%"
+    },
+    {
+        "round": 7,
+        "caption": "Apple crumble and custard",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GUr7uTJWAAAKkXJ.webp",
+        "percentage": "48.95%"
+    },
+    {
+        "round": 8,
+        "caption": "Apple crumble",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Gf_00A3WkAAMt8Q.webp",
+        "percentage": "37.13%"
+    },
+    {
+        "round": 8,
+        "caption": "Unicorn pancakes",
+        "price_text": "USA \u2022 \u00a36.20",
+        "image_url": "https://scrandle.com/media/o/FQqZ2zmXIAA68zo.webp",
+        "percentage": "44.65%"
+    },
+    {
+        "round": 9,
+        "caption": "Walking on Sunshine Freakshake",
+        "price_text": "USA \u2022 \u00a311.40",
+        "image_url": "https://scrandle.com/media/o/GXypNm_XYAAZEGq.webp",
+        "percentage": "55.08%"
+    },
+    {
+        "round": 9,
+        "caption": "Biscoff cake",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GY_UuneW8AAiCe2_RwM6rBl.webp",
+        "percentage": "68.16%"
+    },
+    {
+        "round": 10,
+        "caption": "Warm toffee apple crumble",
+        "price_text": "ENG \u2022 \u00a35.85",
+        "image_url": "https://scrandle.com/media/o/Gak4UI8XMAAV2JA.webp",
+        "percentage": "68.09%"
+    },
+    {
+        "round": 10,
+        "caption": "Apple and mince pie crumble",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gf05BHOWcAA3tns.webp",
+        "percentage": "23.31%"
+    }
+]

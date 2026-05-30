@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "City chicken stack",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/Gcg_mIoXgAAA8zT.webp",
+        "percentage": "70.7%"
+    },
+    {
+        "round": 1,
+        "caption": "Mega Burger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/Gl8LnR2XgAAx_Rw.webp",
+        "percentage": "81.52%"
+    },
+    {
+        "round": 2,
+        "caption": "K\u00e4sebrot",
+        "price_text": "AUT \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GcccSomXUAAwR8R.webp",
+        "percentage": "8.91%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/GfvIr8FXoAAzF2F.webp",
+        "percentage": "18.47%"
+    },
+    {
+        "round": 3,
+        "caption": "Margherita pizza",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/Gmqga_KWIAEg2q6.webp",
+        "percentage": "67.97%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheesy nachos",
+        "price_text": "ENG \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/Fco-WUJWIAAKzkM.webp",
+        "percentage": "74.05%"
+    },
+    {
+        "round": 4,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a35.60",
+        "image_url": "https://scrandle.com/media/o/FTJqQl-XsAAQMLM.webp",
+        "percentage": "43.05%"
+    },
+    {
+        "round": 4,
+        "caption": "Stadionplatte",
+        "price_text": "DEN \u2022 \u00a311.55",
+        "image_url": "https://scrandle.com/media/o/GYVh2UxXYAEA6aK.webp",
+        "percentage": "31.72%"
+    },
+    {
+        "round": 5,
+        "caption": "Bratwurst",
+        "price_text": "USA \u2022 \u00a39.20",
+        "image_url": "https://scrandle.com/media/o/Fp-1PS3WcAEf7z6.webp",
+        "percentage": "24.74%"
+    },
+    {
+        "round": 6,
+        "caption": "Din Tai Fung",
+        "price_text": "USA \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FWcXQZgXoAUdS0Q.webp",
+        "percentage": "39.23%"
+    },
+    {
+        "round": 6,
+        "caption": "A pint of Peroni",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GW5Q4WXWYAAfqXe.webp",
+        "percentage": "49.08%"
+    },
+    {
+        "round": 7,
+        "caption": "Ice cream sandwich",
+        "price_text": "IDN \u2022 \u00a30.50",
+        "image_url": "https://scrandle.com/media/o/GYzVi6wWIAUWRPz.webp",
+        "percentage": "56.24%"
+    },
+    {
+        "round": 7,
+        "caption": "Hot dog and pretzel",
+        "price_text": "USA \u2022 \u00a314.85",
+        "image_url": "https://scrandle.com/media/o/cfa833300307.webp",
+        "percentage": "71.91%"
+    },
+    {
+        "round": 8,
+        "caption": "Pasta and meatballs",
+        "price_text": "ENG \u2022 \u00a34.35",
+        "image_url": "https://scrandle.com/media/o/FNpowFzXsAAkCOb.webp",
+        "percentage": "53.23%"
+    },
+    {
+        "round": 8,
+        "caption": "All Steak Pie",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GXc1XR-XEAAkOsT.webp",
+        "percentage": "28.74%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FRC54pVXwAAtBNh.webp",
+        "percentage": "68.33%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot Dog",
+        "price_text": "ITA \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/GiyOrJtXcAAcg2X.webp",
+        "percentage": "50.08%"
+    },
+    {
+        "round": 10,
+        "caption": "Bacon cheeseburger",
+        "price_text": "WAL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GSTrxIwWEAAoTSZ.webp",
+        "percentage": "19.32%"
+    },
+    {
+        "round": 10,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FI5zWEIWUAQPCrL.webp",
+        "percentage": "84.69%"
+    }
+]

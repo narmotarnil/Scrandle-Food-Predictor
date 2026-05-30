@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Beer and sausages",
+        "price_text": "JPN \u2022 \u00a38.20",
+        "image_url": "https://scrandle.com/media/o/GXnLSe8XIAAkSpC.webp",
+        "percentage": "28.58%"
+    },
+    {
+        "round": 1,
+        "caption": "A red-necked phalarope",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G0j4xTjaQAABnOo.webp",
+        "percentage": "38.52%"
+    },
+    {
+        "round": 2,
+        "caption": "Fries",
+        "price_text": "JPN \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/1000071017.webp",
+        "percentage": "19.59%"
+    },
+    {
+        "round": 2,
+        "caption": "Hotdog",
+        "price_text": "JPN \u2022 \u00a34.55",
+        "image_url": "https://scrandle.com/media/o/GuCOfUxbQAAiIR1.webp",
+        "percentage": "62.41%"
+    },
+    {
+        "round": 3,
+        "caption": "Spaghetti and french toast",
+        "price_text": "JPN \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FWAfzgAXoAEBC_D.webp",
+        "percentage": "63.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Beef makunouchi bento",
+        "price_text": "JPN \u2022 \u00a34.80",
+        "image_url": "https://scrandle.com/media/o/Fg9N_zHWYAIDnUP.webp",
+        "percentage": "83.9%"
+    },
+    {
+        "round": 4,
+        "caption": "Katsu chicken curry",
+        "price_text": "JPN \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FPpoZWZXoAQIW8g.webp",
+        "percentage": "91.1%"
+    },
+    {
+        "round": 4,
+        "caption": "Double cheeseburger",
+        "price_text": "JPN \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FPfF-1lWUA4iGS4.webp",
+        "percentage": "93.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Meat buns",
+        "price_text": "JPN \u2022 \u00a37.05",
+        "image_url": "https://scrandle.com/media/o/GqAM0UzbUAAQLtu.webp",
+        "percentage": "71.07%"
+    },
+    {
+        "round": 5,
+        "caption": "Fruit topped shaved ice",
+        "price_text": "JPN \u2022 \u00a32.40",
+        "image_url": "https://scrandle.com/media/o/A-r-2hAExCbCO87H.webp",
+        "percentage": "52.52%"
+    },
+    {
+        "round": 6,
+        "caption": "Buffalo chicken over rice",
+        "price_text": "JPN \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GJ7TKrYbMAEVB4H.webp",
+        "percentage": "53.12%"
+    },
+    {
+        "round": 6,
+        "caption": "Slowcooked beef and rice",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GsSEN9raMAgYTmK.webp",
+        "percentage": "45.86%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicken katsu curry",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FWZwZqOXgAAY8ud.webp",
+        "percentage": "86.2%"
+    },
+    {
+        "round": 7,
+        "caption": "Sausage on a stick",
+        "price_text": "JPN \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GTe_dBeWcAAOQS9.webp",
+        "percentage": "58%"
+    },
+    {
+        "round": 8,
+        "caption": "Takoyaki",
+        "price_text": "JPN \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FtvU6KsXgAIdedK.webp",
+        "percentage": "72.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Yangnyeom chicken",
+        "price_text": "JPN \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/FzionhbXsAAG08i.webp",
+        "percentage": "92.4%"
+    },
+    {
+        "round": 9,
+        "caption": "Strawberry bubble waffle",
+        "price_text": "JPN \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/FPvSrOlXsAIHlpt.webp",
+        "percentage": "82.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Beef noodles",
+        "price_text": "JPN \u2022 \u00a35.40",
+        "image_url": "https://scrandle.com/media/o/G00cp7KWIAAbgtJ.webp",
+        "percentage": "79.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Steak and rice",
+        "price_text": "JPN \u2022 \u00a311.50",
+        "image_url": "https://scrandle.com/media/o/GOVbPp4XEAApFkW.webp",
+        "percentage": "61.9%"
+    },
+    {
+        "round": 10,
+        "caption": "Pizza",
+        "price_text": "JPN \u2022 \u00a36.05",
+        "image_url": "https://scrandle.com/media/o/GrIBMnqXMAAShmn_aW8bcAi.webp",
+        "percentage": "72.01%"
+    }
+]

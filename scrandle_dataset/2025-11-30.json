@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Four pierogi",
+        "price_text": "USA \u2022 \u00a36.75",
+        "image_url": "https://scrandle.com/media/o/IMG_0207.webp",
+        "percentage": "50.98%"
+    },
+    {
+        "round": 1,
+        "caption": "Sharing box",
+        "price_text": "ENG \u2022 \u00a320.00",
+        "image_url": "https://scrandle.com/media/o/GaaPNflWgAAgHwX.webp",
+        "percentage": "82.02%"
+    },
+    {
+        "round": 2,
+        "caption": "Avro spitfire chicken burger",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/GrzLssTWYAABPZR.webp",
+        "percentage": "88.31%"
+    },
+    {
+        "round": 2,
+        "caption": "Margherita pizza",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/GTRB57RXQAAuCcs.webp",
+        "percentage": "68.52%"
+    },
+    {
+        "round": 3,
+        "caption": "Wigan kebab",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FNqiLOjXwAoJyI6.webp",
+        "percentage": "34.1%"
+    },
+    {
+        "round": 3,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FRnLtjeX0AAbsFp.webp",
+        "percentage": "14.1%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FJEJn_zXIBISFbv.webp",
+        "percentage": "9.18%"
+    },
+    {
+        "round": 4,
+        "caption": "Yorkshire pudding wrap",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GjncV3DWoAAcB8L.webp",
+        "percentage": "35.79%"
+    },
+    {
+        "round": 5,
+        "caption": "Curry Goat",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FJjKon5XMAM4luR.webp",
+        "percentage": "41.7%"
+    },
+    {
+        "round": 5,
+        "caption": "Ice cream nachos",
+        "price_text": "USA \u2022 \u00a37.35",
+        "image_url": "https://scrandle.com/media/o/FJVTa5aXIAoczlZ.webp",
+        "percentage": "51.41%"
+    },
+    {
+        "round": 6,
+        "caption": "Cubano sandwich",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GnZPkZNWMAAMH_e.webp",
+        "percentage": "34.06%"
+    },
+    {
+        "round": 6,
+        "caption": "P\u00f8lse i vaffel",
+        "price_text": "NOR \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/GzdI6CQWQAA5CM7.webp",
+        "percentage": "60.32%"
+    },
+    {
+        "round": 7,
+        "caption": "Thai noodles",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/Fq84P30WcAIhD8s.webp",
+        "percentage": "94.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Curry in a cup",
+        "price_text": "ENG \u2022 \u00a37.65",
+        "image_url": "https://scrandle.com/media/o/FmnbTcqXEAI5TzC.webp",
+        "percentage": "76.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Mushy peas",
+        "price_text": "ENG \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/FRxOi7zX0AE8JPW.webp",
+        "percentage": "20.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Purple Philly cheesesteak",
+        "price_text": "USA \u2022 \u00a312.20",
+        "image_url": "https://scrandle.com/media/o/F6QWqWxW4AA2Lxn.webp",
+        "percentage": "13%"
+    },
+    {
+        "round": 9,
+        "caption": "Apple crumble",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/Go-NcwyXEAA1wNW.webp",
+        "percentage": "36.37%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken and rice tray",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FI6sc2FXoAc275h.webp",
+        "percentage": "67.88%"
+    },
+    {
+        "round": 10,
+        "caption": "Drayton Belly Buster",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GW4IQDJWsAArSqn.webp",
+        "percentage": "49.51%"
+    },
+    {
+        "round": 10,
+        "caption": "Chicken wings",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GdVTXSjWsAQmU2j.webp",
+        "percentage": "70.11%"
+    }
+]

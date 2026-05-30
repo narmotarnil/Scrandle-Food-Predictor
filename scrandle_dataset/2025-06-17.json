@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Currywurst",
+        "price_text": "GER \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FM80X4EXEAAwbK2.webp",
+        "percentage": "82.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Baguette",
+        "price_text": "BRA \u2022 \u00a34.90",
+        "image_url": "https://scrandle.com/media/o/F6083adXoAAXFeF.webp",
+        "percentage": "68.5%"
+    },
+    {
+        "round": 2,
+        "caption": "The fleet dog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FO37sGlX0AYkARI.webp",
+        "percentage": "90.6%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicken tikka and rice naan",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FrBdNKZWIAEA-Xw.webp",
+        "percentage": "91.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Fish finger sandwich",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FNp9JYEXsAA6KDw.webp",
+        "percentage": "44.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Pig skin in salsa",
+        "price_text": "MEX \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/GiE0hXbW4AAPn9N.webp",
+        "percentage": "45%"
+    },
+    {
+        "round": 4,
+        "caption": "Curry goat and 'nans' chicken",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FNLtDX5XoAQu64A.webp",
+        "percentage": "68%"
+    },
+    {
+        "round": 4,
+        "caption": "Currywurst mit pommes frites",
+        "price_text": "GER \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FTOTeO4WYAIzAb3.webp",
+        "percentage": "79.4%"
+    },
+    {
+        "round": 5,
+        "caption": "Pitta bread and meatballs",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/F4KO6lbWYAAQ8eH.webp",
+        "percentage": "93%"
+    },
+    {
+        "round": 5,
+        "caption": "Lychee and blueberry ice lolly",
+        "price_text": "QAT \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FilZYoVWAAQ8lW5.webp",
+        "percentage": "55.7%"
+    },
+    {
+        "round": 6,
+        "caption": "Pulled pork and beef brisket roll",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FLZj6twXIAIgqy8.webp",
+        "percentage": "82.3%"
+    },
+    {
+        "round": 6,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a34.80",
+        "image_url": "https://scrandle.com/media/o/FfSTPK0WAAEGqH8.webp",
+        "percentage": "21.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Strawberry bubble waffle",
+        "price_text": "JPN \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/FPvSrOlXsAIHlpt.webp",
+        "percentage": "82.9%"
+    },
+    {
+        "round": 7,
+        "caption": "Chilli dog",
+        "price_text": "AUS \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FiUi3mbXwAEfjHv.webp",
+        "percentage": "76.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Spicy steak sandwich",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FnGq7MlX0AAnx6G.webp",
+        "percentage": "76.4%"
+    },
+    {
+        "round": 8,
+        "caption": "Tottenham fried chicken",
+        "price_text": "ENG \u2022 \u00a38.95",
+        "image_url": "https://scrandle.com/media/o/FlZsvhyXgAE7OBh.webp",
+        "percentage": "88.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken katsu burger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/F23rtltXoAA_-5u.webp",
+        "percentage": "26.1%"
+    },
+    {
+        "round": 9,
+        "caption": "Acaraje",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/FQadvGUXwAI6lph.webp",
+        "percentage": "78%"
+    },
+    {
+        "round": 10,
+        "caption": "Bovril ice lolly",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FUwHJrQWUAM_Q0H.webp",
+        "percentage": "27.4%"
+    },
+    {
+        "round": 10,
+        "caption": "Buffalo wings",
+        "price_text": "USA \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/FMjB8ZKXIAAtHHo.webp",
+        "percentage": "63.9%"
+    }
+]

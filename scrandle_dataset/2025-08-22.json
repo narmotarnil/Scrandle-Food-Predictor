@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Pulled pork sandwich",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FlaR1LlXEAIcSlx.webp",
+        "percentage": "86.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Fried banana",
+        "price_text": "BRA \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FSQusofXsAAdSf8.webp",
+        "percentage": "65.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheesy bacon fries",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FSBt_9_XwAAC1-S.webp",
+        "percentage": "92.6%"
+    },
+    {
+        "round": 2,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F4-ivb1XgAA1D7Z.webp",
+        "percentage": "88.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Ice cream",
+        "price_text": "BRA \u2022 \u00a30.75",
+        "image_url": "https://scrandle.com/media/o/FRyQMKbWQAEaV2y.webp",
+        "percentage": "73.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Cannolli",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/GDmYUvAWgAAOVhC.webp",
+        "percentage": "79.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Mozzarella pizza",
+        "price_text": "BRA \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/Fyc9KC6XgAMFHVD.webp",
+        "percentage": "70.9%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FoP0oc-WIAAfRCL.webp",
+        "percentage": "65.5%"
+    },
+    {
+        "round": 5,
+        "caption": "Cremosinn",
+        "price_text": "BRA \u2022 \u00a30.35",
+        "image_url": "https://scrandle.com/media/o/FRTKG1mXoAAXC3B.webp",
+        "percentage": "72.5%"
+    },
+    {
+        "round": 5,
+        "caption": "Fried chicken on a stick",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/F8qPbXWXIAAArNO.webp",
+        "percentage": "91.5%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza",
+        "price_text": "BRA \u2022 \u00a32.30",
+        "image_url": "https://scrandle.com/media/o/FvUlPVHXwAEOuhM.webp",
+        "percentage": "65%"
+    },
+    {
+        "round": 6,
+        "caption": "Cheese bread and sausage",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/F4x6HRjWUAA7oSw.webp",
+        "percentage": "92%"
+    },
+    {
+        "round": 7,
+        "caption": "Coxinha",
+        "price_text": "BRA \u2022 \u00a31.60",
+        "image_url": "https://scrandle.com/media/o/FTyQZUBWQAEjluj.webp",
+        "percentage": "82%"
+    },
+    {
+        "round": 7,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Fm9NQbrXEAYdtBG.webp",
+        "percentage": "87.5%"
+    },
+    {
+        "round": 8,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FToYj5DXwAAs0e_.webp",
+        "percentage": "81.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Cachorro do Ros\u00e1rio",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FUmQitVWAAIBv2x.webp",
+        "percentage": "80%"
+    },
+    {
+        "round": 9,
+        "caption": "Churro filled with caramel",
+        "price_text": "BRA \u2022 \u00a31.20",
+        "image_url": "https://scrandle.com/media/o/GGVj69_b0AAEdNu.webp",
+        "percentage": "88.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a32.40",
+        "image_url": "https://scrandle.com/media/o/FRn6OU-XsAAargv.webp",
+        "percentage": "82.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Feij\u00e3o tropeiro",
+        "price_text": "BRA \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FUHdey6WUAIqriW.webp",
+        "percentage": "84.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Seasoned chicken hearts on a stick",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FPHCHPOWYAAk_7v.webp",
+        "percentage": "36.7%"
+    }
+]

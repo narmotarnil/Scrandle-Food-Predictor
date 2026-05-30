@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Garlic fries and cheese pizza",
+        "price_text": "USA \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/FLUYMpBX0AIBUIw.webp",
+        "percentage": "32.7%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie and mash",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FoYGZkZXgAM0FFE.webp",
+        "percentage": "64.4%"
+    },
+    {
+        "round": 2,
+        "caption": "Turkey and stuffing roll",
+        "price_text": "ENG \u2022 \u00a36.95",
+        "image_url": "https://scrandle.com/media/o/F-LhLyqXsAAFQRi.webp",
+        "percentage": "70.62%"
+    },
+    {
+        "round": 2,
+        "caption": "Thai meal deal",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/GnysET_W8AAWr0v.webp",
+        "percentage": "80.23%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken balti pie in a barm",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/Gui0wKnXsAA8XfH.webp",
+        "percentage": "27.01%"
+    },
+    {
+        "round": 3,
+        "caption": "Loaded Nachos",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FD73I1hWQAMPWqe.webp",
+        "percentage": "65.21%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GLGqknpXQAA87V3.webp",
+        "percentage": "48.06%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/Fdb6pP-XEAY86_d.webp",
+        "percentage": "23.31%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken and chorizo tacos",
+        "price_text": "USA \u2022 \u00a316.00",
+        "image_url": "https://scrandle.com/media/o/FtYPPcMWwAAhTwg.webp",
+        "percentage": "84.33%"
+    },
+    {
+        "round": 5,
+        "caption": "A pint of Staropramen",
+        "price_text": "SCO \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GV0o5ctWAAAf0oo.webp",
+        "percentage": "52.33%"
+    },
+    {
+        "round": 6,
+        "caption": "Steak pie, chips, peas and gravy",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/GYknQOlXYAEceYf.webp",
+        "percentage": "31.66%"
+    },
+    {
+        "round": 6,
+        "caption": "Loaded fries",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FvTUFfyX0AgQDL0.webp",
+        "percentage": "25.62%"
+    },
+    {
+        "round": 7,
+        "caption": "Roast pork",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FHNeYl5XwAYJ_Eu.webp",
+        "percentage": "73.28%"
+    },
+    {
+        "round": 7,
+        "caption": "Sharing box",
+        "price_text": "ENG \u2022 \u00a320.00",
+        "image_url": "https://scrandle.com/media/o/Ghq9cFDWAAApzMT.webp",
+        "percentage": "60.18%"
+    },
+    {
+        "round": 8,
+        "caption": "Bacon roll",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GR4LFtVWQAA4CXN.webp",
+        "percentage": "35.6%"
+    },
+    {
+        "round": 8,
+        "caption": "Butter chicken and rice",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GhRpltdXsAAMWHl.webp",
+        "percentage": "62.95%"
+    },
+    {
+        "round": 9,
+        "caption": "Devon Steak Pasty",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GdA5FYVXsAA4vpX.webp",
+        "percentage": "58.43%"
+    },
+    {
+        "round": 9,
+        "caption": "Loaded Fries",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/GMB_20rXMAA8C1Q.webp",
+        "percentage": "67.16%"
+    },
+    {
+        "round": 10,
+        "caption": "Pepperoni pizza, calzone and garlic knots",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GyviHXoagAAaun5.webp",
+        "percentage": "70.77%"
+    }
+]

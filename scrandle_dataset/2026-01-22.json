@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Pork sandwich with crackling",
+        "price_text": "CAN \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FaeLMFyX0AMsC6p.webp",
+        "percentage": "52.2%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GV2qdZWWcAAXZZU.webp",
+        "percentage": "44.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Chips and nuggets",
+        "price_text": "NIR \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FJIpKscXoAQv_GZ.webp",
+        "percentage": "50.48%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheeseburger and fries",
+        "price_text": "FRA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/GUEuhDrWoAAiYvw.webp",
+        "percentage": "29.03%"
+    },
+    {
+        "round": 3,
+        "caption": "Pulled pork burger and hot dog",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FMSEajtXMAMyk7K.webp",
+        "percentage": "73.2%"
+    },
+    {
+        "round": 3,
+        "caption": "10 sausages with chips",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FsDxbKiXwAEKknp.webp",
+        "percentage": "89.1%"
+    },
+    {
+        "round": 4,
+        "caption": "Burger",
+        "price_text": "ENG \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/Fw5-4mZXoAI_j5r.webp",
+        "percentage": "18.83%"
+    },
+    {
+        "round": 4,
+        "caption": "Jumbo hot dog",
+        "price_text": "NIR \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GmpuP0lX0AAUY1Q.webp",
+        "percentage": "31.02%"
+    },
+    {
+        "round": 5,
+        "caption": "Angus beef cheeseburger",
+        "price_text": "AUS \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FNPNoIzXEAEiVfP.webp",
+        "percentage": "91.6%"
+    },
+    {
+        "round": 5,
+        "caption": "Peppered steak pie",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GTBSwQiWEAEbZ7d.webp",
+        "percentage": "85.3%"
+    },
+    {
+        "round": 6,
+        "caption": "Zapiekanka z salami",
+        "price_text": "POL \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/FPbIm3TWQAMeg_e.webp",
+        "percentage": "84.5%"
+    },
+    {
+        "round": 6,
+        "caption": "Sausage in lompe",
+        "price_text": "NOR \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FpMG3PAXEBoOFTt.webp",
+        "percentage": "47.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Buttermilk chicken burger tray",
+        "price_text": "ENG \u2022 \u00a311.00",
+        "image_url": "https://scrandle.com/media/o/FJkPQb-WQAg3lFJ.webp",
+        "percentage": "26.2%"
+    },
+    {
+        "round": 7,
+        "caption": "Unidentified food",
+        "price_text": "ENG \u2022 \u00a311.40",
+        "image_url": "https://scrandle.com/media/o/F5HCmdjWMAAvxU8.webp",
+        "percentage": "56.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Steak and gravy pie",
+        "price_text": "SCO \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/Gv6cNN-WAAAA3aq.webp",
+        "percentage": "88.4%"
+    },
+    {
+        "round": 8,
+        "caption": "Pork dumplings",
+        "price_text": "NZL \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FRvoKNtWQAAQfw1.webp",
+        "percentage": "68.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Waffle with Nutella",
+        "price_text": "FRA \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FNfhmL3WYAUGiA3.webp",
+        "percentage": "57%"
+    },
+    {
+        "round": 9,
+        "caption": "Fried chicken and chips",
+        "price_text": "NZL \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/FRV3BEVXsAAcF0t.webp",
+        "percentage": "67.5%"
+    },
+    {
+        "round": 10,
+        "caption": "Pepperoni pizza",
+        "price_text": "ENG \u2022 \u00a310.95",
+        "image_url": "https://scrandle.com/media/o/FSjmb68X0Agr4Ru.webp",
+        "percentage": "72.5%"
+    },
+    {
+        "round": 10,
+        "caption": "Katsu chicken with chips",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/FoMkz6mXgAE7x2U.webp",
+        "percentage": "95.4%"
+    }
+]

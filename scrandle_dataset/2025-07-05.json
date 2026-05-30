@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Fried pickles",
+        "price_text": "USA \u2022 \u00a35.30",
+        "image_url": "https://scrandle.com/media/o/FO4eeY7XIAMaEnl.webp",
+        "percentage": "52.2%"
+    },
+    {
+        "round": 1,
+        "caption": "Pizza",
+        "price_text": "ITA \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/Fv2J05yX0AE0W1E.webp",
+        "percentage": "30.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Sausage, chips and gravy",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/F_O2kyLWAAA717s.webp",
+        "percentage": "88.2%"
+    },
+    {
+        "round": 2,
+        "caption": "Zapiekanka z salami",
+        "price_text": "POL \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/FPbIm3TWQAMeg_e.webp",
+        "percentage": "84.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Soy and honey beef brisket size 7 sandwich",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/Fonslb4WIAECjYv.webp",
+        "percentage": "91.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Pulled pork burger and hot dog",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FMSEajtXMAMyk7K.webp",
+        "percentage": "73.2%"
+    },
+    {
+        "round": 4,
+        "caption": "Kie\u0142basa z bu\u0142k\u0105 i og\u00f3rkiem konserwowym",
+        "price_text": "POL \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FLE_iw7WYAcr3X1.webp",
+        "percentage": "73.6%"
+    },
+    {
+        "round": 4,
+        "caption": "Matjes herring sandwich",
+        "price_text": "GER \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/F6y79B-WkAAsZTC.webp",
+        "percentage": "24.6%"
+    },
+    {
+        "round": 5,
+        "caption": "Sicilian pizza slice",
+        "price_text": "USA \u2022 \u00a310.20",
+        "image_url": "https://scrandle.com/media/o/F29FfzsXsAAHXw1.webp",
+        "percentage": "5.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken tenders and waffle chips",
+        "price_text": "AUS \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/FLY_euIXoAENE5l.webp",
+        "percentage": "90.9%"
+    },
+    {
+        "round": 6,
+        "caption": "Sonoran hot dog",
+        "price_text": "USA \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/F3DNoDyXkAEV3G0.webp",
+        "percentage": "32.4%"
+    },
+    {
+        "round": 6,
+        "caption": "The Animal burger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GBufK5-WsAAgUbK.webp",
+        "percentage": "85.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Pork and stuffing bap",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/Fcj3xnpXwAINdRh.webp",
+        "percentage": "88.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicken burger",
+        "price_text": "ENG \u2022 \u00a316.10",
+        "image_url": "https://scrandle.com/media/o/FowhH4aWYAAIJ91.webp",
+        "percentage": "12.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Sweet chili and lime shredded chicken flatbread",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/F7b0sDsXIAA5f_1.webp",
+        "percentage": "92.3%"
+    },
+    {
+        "round": 8,
+        "caption": "Pollo a la brasa",
+        "price_text": "ESP \u2022 \u00a32.40",
+        "image_url": "https://scrandle.com/media/o/FReJX0tX0AIjEKb.webp",
+        "percentage": "76.7%"
+    },
+    {
+        "round": 9,
+        "caption": "Acaraj\u00e9",
+        "price_text": "BRA \u2022 \u00a32.40",
+        "image_url": "https://scrandle.com/media/o/FyIn1kUWAAA-gVE.webp",
+        "percentage": "70.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Choripan",
+        "price_text": "ARG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FSlrnRtXwAIMZXe.webp",
+        "percentage": "73.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Dirty dawg",
+        "price_text": "ENG \u2022 \u00a35.75",
+        "image_url": "https://scrandle.com/media/o/F9xsVpAXgAEswS-.webp",
+        "percentage": "90.6%"
+    },
+    {
+        "round": 10,
+        "caption": "Spicy pulled pork roll",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FifzHmAWQAIaSYT.webp",
+        "percentage": "89.6%"
+    }
+]

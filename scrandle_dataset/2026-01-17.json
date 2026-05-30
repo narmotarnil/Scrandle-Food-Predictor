@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Spicy sausage",
+        "price_text": "CZE \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Fxsys16XsAALh2_.webp",
+        "percentage": "83.3%"
+    },
+    {
+        "round": 1,
+        "caption": "Katsu chicken loaded chips",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FQZMM-KacAsv6pr.webp",
+        "percentage": "92.6%"
+    },
+    {
+        "round": 2,
+        "caption": "Meatballs, chips, gravy and mushy peas",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FnvnNHXWIAYtXde.webp",
+        "percentage": "51.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Pie, chips and gravy",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/FfW5nwhX0AAdn2H.webp",
+        "percentage": "81.6%"
+    },
+    {
+        "round": 3,
+        "caption": "Mixed kebab pie",
+        "price_text": "SCO \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Fv7mdH6WwAQPBCs.webp",
+        "percentage": "81.8%"
+    },
+    {
+        "round": 3,
+        "caption": "Zsiros Kenyer",
+        "price_text": "HUN \u2022 \u00a32.20",
+        "image_url": "https://scrandle.com/media/o/FhSU3gZWAAAB5bq.webp",
+        "percentage": "41.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Sushi rolls",
+        "price_text": "AUS \u2022 \u00a36.80",
+        "image_url": "https://scrandle.com/media/o/Fls00CaXEAARIvj.webp",
+        "percentage": "55%"
+    },
+    {
+        "round": 4,
+        "caption": "Choripan",
+        "price_text": "ARG \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/Fww_AnaWIAEg20E.webp",
+        "percentage": "85.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Sausage",
+        "price_text": "CZE \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GeioEEGWsAAqYCf.webp",
+        "percentage": "90.3%"
+    },
+    {
+        "round": 5,
+        "caption": "Burger and pint",
+        "price_text": "ENG \u2022 \u00a312.50",
+        "image_url": "https://scrandle.com/media/o/FwGx70mWwAM_lTv.webp",
+        "percentage": "15%"
+    },
+    {
+        "round": 6,
+        "caption": "Mixed meat",
+        "price_text": "CAM \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FkgW58LUcAAGKh-.webp",
+        "percentage": "44.1%"
+    },
+    {
+        "round": 6,
+        "caption": "Le sandwich lyonnais",
+        "price_text": "FRA \u2022 \u00a35.80",
+        "image_url": "https://scrandle.com/media/o/FOH_2ooXEAAa-1G.webp",
+        "percentage": "73.4%"
+    },
+    {
+        "round": 7,
+        "caption": "BBQ pulled pork burger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/F8E5PDRXwAAqZlm.webp",
+        "percentage": "82.34%"
+    },
+    {
+        "round": 7,
+        "caption": "The hawk burger",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GJiWDgwWcAA8ZMV.webp",
+        "percentage": "77.19%"
+    },
+    {
+        "round": 8,
+        "caption": "Anchovies",
+        "price_text": "ENG \u2022 \u00a326.00",
+        "image_url": "https://scrandle.com/media/o/GjmcuIiWEAoS_IK.webp",
+        "percentage": "13.57%"
+    },
+    {
+        "round": 8,
+        "caption": "Fully loaded fries",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GY_VHRMWMAARcta.webp",
+        "percentage": "73.36%"
+    },
+    {
+        "round": 9,
+        "caption": "Double cheeseburger with bacon",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FTNslBbXoAIcTmH.webp",
+        "percentage": "85.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken tikka and lamb kebab",
+        "price_text": "ENG \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/GHrXpS7WEAAHyR8.webp",
+        "percentage": "91.4%"
+    },
+    {
+        "round": 10,
+        "caption": "Vegan range",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FKHgKeuUcA0L_J6.webp",
+        "percentage": "60.9%"
+    },
+    {
+        "round": 10,
+        "caption": "Bratwurst",
+        "price_text": "GER \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/GDUmNOtWcAA1pG1.webp",
+        "percentage": "79.9%"
+    }
+]

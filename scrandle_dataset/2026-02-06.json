@@ -1,0 +1,100 @@
+[
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GV0tKNaW0AACg_q.webp",
+        "percentage": "29.07%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GV2v4LPWIAAwsuw.webp",
+        "percentage": "39.59%"
+    },
+    {
+        "round": 2,
+        "caption": "Baguette",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GaQjBs5XYAA8oIA.webp",
+        "percentage": "11.95%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheesy Corn Brisketachos",
+        "price_text": "USA \u2022 \u00a314.75",
+        "image_url": "https://scrandle.com/media/o/GrMClRRWcAAqoEU.webp",
+        "percentage": "14.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Ham and cheese panini",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/F2zJJdZXwAAp7ag.webp",
+        "percentage": "12.55%"
+    },
+    {
+        "round": 3,
+        "caption": "Wigan kebab",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FJE_8ViXIA0TjOC.webp",
+        "percentage": "5.1%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FDrXWWcWEAIkwUV.webp",
+        "percentage": "11.69%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken panini",
+        "price_text": "GRE \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/G4Gxlk1WUAAvXf3.webp",
+        "percentage": "9.93%"
+    },
+    {
+        "round": 6,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GaROMmgXwAAMHEv.webp",
+        "percentage": "6.36%"
+    },
+    {
+        "round": 6,
+        "caption": "Cheese and ham panini",
+        "price_text": "ENG \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/FDxr9TWWYAMjdJ8.webp",
+        "percentage": "26.52%"
+    },
+    {
+        "round": 7,
+        "caption": "Skyline nachos",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GLAAuKEWkAAM6Eo.webp",
+        "percentage": "17.11%"
+    },
+    {
+        "round": 8,
+        "caption": "Pie, chips and gravy",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/GmptBBcWEAAdz5T.webp",
+        "percentage": "17.68%"
+    },
+    {
+        "round": 8,
+        "caption": "Ham and cheese panini",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FMmMkGAX0AAVjmK.webp",
+        "percentage": "14.58%"
+    },
+    {
+        "round": 9,
+        "caption": "The \"Moms bad boy\" hot dog",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GjWdQYfXsAAjcSU.webp",
+        "percentage": "26.3%"
+    }
+]

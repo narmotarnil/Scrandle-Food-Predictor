@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Sausage and a pint",
+        "price_text": "POL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Fj3C2MmWQAAy3Ug.webp",
+        "percentage": "92.1%"
+    },
+    {
+        "round": 1,
+        "caption": "Sri Lankan food platter",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FR2_o7PXwAIkq09.webp",
+        "percentage": "93.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Botervlaai",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FooKrvzWACI2zbf.webp",
+        "percentage": "87.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Stroopwafel ice cream",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GNYI6PuWIAAfg5_.webp",
+        "percentage": "90.2%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken Corner Kick Fries",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GOeNbPKWkAAWwsJ.webp",
+        "percentage": "67.37%"
+    },
+    {
+        "round": 3,
+        "caption": "Sushi",
+        "price_text": "QAT \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/j6YO1Uq2.webp",
+        "percentage": "78.11%"
+    },
+    {
+        "round": 4,
+        "caption": "Steak and peppercorn sauce",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GLEPhhoXsAAg-o8.webp",
+        "percentage": "68.05%"
+    },
+    {
+        "round": 4,
+        "caption": "Berries",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/F3ltS9iWIAMCRkv.webp",
+        "percentage": "73.7%"
+    },
+    {
+        "round": 5,
+        "caption": "Iced bun",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Glhij6GWQAAqQg-.webp",
+        "percentage": "64.71%"
+    },
+    {
+        "round": 5,
+        "caption": "Free pint and festive caramel slice",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FHxT0zwWYAMCojI.webp",
+        "percentage": "63.23%"
+    },
+    {
+        "round": 6,
+        "caption": "Lobster, steak, chicken tender and salad",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/IMG_3235.webp",
+        "percentage": "55.84%"
+    },
+    {
+        "round": 6,
+        "caption": "Farmed salmon",
+        "price_text": "ISL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GUd5JvBXMAA1kkI.webp",
+        "percentage": "50.53%"
+    },
+    {
+        "round": 7,
+        "caption": "A red-necked phalarope",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G0j4xTjaQAABnOo.webp",
+        "percentage": "37.56%"
+    },
+    {
+        "round": 7,
+        "caption": "Hot dog with self-serve toppings",
+        "price_text": "NOR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/1000022725.webp",
+        "percentage": "37.25%"
+    },
+    {
+        "round": 8,
+        "caption": "Scotch egg",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G1YmnxXXAAEVZP9.webp",
+        "percentage": "64.17%"
+    },
+    {
+        "round": 8,
+        "caption": "Fish",
+        "price_text": "ESP \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/F5b3ZWoXwAAgeVF.webp",
+        "percentage": "29.74%"
+    },
+    {
+        "round": 9,
+        "caption": "Free hot dog",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/F3DkMXPW4AAVFeP.webp",
+        "percentage": "28.59%"
+    },
+    {
+        "round": 9,
+        "caption": "Free oysters",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GHchd6eX0AA51JJ.webp",
+        "percentage": "26.4%"
+    },
+    {
+        "round": 10,
+        "caption": "A carton of water",
+        "price_text": "TUR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/400683667_368567608846001_5725601550250850200_n.webp",
+        "percentage": "35.96%"
+    },
+    {
+        "round": 10,
+        "caption": "Oysters",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FUqXwEmXsAEoLdE.webp",
+        "percentage": "22.36%"
+    }
+]

@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "The beer bat",
+        "price_text": "USA \u2022 \u00a318.85",
+        "image_url": "https://scrandle.com/media/o/403978264_3531422067105287_8256053624347911457_n.webp",
+        "percentage": "59.43%"
+    },
+    {
+        "round": 1,
+        "caption": "Water in a box",
+        "price_text": "ENG \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/GxV6n2MXoAA38-n.webp",
+        "percentage": "24.8%"
+    },
+    {
+        "round": 2,
+        "caption": "A pint of Guinness",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GV2Ke4GXYAAD5kD.webp",
+        "percentage": "45.72%"
+    },
+    {
+        "round": 2,
+        "caption": "A can of Broken Heels",
+        "price_text": "USA \u2022 \u00a314.90",
+        "image_url": "https://scrandle.com/media/o/G4M2nz_XUAAJVnL.webp",
+        "percentage": "24.37%"
+    },
+    {
+        "round": 3,
+        "caption": "Two pints",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/306514181_1532466033851328_5275662367375559721_n.webp",
+        "percentage": "15.21%"
+    },
+    {
+        "round": 3,
+        "caption": "64 pints of Grolsch",
+        "price_text": "NED \u2022 \u00a3279.00",
+        "image_url": "https://scrandle.com/media/o/GlStBmEXcAAe0Wq.webp",
+        "percentage": "56.06%"
+    },
+    {
+        "round": 4,
+        "caption": "A pint of Stella",
+        "price_text": "CAN \u2022 \u00a311.00",
+        "image_url": "https://scrandle.com/media/o/Fv8-QtxX0AEFu9R.webp",
+        "percentage": "42.06%"
+    },
+    {
+        "round": 4,
+        "caption": "A pint of Peroni",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GW5Q4WXWYAAfqXe.webp",
+        "percentage": "48.26%"
+    },
+    {
+        "round": 5,
+        "caption": "A pint of beer",
+        "price_text": "GER \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/F-GHzhWWcAAicvh.webp",
+        "percentage": "53.72%"
+    },
+    {
+        "round": 5,
+        "caption": "Caramel waffle espresso martini",
+        "price_text": "USA \u2022 \u00a323.70",
+        "image_url": "https://scrandle.com/media/o/G2rgziuXUAA6zyM.webp",
+        "percentage": "34.06%"
+    },
+    {
+        "round": 6,
+        "caption": "Camden Helles",
+        "price_text": "ENG \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/GVv0BVRXEAEh-gk.webp",
+        "percentage": "56.88%"
+    },
+    {
+        "round": 6,
+        "caption": "Vodka and mint slush",
+        "price_text": "GER \u2022 \u00a33.10",
+        "image_url": "https://scrandle.com/media/o/375883050_1008680263808994_8782814372900131446_n.webp",
+        "percentage": "44.23%"
+    },
+    {
+        "round": 7,
+        "caption": "Camden Town Stout",
+        "price_text": "ENG \u2022 \u00a37.95",
+        "image_url": "https://scrandle.com/media/o/GZSV-8iXQAAfzM3.webp",
+        "percentage": "33.64%"
+    },
+    {
+        "round": 7,
+        "caption": "A carton of water",
+        "price_text": "TUR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/400683667_368567608846001_5725601550250850200_n.webp",
+        "percentage": "18.62%"
+    },
+    {
+        "round": 8,
+        "caption": "Pint of Bittersweet Mint",
+        "price_text": "USA \u2022 \u00a37.65",
+        "image_url": "https://scrandle.com/media/o/GaWh1owW4AAvBvx.webp",
+        "percentage": "43.52%"
+    },
+    {
+        "round": 8,
+        "caption": "Two cans of Modelo",
+        "price_text": "USA \u2022 \u00a328.35",
+        "image_url": "https://scrandle.com/media/o/GZrvW3dWkA8HZv2.webp",
+        "percentage": "21.58%"
+    },
+    {
+        "round": 9,
+        "caption": "Can of Stella",
+        "price_text": "USA \u2022 \u00a311.90",
+        "image_url": "https://scrandle.com/media/o/Fbj8NouXwAI-7R0.webp",
+        "percentage": "20.14%"
+    },
+    {
+        "round": 9,
+        "caption": "A bottle of water",
+        "price_text": "ENG \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/GQN0h94WQAAB7nb.webp",
+        "percentage": "13.19%"
+    },
+    {
+        "round": 10,
+        "caption": "A pint of Staropramen",
+        "price_text": "SCO \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GV0o5ctWAAAf0oo.webp",
+        "percentage": "48.14%"
+    },
+    {
+        "round": 10,
+        "caption": "FC Seoul Beer",
+        "price_text": "KOR \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FZuOLZlX0AETjHl.webp",
+        "percentage": "50.97%"
+    }
+]

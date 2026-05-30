@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Chicken and mushroom pukka pie",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FuLe6CbWABc1Xf-.webp",
+        "percentage": "27.45%"
+    },
+    {
+        "round": 1,
+        "caption": "Double cheeseburger",
+        "price_text": "MEX \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FR3iRXMX0AEnfXu.webp",
+        "percentage": "58.59%"
+    },
+    {
+        "round": 2,
+        "caption": "Wigan kebab",
+        "price_text": "SCO \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FKNNqBFWUAQPsba.webp",
+        "percentage": "53.7%"
+    },
+    {
+        "round": 2,
+        "caption": "Spicy steak sandwich",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FnGq7MlX0AAnx6G.webp",
+        "percentage": "76.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Sausage in a flat bread",
+        "price_text": "NOR \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FR7UfK5XMAMSe4P.webp",
+        "percentage": "30.4%"
+    },
+    {
+        "round": 3,
+        "caption": "Pizza as ordered by Lionel Messi",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G2cKsByWIAADecY.webp",
+        "percentage": "25.16%"
+    },
+    {
+        "round": 4,
+        "caption": "The pea dog",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FDiUiRpWUAcREfD.webp",
+        "percentage": "14.84%"
+    },
+    {
+        "round": 4,
+        "caption": "Pizza",
+        "price_text": "ENG \u2022 \u00a37.95",
+        "image_url": "https://scrandle.com/media/o/Ggtv5yBXUAAo4Kf.webp",
+        "percentage": "55.71%"
+    },
+    {
+        "round": 5,
+        "caption": "Chicken bites and chips",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FG-UXSaXwAA_Luz.webp",
+        "percentage": "43.68%"
+    },
+    {
+        "round": 6,
+        "caption": "Burger with gherkins",
+        "price_text": "ENG \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/FvXuafeWAAA5TJI.webp",
+        "percentage": "9.6%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/FNl1iJvXwAMxM1s.webp",
+        "percentage": "19.8%"
+    },
+    {
+        "round": 7,
+        "caption": "Burger",
+        "price_text": "ENG \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/Fw5-4mZXoAI_j5r.webp",
+        "percentage": "20.07%"
+    },
+    {
+        "round": 7,
+        "caption": "Battered chips",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FHoB8NVX0AokYXm.webp",
+        "percentage": "35.4%"
+    },
+    {
+        "round": 8,
+        "caption": "1/2lb bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FZVvSPkXwAI3_Uy.webp",
+        "percentage": "75.09%"
+    },
+    {
+        "round": 8,
+        "caption": "Jerk chicken",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Gt0rjbQX0AASW5w.webp",
+        "percentage": "84.33%"
+    },
+    {
+        "round": 9,
+        "caption": "Pie, mash and gravy",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FTD_pb8XEAAJ_fC.webp",
+        "percentage": "31.16%"
+    },
+    {
+        "round": 9,
+        "caption": "Chicken Balti Pie",
+        "price_text": "ENG \u2022 \u00a310.20",
+        "image_url": "https://scrandle.com/media/o/GYqAtRVXQAAXSE7.webp",
+        "percentage": "41.71%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GWEek2CWQAAp6qc.webp",
+        "percentage": "13.81%"
+    },
+    {
+        "round": 10,
+        "caption": "Cajun Chicken wrap",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GZEk4YcWUAABZQQ.webp",
+        "percentage": "34.84%"
+    }
+]

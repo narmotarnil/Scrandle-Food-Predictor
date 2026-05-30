@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Walking on Sunshine Freakshake",
+        "price_text": "USA \u2022 \u00a311.40",
+        "image_url": "https://scrandle.com/media/o/GXypNm_XYAAZEGq.webp",
+        "percentage": "54.48%"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FDgMlOEXoAMzx4D.webp",
+        "percentage": "21.62%"
+    },
+    {
+        "round": 2,
+        "caption": "The Steyning stack",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FE0dMwvX0AMWk5J.webp",
+        "percentage": "82.98%"
+    },
+    {
+        "round": 2,
+        "caption": "Gyros",
+        "price_text": "AUS \u2022 \u00a38.65",
+        "image_url": "https://scrandle.com/media/o/GUSt08kasAE2263.webp",
+        "percentage": "68.66%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken pie",
+        "price_text": "ENG \u2022 \u00a35.25",
+        "image_url": "https://scrandle.com/media/o/GdVSMN-XMAAknTz.webp",
+        "percentage": "36.13%"
+    },
+    {
+        "round": 3,
+        "caption": "Jerk chicken",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FdHId-UWAAAVu2l.webp",
+        "percentage": "56.07%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/Fl39rq4XkAEKli6.webp",
+        "percentage": "15.52%"
+    },
+    {
+        "round": 4,
+        "caption": "Christmas dinner in a cup",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GfVN2ngWwAAxBFM.webp",
+        "percentage": "21.84%"
+    },
+    {
+        "round": 5,
+        "caption": "Roast beef roll",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GO_ve2UW8AIH6ja.webp",
+        "percentage": "36.92%"
+    },
+    {
+        "round": 5,
+        "caption": "Pepperoni pizza",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FF3ZGCWWUAklmvo.webp",
+        "percentage": "59.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Sausage",
+        "price_text": "GER \u2022 \u00a33.30",
+        "image_url": "https://scrandle.com/media/o/GnPJFyTWMAEZ_c2.webp",
+        "percentage": "50.8%"
+    },
+    {
+        "round": 6,
+        "caption": "Chicken burger",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/F71LUS2WAAA3w_h.webp",
+        "percentage": "17.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Pie, mash, peas and gravy",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GTZnv6zW0AA1-bv.webp",
+        "percentage": "40.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Pie and peas",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GmF3XG4WsAA86b-.webp",
+        "percentage": "12.83%"
+    },
+    {
+        "round": 8,
+        "caption": "Hash n Load Meal",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FvmzxG3XsAEwDkm.webp",
+        "percentage": "31.87%"
+    },
+    {
+        "round": 8,
+        "caption": "Sweet chili and lime shredded chicken flatbread",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Gg8OgyeW0AAXh2Q.webp",
+        "percentage": "83.72%"
+    },
+    {
+        "round": 9,
+        "caption": "Steak and gravy pie",
+        "price_text": "SCO \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/Gv6cNN-WAAAA3aq.webp",
+        "percentage": "88.4%"
+    },
+    {
+        "round": 9,
+        "caption": "Special steak rice meal",
+        "price_text": "JPN \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/F35Fqt1XcAEsS5a.webp",
+        "percentage": "95.9%"
+    },
+    {
+        "round": 10,
+        "caption": "10-inch sausage roll",
+        "price_text": "ENG \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/F3VcqEJWwAEsrBp.webp",
+        "percentage": "92.9%"
+    },
+    {
+        "round": 10,
+        "caption": "Lechona",
+        "price_text": "COL \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/Fvo6drCWIAMFaaM.webp",
+        "percentage": "85.5%"
+    }
+]

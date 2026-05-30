@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Bao buns",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GNo745CWcAEb7j_.webp",
+        "percentage": "80.24%"
+    },
+    {
+        "round": 1,
+        "caption": "Slider box",
+        "price_text": "USA \u2022 \u00a318.55",
+        "image_url": "https://scrandle.com/media/o/GLPkYB5XUAAq5mn.webp",
+        "percentage": "74.75%"
+    },
+    {
+        "round": 2,
+        "caption": "Sharer box",
+        "price_text": "ENG \u2022 \u00a319.00",
+        "image_url": "https://scrandle.com/media/o/GDGk-m7XYAALuaH.webp",
+        "percentage": "81.35%"
+    },
+    {
+        "round": 2,
+        "caption": "Fried banana",
+        "price_text": "BRA \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FSQusvPXMAA6rOm_Pn5rUbo.webp",
+        "percentage": "37.49%"
+    },
+    {
+        "round": 3,
+        "caption": "Garlic and tomato sausage and scrambled tofu bap",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/FdrLYXlWQAEVjZS.webp",
+        "percentage": "77.94%"
+    },
+    {
+        "round": 3,
+        "caption": "Cubano sandwich",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GnZPkZNWMAAMH_e.webp",
+        "percentage": "36.22%"
+    },
+    {
+        "round": 4,
+        "caption": "Pulled pork bap",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FIltlcmX0AUWPEG.webp",
+        "percentage": "44.86%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FJPxlduWQAAxxS4.webp",
+        "percentage": "28.83%"
+    },
+    {
+        "round": 5,
+        "caption": "Bacon cheese burger",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/Ggc-lBgXsAA3Dm1.webp",
+        "percentage": "83.06%"
+    },
+    {
+        "round": 5,
+        "caption": "Hot pork pie",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GKFT0VKWYAAMyEY.webp",
+        "percentage": "35.34%"
+    },
+    {
+        "round": 6,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a34.30",
+        "image_url": "https://scrandle.com/media/o/Fp_gOMJX0AAf32c.webp",
+        "percentage": "6.4%"
+    },
+    {
+        "round": 6,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FSAe0L4XwAA6IZ6.webp",
+        "percentage": "13.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Double chicken n bacon smash burger",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/Gk5fYHaXkAA9JLV.webp",
+        "percentage": "71.29%"
+    },
+    {
+        "round": 7,
+        "caption": "Jerk chicken",
+        "price_text": "ENG \u2022 \u00a312.50",
+        "image_url": "https://scrandle.com/media/o/GCX-whyXoAAN7VO.webp",
+        "percentage": "48.21%"
+    },
+    {
+        "round": 8,
+        "caption": "Pie and mash",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/F4JDiWea0AAGpTB.webp",
+        "percentage": "42.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/FNl1iJvXwAMxM1s.webp",
+        "percentage": "19.8%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a311.95",
+        "image_url": "https://scrandle.com/media/o/GaQeSy5XkAA9f1R.webp",
+        "percentage": "16.86%"
+    },
+    {
+        "round": 9,
+        "caption": "Zsiros kenyer",
+        "price_text": "HUN \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/F2J8a8SXUAA5mLF.webp",
+        "percentage": "30.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Zsiros kenyer",
+        "price_text": "HUN \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FNrDkJcWQAIOVbq_hnFWktv.webp",
+        "percentage": "25.61%"
+    },
+    {
+        "round": 10,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FeaoSp1XwAEF7_B.webp",
+        "percentage": "74.44%"
+    }
+]

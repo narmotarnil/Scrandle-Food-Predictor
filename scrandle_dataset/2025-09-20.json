@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FMYl1kcXEAIosHo.webp",
+        "percentage": "30.9%"
+    },
+    {
+        "round": 1,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a34.25",
+        "image_url": "https://scrandle.com/media/o/FPaliYgX0AUZ1Q0.webp",
+        "percentage": "11.8%"
+    },
+    {
+        "round": 2,
+        "caption": "S\u00e1nguche de potito",
+        "price_text": "CHI \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/FQilBf8XEAA8IVi.webp",
+        "percentage": "32.5%"
+    },
+    {
+        "round": 3,
+        "caption": "Pizza",
+        "price_text": "ENG \u2022 \u00a319.95",
+        "image_url": "https://scrandle.com/media/o/FRBao9tX0AAy42N.webp",
+        "percentage": "18.6%"
+    },
+    {
+        "round": 3,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/F9TBj-TXoAAVMcE.webp",
+        "percentage": "6.2%"
+    },
+    {
+        "round": 4,
+        "caption": "Steak pie, peas and gravy",
+        "price_text": "ENG \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/FJx5_WFWYAI5QcF.webp",
+        "percentage": "21.1%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FRnLtjeX0AAbsFp.webp",
+        "percentage": "14.1%"
+    },
+    {
+        "round": 5,
+        "caption": "Curry in a cup",
+        "price_text": "ENG \u2022 \u00a37.65",
+        "image_url": "https://scrandle.com/media/o/FmnbTcqXEAI5TzC.webp",
+        "percentage": "76.7%"
+    },
+    {
+        "round": 5,
+        "caption": "Currywurst",
+        "price_text": "GER \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/Fvr9v8YWwAEU_q-.webp",
+        "percentage": "90.5%"
+    },
+    {
+        "round": 6,
+        "caption": "The gaffer burger",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/GVMh_OaXYAA1C0e.webp",
+        "percentage": "92.1%"
+    },
+    {
+        "round": 6,
+        "caption": "Pepperoni and cheese rolls",
+        "price_text": "USA \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/FpxW_4zWYAEU2iK.webp",
+        "percentage": "77.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicken tenders",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/GbTiJAsXsAAbZPJ.webp",
+        "percentage": "94.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Balti pie",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/Fiu7kK_XgAInh9x.webp",
+        "percentage": "83.6%"
+    },
+    {
+        "round": 8,
+        "caption": "Mozzarella sticks",
+        "price_text": "GER \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/Fp-bS51X0AA3fya.webp",
+        "percentage": "74.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Chorizo hot dog",
+        "price_text": "CZE \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FqjIJuJXgAIrQ3V.webp",
+        "percentage": "88.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Nachos and dips",
+        "price_text": "ESP \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FQtKSYKWUAs8Ig_.webp",
+        "percentage": "32.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot dog",
+        "price_text": "IRL \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FzA2tOsWYAMieTQ.webp",
+        "percentage": "9.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Kebapi Roll",
+        "price_text": "ENG \u2022 \u00a35.40",
+        "image_url": "https://scrandle.com/media/o/FsDPBoCXoAEx01a.webp",
+        "percentage": "85.1%"
+    },
+    {
+        "round": 10,
+        "caption": "Cueritos",
+        "price_text": "MEX \u2022 \u00a31.20",
+        "image_url": "https://scrandle.com/media/o/FM-Fb-PWUAMkgcw.webp",
+        "percentage": "26.8%"
+    }
+]

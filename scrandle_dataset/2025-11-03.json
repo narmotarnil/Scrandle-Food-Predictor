@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Ice cream sandwich",
+        "price_text": "IDN \u2022 \u00a30.45",
+        "image_url": "https://scrandle.com/media/o/GppJDzbXcAAbnAm.webp",
+        "percentage": "34.21%"
+    },
+    {
+        "round": 1,
+        "caption": "Bratwurst",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GuCJC7dWEAACmiI.webp",
+        "percentage": "60.73%"
+    },
+    {
+        "round": 2,
+        "caption": "Roast potatoes with beef gravy",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GV0i6ZnWAAAsiah_cErKHW1.webp",
+        "percentage": "59.07%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FJZoHJtWQAIhqyz.webp",
+        "percentage": "53.85%"
+    },
+    {
+        "round": 3,
+        "caption": "Steak pie, peas and gravy",
+        "price_text": "ENG \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/FJx5_WFWYAI5QcF.webp",
+        "percentage": "21.1%"
+    },
+    {
+        "round": 3,
+        "caption": "Pork rib burger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GZIVJyAX0AAMczK.webp",
+        "percentage": "10%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/Fp1JcyRWYAAWfoa.webp",
+        "percentage": "24.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Koupes",
+        "price_text": "CYP \u2022 \u00a32.57",
+        "image_url": "https://scrandle.com/media/o/GZisKX_WoA4Z8uH.webp",
+        "percentage": "37%"
+    },
+    {
+        "round": 5,
+        "caption": "Carne asada loaded nachos",
+        "price_text": "USA \u2022 \u00a316.50",
+        "image_url": "https://scrandle.com/media/o/Fg12Li8X0AAG-Et.webp",
+        "percentage": "64%"
+    },
+    {
+        "round": 5,
+        "caption": "Buffalo chicken",
+        "price_text": "NZL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gw9nSsiXoAAK0L1.webp",
+        "percentage": "95.81%"
+    },
+    {
+        "round": 6,
+        "caption": "Steak and fries",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/GsXDAQrXoAANv37.webp",
+        "percentage": "75.88%"
+    },
+    {
+        "round": 6,
+        "caption": "Chicken and chips",
+        "price_text": "AUS \u2022 \u00a37.25",
+        "image_url": "https://scrandle.com/media/o/GLlmjnvbgAA-22l.webp",
+        "percentage": "66.59%"
+    },
+    {
+        "round": 7,
+        "caption": "BBQ chicken nachos",
+        "price_text": "USA \u2022 \u00a311.80",
+        "image_url": "https://scrandle.com/media/o/GNqJFEvXIAAcbTQ.webp",
+        "percentage": "67.21%"
+    },
+    {
+        "round": 7,
+        "caption": "Vegan pie and chips",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FvH0nnBXsAARbRH.webp",
+        "percentage": "48.15%"
+    },
+    {
+        "round": 8,
+        "caption": "Beef pie",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FE42QUVXsAoUAXf.webp",
+        "percentage": "14.44%"
+    },
+    {
+        "round": 8,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Gf5hhmyWAAAfe7-.webp",
+        "percentage": "25.36%"
+    },
+    {
+        "round": 9,
+        "caption": "Apple and mince pie crumble",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gf05BHOWcAA3tns.webp",
+        "percentage": "26.16%"
+    },
+    {
+        "round": 9,
+        "caption": "Jerk chicken and rice",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FG9q57WWQAY2GLu.webp",
+        "percentage": "67.46%"
+    },
+    {
+        "round": 10,
+        "caption": "Chips, peas and gravy",
+        "price_text": "ENG \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FX4APAIWAAA0xGN.webp",
+        "percentage": "34.66%"
+    },
+    {
+        "round": 10,
+        "caption": "Chicken carvery",
+        "price_text": "ENG \u2022 \u00a312.50",
+        "image_url": "https://scrandle.com/media/o/GYQvpRFXAAAtPMG.webp",
+        "percentage": "59.83%"
+    }
+]

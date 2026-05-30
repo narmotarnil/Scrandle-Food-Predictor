@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Cheesy garlic bread",
+        "price_text": "USA \u2022 \u00a312.80",
+        "image_url": "https://scrandle.com/media/o/FxzAO2TWcAAkahG.webp",
+        "percentage": "74.3%"
+    },
+    {
+        "round": 1,
+        "caption": "Pulled pork cheese fries",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/Fh8b8Y5XoAA9D1T.webp",
+        "percentage": "79.3%"
+    },
+    {
+        "round": 2,
+        "caption": "Long fries with cheese",
+        "price_text": "JPN \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FuEYN2rWYAY62E9.webp",
+        "percentage": "71.8%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FVjY7SaWYAE7F9l.webp",
+        "percentage": "72.6%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheesy bacon fries",
+        "price_text": "USA \u2022 \u00a310.20",
+        "image_url": "https://scrandle.com/media/o/F7hn-ZWW8AEmTjd.webp",
+        "percentage": "71.6%"
+    },
+    {
+        "round": 3,
+        "caption": "Ham and cheese toastie",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Fg4dkwGXEAATh2E.webp",
+        "percentage": "71.6%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheesy bacon chips",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FnLei3hXEBwJbAf.webp",
+        "percentage": "68.6%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FODb_jkXoAUE73p.webp",
+        "percentage": "71.2%"
+    },
+    {
+        "round": 5,
+        "caption": "Chilli cheese fries",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FO3oTloXwAUa6i7.webp",
+        "percentage": "63.8%"
+    },
+    {
+        "round": 5,
+        "caption": "Bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/FjD60dYWAAEm8zt.webp",
+        "percentage": "58.1%"
+    },
+    {
+        "round": 6,
+        "caption": "Curry cheese chips",
+        "price_text": "IRL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FWWhk41WAAEegRR.webp",
+        "percentage": "55.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FkhL8shWIAAmLQv.webp",
+        "percentage": "48.2%"
+    },
+    {
+        "round": 7,
+        "caption": "Cheeseburger and cheesy chips",
+        "price_text": "FRA \u2022 \u00a318.00",
+        "image_url": "https://scrandle.com/media/o/FLtPmfgXIAEnWVz.webp",
+        "percentage": "32.1%"
+    },
+    {
+        "round": 7,
+        "caption": "Bacon cheese fries",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/F7Ck1p0WsAATe6_.webp",
+        "percentage": "29.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FQJ_9cXXoAk9QJO.webp",
+        "percentage": "26.1%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheesy hot dog",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/F0IeCYDX0AAVD22.webp",
+        "percentage": "23.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FSAe0L4XwAA6IZ6.webp",
+        "percentage": "13.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FigWO2zWIAIS2D8.webp",
+        "percentage": "13.8%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheesy nachos",
+        "price_text": "ENG \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/Fcnb0c5WIAEbJSW.webp",
+        "percentage": "8.6%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FkX2cKqX0BEAj6F.webp",
+        "percentage": "11.5%"
+    }
+]

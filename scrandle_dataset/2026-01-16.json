@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Salted pretzel",
+        "price_text": "USA \u2022 \u00a33.80",
+        "image_url": "https://scrandle.com/media/o/Pretzel_with_Cheese.webp",
+        "percentage": "38.05%"
+    },
+    {
+        "round": 1,
+        "caption": "Poutine",
+        "price_text": "CAN \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/image0.webp",
+        "percentage": "59.93%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a310.45",
+        "image_url": "https://scrandle.com/media/o/IMG_3917.webp",
+        "percentage": "44.84%"
+    },
+    {
+        "round": 2,
+        "caption": "Chicago-style hot dog",
+        "price_text": "USA \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/IMG_7229.webp",
+        "percentage": "27.74%"
+    },
+    {
+        "round": 3,
+        "caption": "Chicken tenders with fries",
+        "price_text": "USA \u2022 \u00a312.75",
+        "image_url": "https://scrandle.com/media/o/Carolina_Hurricanes_Chicken_Tenders_with_Fries.webp",
+        "percentage": "57.55%"
+    },
+    {
+        "round": 3,
+        "caption": "Crab sandwich",
+        "price_text": "USA \u2022 \u00a316.50",
+        "image_url": "https://scrandle.com/media/o/image.webp",
+        "percentage": "73.37%"
+    },
+    {
+        "round": 4,
+        "caption": "Skin-on chips",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/1000005008.webp",
+        "percentage": "54.42%"
+    },
+    {
+        "round": 4,
+        "caption": "Chicken goujons and chips",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/1000079318.webp",
+        "percentage": "62.07%"
+    },
+    {
+        "round": 5,
+        "caption": "Aubergine and mushroom katsu curry",
+        "price_text": "ENG \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/IMG_1364.webp",
+        "percentage": "42.43%"
+    },
+    {
+        "round": 5,
+        "caption": "Hot dog with self-serve toppings",
+        "price_text": "NOR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/1000022725.webp",
+        "percentage": "43.98%"
+    },
+    {
+        "round": 6,
+        "caption": "Veggie pizza",
+        "price_text": "CHI \u2022 \u00a319.80",
+        "image_url": "https://scrandle.com/media/o/chile_scrandle.webp",
+        "percentage": "59.69%"
+    },
+    {
+        "round": 6,
+        "caption": "Lemon water, sausage and a sandwich",
+        "price_text": "CHN \u2022 \u00a36.65",
+        "image_url": "https://scrandle.com/media/o/1000008065.webp",
+        "percentage": "57.65%"
+    },
+    {
+        "round": 7,
+        "caption": "Polish sausage",
+        "price_text": "USA \u2022 \u00a36.35",
+        "image_url": "https://scrandle.com/media/o/b75a760780f4.webp",
+        "percentage": "48.84%"
+    },
+    {
+        "round": 7,
+        "caption": "Glystarkes and beer",
+        "price_text": "CYP \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/G6vx_RvXUAAtTl_.webp",
+        "percentage": "36.34%"
+    },
+    {
+        "round": 8,
+        "caption": "Ice cream sandwich",
+        "price_text": "USA \u2022 \u00a33.75",
+        "image_url": "https://scrandle.com/media/o/20230916_190644.webp",
+        "percentage": "57.15%"
+    },
+    {
+        "round": 8,
+        "caption": "Smoked turkey leg",
+        "price_text": "USA \u2022 \u00a37.60",
+        "image_url": "https://scrandle.com/media/o/IMG_2193.webp",
+        "percentage": "30.38%"
+    },
+    {
+        "round": 9,
+        "caption": "Burger",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FaTqnr2XwAQcOxX.webp",
+        "percentage": "9.45%"
+    },
+    {
+        "round": 9,
+        "caption": "Carne asada nacho helmet",
+        "price_text": "USA \u2022 \u00a315.75",
+        "image_url": "https://scrandle.com/media/o/uhghc9cvddtf1.webp",
+        "percentage": "54.29%"
+    },
+    {
+        "round": 10,
+        "caption": "Philly cheesesteak hot dog",
+        "price_text": "USA \u2022 \u00a310.50",
+        "image_url": "https://scrandle.com/media/o/IMG_1742.webp",
+        "percentage": "62.88%"
+    },
+    {
+        "round": 10,
+        "caption": "Tomahawk platter",
+        "price_text": "USA \u2022 \u00a3113.00",
+        "image_url": "https://scrandle.com/media/o/G4RtCl8XkAAC9bv.webp",
+        "percentage": "45.62%"
+    }
+]
