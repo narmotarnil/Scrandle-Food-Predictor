@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Lasagna",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FMXSOy1WYAM3ekJ.webp",
+        "percentage": "13.67%"
+    },
+    {
+        "round": 1,
+        "caption": "Chips and curry",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GVwWbqAWcAAkiDg.webp",
+        "percentage": "43.12%"
+    },
+    {
+        "round": 2,
+        "caption": "Popcorn",
+        "price_text": "USA \u2022 \u00a317.30",
+        "image_url": "https://scrandle.com/media/o/f198ef293302e81af20e32f38006ff25.webp",
+        "percentage": "42.78%"
+    },
+    {
+        "round": 2,
+        "caption": "Jerk chicken",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/GXDltDqXcAAxK7N_Lj81M64.webp",
+        "percentage": "71.32%"
+    },
+    {
+        "round": 3,
+        "caption": "Potatoes",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/d2b3ff7032e5343955ccb77ca42f9cef.webp",
+        "percentage": "38.64%"
+    },
+    {
+        "round": 3,
+        "caption": "Spinach fatayer",
+        "price_text": "QAT \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FVPLR4rWAAMJUe8.webp",
+        "percentage": "51.14%"
+    },
+    {
+        "round": 4,
+        "caption": "Fried banana",
+        "price_text": "BRA \u2022 \u00a31.00",
+        "image_url": "https://scrandle.com/media/o/FSQusvPXMAA6rOm_Pn5rUbo.webp",
+        "percentage": "30.44%"
+    },
+    {
+        "round": 4,
+        "caption": "Spicy samosas",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FQeC8yEWYAIcXr9.webp",
+        "percentage": "41.42%"
+    },
+    {
+        "round": 5,
+        "caption": "Cheeseburger",
+        "price_text": "AUS \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/5901b9f9c825d3d666389dde8bd818a0.webp",
+        "percentage": "27.42%"
+    },
+    {
+        "round": 5,
+        "caption": "Fish finger baguette",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GtF9Vf9XgAANecu.webp",
+        "percentage": "48.51%"
+    },
+    {
+        "round": 6,
+        "caption": "Chicken curry and rice",
+        "price_text": "IRL \u2022 \u00a39.95",
+        "image_url": "https://scrandle.com/media/o/GTMPEW8WUAAf-OK.webp",
+        "percentage": "59.72%"
+    },
+    {
+        "round": 6,
+        "caption": "Churro",
+        "price_text": "JPN \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/GoTlZ6DWsAAoc8Y.webp",
+        "percentage": "38.89%"
+    },
+    {
+        "round": 7,
+        "caption": "Cheeseburger and fries",
+        "price_text": "USA \u2022 \u00a39.60",
+        "image_url": "https://scrandle.com/media/o/23a63cf1fe59ff8258ea763abc0c9e03.webp",
+        "percentage": "38.13%"
+    },
+    {
+        "round": 7,
+        "caption": "Suckling pig sandwich",
+        "price_text": "POR \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/GruYHdkW0AAjMWo.webp",
+        "percentage": "11.02%"
+    },
+    {
+        "round": 8,
+        "caption": "Bacon cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/F4eLIYCXMAAhSNs.webp",
+        "percentage": "56.2%"
+    },
+    {
+        "round": 8,
+        "caption": "Bratwurst with mustard",
+        "price_text": "GER \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/e01ef278b0f24cb65d4eaef0e3a4361b.webp",
+        "percentage": "36.73%"
+    },
+    {
+        "round": 9,
+        "caption": "Curry chips and cheesy dog",
+        "price_text": "IRL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GSUBXDzXcAApyIN.webp",
+        "percentage": "32.82%"
+    },
+    {
+        "round": 9,
+        "caption": "Pompey pie",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GKBNub4WcAAbLHh.webp",
+        "percentage": "25.98%"
+    },
+    {
+        "round": 10,
+        "caption": "A slice of Dominos pizza",
+        "price_text": "ISL \u2022 \u00a32.79",
+        "image_url": "https://scrandle.com/media/o/GqCtnfAXMAAY3sB.webp",
+        "percentage": "18.21%"
+    },
+    {
+        "round": 10,
+        "caption": "Dirty fries",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GZEMZ1cXsAAGM0I.webp",
+        "percentage": "41.72%"
+    }
+]

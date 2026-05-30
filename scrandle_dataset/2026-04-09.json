@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Chili chicken wrap",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FW1w3BIXwAEjUkA.webp",
+        "percentage": "14.5%"
+    },
+    {
+        "round": 1,
+        "caption": "P\u00f8lse med lompe",
+        "price_text": "NOR \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FueqrWPXgAEIrMC.webp",
+        "percentage": "33.4%"
+    },
+    {
+        "round": 2,
+        "caption": "M&M's",
+        "price_text": "USA \u2022 \u00a34.60",
+        "image_url": "https://scrandle.com/media/o/GZO9ARgWQAAPO88.webp",
+        "percentage": "21.56%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/IMG_6541.webp",
+        "percentage": "15.38%"
+    },
+    {
+        "round": 3,
+        "caption": "Pulled pork sandwich",
+        "price_text": "BRA \u2022 \u00a33.60",
+        "image_url": "https://scrandle.com/media/o/F10SFicXoAUsHMb.webp",
+        "percentage": "87.7%"
+    },
+    {
+        "round": 3,
+        "caption": "Salt and pepper chicken",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GW-DmtnXgAAQ5WT.webp",
+        "percentage": "93.8%"
+    },
+    {
+        "round": 4,
+        "caption": "Local farm ice cream",
+        "price_text": "JPN \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/GU38_HsXQAAfPIv.webp",
+        "percentage": "65.75%"
+    },
+    {
+        "round": 4,
+        "caption": "Charlie's way meal",
+        "price_text": "ENG \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/GzTCvefWoAAHfBI.webp",
+        "percentage": "83.9%"
+    },
+    {
+        "round": 5,
+        "caption": "Teriyaki chicken BBQ bowl",
+        "price_text": "USA \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/F1xOLw6XgAAS6ru.webp",
+        "percentage": "57.89%"
+    },
+    {
+        "round": 5,
+        "caption": "A\u00e7a\u00ed and M&M",
+        "price_text": "BRA \u2022 \u00a31.70",
+        "image_url": "https://scrandle.com/media/o/18a%C3%A7a%C3%AD.webp",
+        "percentage": "37.28%"
+    },
+    {
+        "round": 6,
+        "caption": "Sausage breakfast pie and red pepper frittata breakfast",
+        "price_text": "ENG \u2022 \u00a399.00",
+        "image_url": "https://scrandle.com/media/o/FS8yUU7XEAAeDLO.webp",
+        "percentage": "56.6%"
+    },
+    {
+        "round": 6,
+        "caption": "Toad in the hole",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GMlqqJKXAAAW2xz.webp",
+        "percentage": "61.76%"
+    },
+    {
+        "round": 7,
+        "caption": "\"Hooper Special\"",
+        "price_text": "IRL \u2022 \u00a38.60",
+        "image_url": "https://scrandle.com/media/o/GoUIfuIWQAAbp-i.webp",
+        "percentage": "51.43%"
+    },
+    {
+        "round": 7,
+        "caption": "Hot dog",
+        "price_text": "IOM \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GS7uJ0eW8AA9KiT.webp",
+        "percentage": "19.11%"
+    },
+    {
+        "round": 8,
+        "caption": "Eggs with onion and chili",
+        "price_text": "IND \u2022 \u00a30.40",
+        "image_url": "https://scrandle.com/media/o/FoDOH6daMAUZAJB.webp",
+        "percentage": "43.09%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheeseburger",
+        "price_text": "FRA \u2022 \u00a314.70",
+        "image_url": "https://scrandle.com/media/o/IMG_2089.webp",
+        "percentage": "62.66%"
+    },
+    {
+        "round": 9,
+        "caption": "Mango with tajin and chamoy",
+        "price_text": "USA \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/GULQt_0WEAABrRq.webp",
+        "percentage": "50.19%"
+    },
+    {
+        "round": 9,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a35.60",
+        "image_url": "https://scrandle.com/media/o/FTJqQl-XsAAQMLM.webp",
+        "percentage": "61.02%"
+    },
+    {
+        "round": 10,
+        "caption": "Seekh kebab roll",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FdmUrS2XkBQGKcw.webp",
+        "percentage": "64.25%"
+    },
+    {
+        "round": 10,
+        "caption": "Fried chicken",
+        "price_text": "ENG \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GaW6amUWwAA4mSX.webp",
+        "percentage": "24.44%"
+    }
+]

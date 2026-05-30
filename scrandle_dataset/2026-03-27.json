@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Chicken tenders and fries",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/a94d1814b6259fb08ecc83491287edc3.webp",
+        "percentage": "75.28%"
+    },
+    {
+        "round": 1,
+        "caption": "The Anti-Hero",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/3146d1fca8532c1d18eaadafdec787c6.webp",
+        "percentage": "27.05%"
+    },
+    {
+        "round": 2,
+        "caption": "Fish and chips",
+        "price_text": "USA \u2022 \u00a315.40",
+        "image_url": "https://scrandle.com/media/o/GagL1uhXYAEjO5B.webp",
+        "percentage": "58.75%"
+    },
+    {
+        "round": 2,
+        "caption": "Fish and chips",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/GZjfL56XAAkn2j6.webp",
+        "percentage": "77.25%"
+    },
+    {
+        "round": 3,
+        "caption": "Inordinately long hot dog",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GXtNJQHWgAAzZmh.webp",
+        "percentage": "59.49%"
+    },
+    {
+        "round": 3,
+        "caption": "Footlong mexican hot dog",
+        "price_text": "USA \u2022 \u00a312.50",
+        "image_url": "https://scrandle.com/media/o/GWzeve7WEAAjTrl.webp",
+        "percentage": "52.57%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheesy chips with burger sauce",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Ga3KuA-XIAAtjPC.webp",
+        "percentage": "55.37%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GZNkN3AW8AAdgYY.webp",
+        "percentage": "40.27%"
+    },
+    {
+        "round": 5,
+        "caption": "Octopus sandwich",
+        "price_text": "ITA \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GlJMxEjXEAAxqCy_8LrXjwl.webp",
+        "percentage": "36.95%"
+    },
+    {
+        "round": 5,
+        "caption": "Garlic Octopus Roll",
+        "price_text": "ITA \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GldhJe6WwAEfbtq.webp",
+        "percentage": "39.54%"
+    },
+    {
+        "round": 6,
+        "caption": "\"Haro\" boba drink",
+        "price_text": "JPN \u2022 \u00a36.80",
+        "image_url": "https://scrandle.com/media/o/P_20230311_120959.webp",
+        "percentage": "52.72%"
+    },
+    {
+        "round": 6,
+        "caption": "Creamy mac n cheese",
+        "price_text": "USA \u2022 \u00a314.85",
+        "image_url": "https://scrandle.com/media/o/IMG_3620.webp",
+        "percentage": "33.3%"
+    },
+    {
+        "round": 7,
+        "caption": "Chicken shawarma",
+        "price_text": "QAT \u2022 \u00a34.15",
+        "image_url": "https://scrandle.com/media/o/yemycTVL.webp",
+        "percentage": "33.16%"
+    },
+    {
+        "round": 7,
+        "caption": "Ham and Cheese Wrap",
+        "price_text": "AUT \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/FNL9b0IXsAI_vcw.webp",
+        "percentage": "38.99%"
+    },
+    {
+        "round": 8,
+        "caption": "Loaded Hotdog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gb8ymW2XoAADPeH.webp",
+        "percentage": "15.95%"
+    },
+    {
+        "round": 8,
+        "caption": "The \"Moms bad boy\" hot dog",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/GjWdQYfXsAAjcSU.webp",
+        "percentage": "29.11%"
+    },
+    {
+        "round": 9,
+        "caption": "Portion of chips",
+        "price_text": "SCO \u2022 \u00a33.95",
+        "image_url": "https://scrandle.com/media/o/GVwXUHqXwAAeyTM.webp",
+        "percentage": "39.91%"
+    },
+    {
+        "round": 9,
+        "caption": "Chips",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/GV6qSl5WsAAfG0Y.webp",
+        "percentage": "44.23%"
+    },
+    {
+        "round": 10,
+        "caption": "Cotton candy burrito",
+        "price_text": "USA \u2022 \u00a311.45",
+        "image_url": "https://scrandle.com/media/o/GUUazRKa8AYI5x9.webp",
+        "percentage": "15.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Slider dog",
+        "price_text": "USA \u2022 \u00a38.35",
+        "image_url": "https://scrandle.com/media/o/GX17wFSWMAApn9T.webp",
+        "percentage": "15.93%"
+    }
+]

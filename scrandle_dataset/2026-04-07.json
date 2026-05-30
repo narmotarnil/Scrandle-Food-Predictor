@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Sausage roll",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Gf5hhmyWAAAfe7-.webp",
+        "percentage": "29.7%"
+    },
+    {
+        "round": 1,
+        "caption": "A can of Broken Heels",
+        "price_text": "USA \u2022 \u00a314.90",
+        "image_url": "https://scrandle.com/media/o/G4M2nz_XUAAJVnL.webp",
+        "percentage": "22.65%"
+    },
+    {
+        "round": 2,
+        "caption": "Nothing",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKx9YKeWYAY9Ho5.webp",
+        "percentage": "29.36%"
+    },
+    {
+        "round": 2,
+        "caption": "Pie and mash",
+        "price_text": "ENG \u2022 \u00a39.50",
+        "image_url": "https://scrandle.com/media/o/GbIvA_TWoAAVQSV.webp",
+        "percentage": "17.85%"
+    },
+    {
+        "round": 3,
+        "caption": "Fried chicken sharing platter",
+        "price_text": "ENG \u2022 \u00a326.00",
+        "image_url": "https://scrandle.com/media/o/GZsWLQtXsAk4eNs.webp",
+        "percentage": "88.99%"
+    },
+    {
+        "round": 3,
+        "caption": "Mushroom, spinach and truffle pie",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GbYzss-XMAAfY3c.webp",
+        "percentage": "32.22%"
+    },
+    {
+        "round": 4,
+        "caption": "Ice cream sandwich",
+        "price_text": "IDN \u2022 \u00a30.50",
+        "image_url": "https://scrandle.com/media/o/GvmUh-gWwAA65Fk.webp",
+        "percentage": "30.21%"
+    },
+    {
+        "round": 4,
+        "caption": "Burger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GdA3Q31W4AAKfcC.webp",
+        "percentage": "11.83%"
+    },
+    {
+        "round": 5,
+        "caption": "Classic Quarter Pounder Burger",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GVm4Q16XQAEaI-D.webp",
+        "percentage": "23.47%"
+    },
+    {
+        "round": 5,
+        "caption": "Cheese pizza",
+        "price_text": "BRA \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FjFpEnqXwAALkNU.webp",
+        "percentage": "16.92%"
+    },
+    {
+        "round": 6,
+        "caption": "Red Leicester sausage roll",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FePuUNOXEAUkKAK.webp",
+        "percentage": "81%"
+    },
+    {
+        "round": 6,
+        "caption": "Pork rib burger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GZIVJyAX0AAMczK.webp",
+        "percentage": "10%"
+    },
+    {
+        "round": 7,
+        "caption": "Pie and chips",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FRMIPmjXEAAOrGV.webp",
+        "percentage": "62%"
+    },
+    {
+        "round": 7,
+        "caption": "Tropeiro",
+        "price_text": "BRA \u2022 \u00a32.10",
+        "image_url": "https://scrandle.com/media/o/FKciczfXwAYyLY8.webp",
+        "percentage": "82.9%"
+    },
+    {
+        "round": 8,
+        "caption": "Chinese chicken curry",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/GTwMd8gXMAARLVH.webp",
+        "percentage": "57.87%"
+    },
+    {
+        "round": 8,
+        "caption": "Entrevero",
+        "price_text": "BRA \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Fnrm8BbWYAEddua.webp",
+        "percentage": "29.9%"
+    },
+    {
+        "round": 9,
+        "caption": "Chili chicken wrap",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FW1w3BIXwAEjUkA.webp",
+        "percentage": "14.5%"
+    },
+    {
+        "round": 9,
+        "caption": "Bratwurst and pretzel",
+        "price_text": "GER \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FX7_MjcXoAE_knt.webp",
+        "percentage": "72.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Brazilian BBQ",
+        "price_text": "AUS \u2022 \u00a311.50",
+        "image_url": "https://scrandle.com/media/o/GLGWOPpaYAAj8t3.webp",
+        "percentage": "77.57%"
+    },
+    {
+        "round": 10,
+        "caption": "Negra modelo michelada",
+        "price_text": "USA \u2022 \u00a316.55",
+        "image_url": "https://scrandle.com/media/o/412160908_1109816573343283_8873754098128154297_n.webp",
+        "percentage": "27.89%"
+    }
+]

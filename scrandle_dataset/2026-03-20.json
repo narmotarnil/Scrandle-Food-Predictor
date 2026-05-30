@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Vegan loaded fries",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FvH0pU-X0AIue2Z.webp",
+        "percentage": "36.49%"
+    },
+    {
+        "round": 1,
+        "caption": "Vegetarian burger",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/f7ad08dbe896.webp",
+        "percentage": "38.97%"
+    },
+    {
+        "round": 2,
+        "caption": "Vegan tacos",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FPW1HeXXoAcw7cp.webp",
+        "percentage": "41.5%"
+    },
+    {
+        "round": 2,
+        "caption": "Vegan hot dog",
+        "price_text": "USA \u2022 \u00a35.20",
+        "image_url": "https://scrandle.com/media/o/54ff0ab8979fcce3d35eac5141af3ce6.webp",
+        "percentage": "15.86%"
+    },
+    {
+        "round": 3,
+        "caption": "Vegan range",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FKHgKeuUcA0L_J6.webp",
+        "percentage": "60.9%"
+    },
+    {
+        "round": 3,
+        "caption": "Vegan chipotle burger",
+        "price_text": "GER \u2022 \u00a315.00",
+        "image_url": "https://scrandle.com/media/o/F7wUxF5XsAAXKN_.webp",
+        "percentage": "75.8%"
+    },
+    {
+        "round": 4,
+        "caption": "Veggie loaded fries",
+        "price_text": "AUS \u2022 \u00a311.50",
+        "image_url": "https://scrandle.com/media/o/1000043755.webp",
+        "percentage": "42.39%"
+    },
+    {
+        "round": 4,
+        "caption": "Vegan fish and chips",
+        "price_text": "ENG \u2022 \u00a39.50",
+        "image_url": "https://scrandle.com/media/o/FvH0o0WXgAEmPZ_.webp",
+        "percentage": "31.08%"
+    },
+    {
+        "round": 5,
+        "caption": "Vegan pie and chips",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FvH0nnBXsAARbRH.webp",
+        "percentage": "40.86%"
+    },
+    {
+        "round": 5,
+        "caption": "Veggie jerk, rice and peas",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FSBCv3sXsAEfB33.webp",
+        "percentage": "63.42%"
+    },
+    {
+        "round": 6,
+        "caption": "Veggie burger",
+        "price_text": "CAN \u2022 \u00a38.05",
+        "image_url": "https://scrandle.com/media/o/986b15d17113.webp",
+        "percentage": "23.18%"
+    },
+    {
+        "round": 6,
+        "caption": "Veggie dog",
+        "price_text": "CAN \u2022 \u00a316.60",
+        "image_url": "https://scrandle.com/media/o/image1.webp",
+        "percentage": "17.83%"
+    },
+    {
+        "round": 7,
+        "caption": "Nothing",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/FKx9YKeWYAY9Ho5.webp",
+        "percentage": "29.7%"
+    },
+    {
+        "round": 7,
+        "caption": "Veggie pizza",
+        "price_text": "CHI \u2022 \u00a319.80",
+        "image_url": "https://scrandle.com/media/o/chile_scrandle.webp",
+        "percentage": "61.46%"
+    },
+    {
+        "round": 8,
+        "caption": "Vegan hot dog",
+        "price_text": "ENG \u2022 \u00a313.00",
+        "image_url": "https://scrandle.com/media/o/FvH0qPcWIAAAlrr.webp",
+        "percentage": "38.98%"
+    },
+    {
+        "round": 8,
+        "caption": "Beyond sausage",
+        "price_text": "USA \u2022 \u00a311.50",
+        "image_url": "https://scrandle.com/media/o/F2FnL_QXEAAjN1U.webp",
+        "percentage": "8.23%"
+    },
+    {
+        "round": 9,
+        "caption": "Miami veggie burger",
+        "price_text": "ENG \u2022 \u00a37.60",
+        "image_url": "https://scrandle.com/media/o/Gewc5pLXwAA7qna.webp",
+        "percentage": "38.36%"
+    },
+    {
+        "round": 9,
+        "caption": "Veggie dog",
+        "price_text": "CAN \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/0ddc99ddc10f.webp",
+        "percentage": "28.07%"
+    },
+    {
+        "round": 10,
+        "caption": "Vegan turkey and pancetta christmas pie",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/1000029643.webp",
+        "percentage": "19.62%"
+    },
+    {
+        "round": 10,
+        "caption": "Vegan bratwurst",
+        "price_text": "USA \u2022 \u00a38.90",
+        "image_url": "https://scrandle.com/media/o/MN_FC_scran.webp",
+        "percentage": "16.92%"
+    }
+]

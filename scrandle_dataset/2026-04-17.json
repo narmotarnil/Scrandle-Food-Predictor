@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Biscoff doughnut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FuQxkY5X0AUna7O.webp",
+        "percentage": "83.9%"
+    },
+    {
+        "round": 1,
+        "caption": "Doughnuts",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FefJC_AXgAI9EtF.webp",
+        "percentage": "70.9%"
+    },
+    {
+        "round": 2,
+        "caption": "Donuts and crepes",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/GDQdIgZW4AAeryh.webp",
+        "percentage": "81.2%"
+    },
+    {
+        "round": 2,
+        "caption": "Jaffa cake doughnut",
+        "price_text": "GRE \u2022 \u00a32.20",
+        "image_url": "https://scrandle.com/media/o/FhTFcKdXwAAFzA2.webp",
+        "percentage": "83.9%"
+    },
+    {
+        "round": 3,
+        "caption": "Kinder bueno doughnut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FgA4qitX0AA0bBR.webp",
+        "percentage": "67.75%"
+    },
+    {
+        "round": 3,
+        "caption": "Oreo doughnut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FgEHagBWYAEj69P.webp",
+        "percentage": "59.79%"
+    },
+    {
+        "round": 4,
+        "caption": "Nutella donuts",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FhivvoqXkAYLTJd.webp",
+        "percentage": "83.4%"
+    },
+    {
+        "round": 4,
+        "caption": "Biscoff and kinder bueno doughnuts",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/G0KUiP5WkAAfF3O.webp",
+        "percentage": "65.8%"
+    },
+    {
+        "round": 5,
+        "caption": "5 sugar doughnuts",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FPLWj1WXsAIzVy3.webp",
+        "percentage": "62.02%"
+    },
+    {
+        "round": 5,
+        "caption": "Toffee doughnut",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GkBUwG7XoAAa3VU.webp",
+        "percentage": "37.4%"
+    },
+    {
+        "round": 6,
+        "caption": "Biscoff doughnut",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/GFMNOaMWUAAjFv3.webp",
+        "percentage": "77.06%"
+    },
+    {
+        "round": 6,
+        "caption": "Jammy dodger doughnut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FuQ2MyQX0AkqHJ9.webp",
+        "percentage": "47.73%"
+    },
+    {
+        "round": 7,
+        "caption": "Donuts",
+        "price_text": "SCO \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/Gk0XEC4XgAAMRRe.webp",
+        "percentage": "74.4%"
+    },
+    {
+        "round": 7,
+        "caption": "Dairy milk doughnut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/F5wbTu-XkAAVqV3.webp",
+        "percentage": "84.4%"
+    },
+    {
+        "round": 8,
+        "caption": "Donuts",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/F5Vs4YYW0AMHIlh.webp",
+        "percentage": "87.7%"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza donut",
+        "price_text": "GER \u2022 \u00a32.60",
+        "image_url": "https://scrandle.com/media/o/FuuLgfFWIAEuqlz.webp",
+        "percentage": "60.5%"
+    },
+    {
+        "round": 9,
+        "caption": "Pie in a doughnut",
+        "price_text": "SCO \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/FaCRaeiXkAIn2Jp.webp",
+        "percentage": "39.3%"
+    },
+    {
+        "round": 9,
+        "caption": "Lotus biscoff donut",
+        "price_text": "ENG \u2022 \u00a32.95",
+        "image_url": "https://scrandle.com/media/o/FZkFjB0X0AYeC8a.webp",
+        "percentage": "87.8%"
+    },
+    {
+        "round": 10,
+        "caption": "Lotus Doughnuts",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GSTqlYiWoAAtJKj.webp",
+        "percentage": "35.84%"
+    },
+    {
+        "round": 10,
+        "caption": "Chocolate donut",
+        "price_text": "MEX \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/Fx4jJOMWYAEHAQM.webp",
+        "percentage": "64.18%"
+    }
+]

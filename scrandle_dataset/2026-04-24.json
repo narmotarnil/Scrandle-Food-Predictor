@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Potatoes and quark",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/f845c913c47e1fffac1afca97b132634.webp",
+        "percentage": "9.04%"
+    },
+    {
+        "round": 1,
+        "caption": "Tea and biscuits",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/046bd176e26cc4a3aae1ad41c4a08df5.webp",
+        "percentage": "90.96%"
+    },
+    {
+        "round": 2,
+        "caption": "Low-histamine diet",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/a1a087e638ee79b66ec5c6f4abdc7ca5.webp",
+        "percentage": "78.51%"
+    },
+    {
+        "round": 2,
+        "caption": "Low-histamine diet",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/580cd65f6503b3ea5844d01dee7d1700.webp",
+        "percentage": "21.49%"
+    },
+    {
+        "round": 3,
+        "caption": "Mashed potatoes",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/72ad7bb8f833ebb47cde5c97c7190e3a.webp",
+        "percentage": "22.74%"
+    },
+    {
+        "round": 3,
+        "caption": "Sausage, mash and peas",
+        "price_text": "SCO \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b44ba6dc65ca0cd2bc095cff3867cd50.webp",
+        "percentage": "77.26%"
+    },
+    {
+        "round": 4,
+        "caption": "Schnitzel with rice, soup, salad, tiny cake",
+        "price_text": "AUT \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/9381cee5b4dadbc205f168dd13ae6904.webp",
+        "percentage": "13.4%"
+    },
+    {
+        "round": 4,
+        "caption": "Coq au vin, cheesecake, lingonberry drink",
+        "price_text": "SWE \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/ef306aa3b7047d8d20139532b7058794.webp",
+        "percentage": "86.6%"
+    },
+    {
+        "round": 5,
+        "caption": "Savoury mince and potato",
+        "price_text": "AUS \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/7a859583f1810e887f7482e4ed196fc8.webp",
+        "percentage": "22.61%"
+    },
+    {
+        "round": 5,
+        "caption": "Cornish pasty",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/e59b13323ee27e3dde39381b2cdbe40f.webp",
+        "percentage": "77.39%"
+    },
+    {
+        "round": 6,
+        "caption": "Plain pasta, fish balls and mash",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/34c25f1a0d2cba72abf67c9eaa4ac9c9.webp",
+        "percentage": "39.2%"
+    },
+    {
+        "round": 6,
+        "caption": "Level 4 Pur\u00e9e Meal",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/3a13caedeea27601061c3514ad03e061.webp",
+        "percentage": "60.8%"
+    },
+    {
+        "round": 7,
+        "caption": "Pita bread with sausage and cheese",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/179448b2ac461d9934a8f46170ac5669.webp",
+        "percentage": "24.82%"
+    },
+    {
+        "round": 7,
+        "caption": "Cheese and vegetable sandwiches",
+        "price_text": "SWE \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/c63bdd3671839f9a706559c0e9801e6a.webp",
+        "percentage": "75.18%"
+    },
+    {
+        "round": 8,
+        "caption": "Curry rice, pasta, takoyaki, miso soup, kimchi",
+        "price_text": "KOR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/120030268786bd525197cfa8b0d348e7.webp",
+        "percentage": "58.39%"
+    },
+    {
+        "round": 8,
+        "caption": "Tenders, mash, corn, gravy",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/e5448feae1dbbf7c3e4058aeefc1a0e0.webp",
+        "percentage": "41.61%"
+    },
+    {
+        "round": 9,
+        "caption": "Low-histamine diet",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/90a45b0d690bcebf42a1556579906318.webp",
+        "percentage": "86.1%"
+    },
+    {
+        "round": 9,
+        "caption": "Vegetarian dinner",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/4068f97ae1edf9557517d434220ba210.webp",
+        "percentage": "13.9%"
+    },
+    {
+        "round": 10,
+        "caption": "Sausages with mash, gravy and peas",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/14232d2ff07a2b7ddd5ee32bb2fcea2b.webp",
+        "percentage": "94%"
+    },
+    {
+        "round": 10,
+        "caption": "Pasta salad",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/70f33bb1d3ae9d43cd77f86bcf262b4a.webp",
+        "percentage": "6%"
+    }
+]

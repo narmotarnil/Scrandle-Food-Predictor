@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "\"I love pickles!\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/c2443e0314c765773c9dcb15e009900c.webp",
+        "percentage": "22%"
+    },
+    {
+        "round": 1,
+        "caption": "\"I hate pickles!\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/38a01dc25a02e03e8aba73808b7dee42.webp",
+        "percentage": "13%"
+    },
+    {
+        "round": 2,
+        "caption": "\"I have tried oat milk\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/cb96b8f1801a4b5e1aa3abf692385e20.webp",
+        "percentage": "40%"
+    },
+    {
+        "round": 2,
+        "caption": "\"I have tried almond milk\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/87b7d9063edd5ef6905ef9549afd5d31.webp",
+        "percentage": "44%"
+    },
+    {
+        "round": 3,
+        "caption": "\"Chinese is my fave foreign cuisine!\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/ae60840ea76874e4cdfcd4412ee04ddf.webp",
+        "percentage": "19%"
+    },
+    {
+        "round": 3,
+        "caption": "\"Indian is my fave foreign cuisine!\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/a17e716cfee51cbe7af4284068f4f8e4.webp",
+        "percentage": "17%"
+    },
+    {
+        "round": 4,
+        "caption": "\"I'd rather have a pudding than a starter\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/9874f6fd4cd0498f2562d6958a1df8d7.webp",
+        "percentage": "50%"
+    },
+    {
+        "round": 4,
+        "caption": "\"I'd rather have a starter than a pudding\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/f7ff9836abffca195cc1e2852ecb091a.webp",
+        "percentage": "43%"
+    },
+    {
+        "round": 5,
+        "caption": "\"I would never eat crickets\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/5bea9ce634447fc0c917136d4e171753.webp",
+        "percentage": "62%"
+    },
+    {
+        "round": 5,
+        "caption": "\"I would never eat dog meat\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/ced5add12e565d9cce093b1d59e107e7.webp",
+        "percentage": "70%"
+    },
+    {
+        "round": 6,
+        "caption": "\"I have never tried boba tea\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/935ffa429a6bdbc74c743a1cacb5bd2b.webp",
+        "percentage": "71%"
+    },
+    {
+        "round": 6,
+        "caption": "\"I have never used an air fryer\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/9dff153bd5c24300cc196d474b57b4d4.webp",
+        "percentage": "40%"
+    },
+    {
+        "round": 7,
+        "caption": "\"I consider croissants/pastries to be bread\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/960fd064dd38b6f06505c62b845b97ad.webp",
+        "percentage": "48%"
+    },
+    {
+        "round": 7,
+        "caption": "\"I have eaten octopus\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/6dd27002bd4edddb275bb697cbacb86d.webp",
+        "percentage": "42%"
+    },
+    {
+        "round": 8,
+        "caption": "\"I prefer sparkling water to still water\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b1b7d76ac90e8b499da240d114f39058.webp",
+        "percentage": "19%"
+    },
+    {
+        "round": 8,
+        "caption": "\"I keep my bread in the fridge\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/004aae9ab3ae22eef049e2dbfaeadb4b.webp",
+        "percentage": "14%"
+    },
+    {
+        "round": 9,
+        "caption": "\"I consider soup to be a drink\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/3093f6e69078525fa04ed7781b755b69.webp",
+        "percentage": "4%"
+    },
+    {
+        "round": 9,
+        "caption": "\"I have tried potato milk\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/65e0ff2e180b50d31765a1fc9f1f769f.webp",
+        "percentage": "2%"
+    },
+    {
+        "round": 10,
+        "caption": "\"I think the world is getting worse\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/f7a8388b639771fb95ce24a9b549fddc.webp",
+        "percentage": "70%"
+    },
+    {
+        "round": 10,
+        "caption": "\"I have never had food stolen or attacked by a seagull\"",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/1263f907d64fccd618818dc3f07d36bc.webp",
+        "percentage": "73%"
+    }
+]
