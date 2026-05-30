@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Mexican style rice and bean bowl",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/c66c5f54ecff9cdda0a29db15350a33e.webp",
+        "percentage": "60.28%"
+    },
+    {
+        "round": 1,
+        "caption": "Chicken burrito bowl",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/66f211a8bb7b435a219dcae4f2e5fe0b.webp",
+        "percentage": "39.72%"
+    },
+    {
+        "round": 2,
+        "caption": "Jalape\u00f1o cashews",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/0dae07da649efdb7c75ff2f099fdd656.webp",
+        "percentage": "54.26%"
+    },
+    {
+        "round": 2,
+        "caption": "Smoked almonds",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/8c274bce4fbfd0d6216ce65afa242bfa.webp",
+        "percentage": "45.74%"
+    },
+    {
+        "round": 3,
+        "caption": "\u538b\u7f29\u53e3\u7cae\u68d2",
+        "price_text": "CHN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/8b6b37fa34d79de2cc4cd10acbfec4f4.webp",
+        "percentage": "35.39%"
+    },
+    {
+        "round": 3,
+        "caption": "Caffeinated apple pie in tube",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/6d9ba28a66f044b7d8adde7fbc25ac7d.webp",
+        "percentage": "64.61%"
+    },
+    {
+        "round": 4,
+        "caption": "Beef taco filling",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/798c873373b507199f9597039ada630d.webp",
+        "percentage": "85.13%"
+    },
+    {
+        "round": 4,
+        "caption": "White chicken chunks",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/313612297cda3737a4553a7e31776a35.webp",
+        "percentage": "14.87%"
+    },
+    {
+        "round": 5,
+        "caption": "Sausage gravy and biscuit",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/1cf71db233c35e4bee111c3bf0007f5c.webp",
+        "percentage": "39.13%"
+    },
+    {
+        "round": 5,
+        "caption": "Freeze-dried strawberries",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/d9b63d4d3d4e4e9b733543dd70397109.webp",
+        "percentage": "60.87%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza slice, cheese",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/e82a90433abc6f44106ccc08be7937d2.webp",
+        "percentage": "44.08%"
+    },
+    {
+        "round": 6,
+        "caption": "\u0441\u0443\u043f \u0437 \u043a\u0443\u0440\u043a\u043e\u044e \u0442\u0430 \u0440\u0438\u0441\u043e\u043c",
+        "price_text": "UKR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/ccbe494670ba922ad53bd0aba9622beb.webp",
+        "percentage": "55.92%"
+    },
+    {
+        "round": 7,
+        "caption": "Honey mustard and onion pretzels",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/70e295cdc0bd1041b2ff8fa1d95b5a9e.webp",
+        "percentage": "71.99%"
+    },
+    {
+        "round": 7,
+        "caption": "Nutritious energy bar",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b79b7d4c38ff9a8b989b040dd2b441f9.webp",
+        "percentage": "28.01%"
+    },
+    {
+        "round": 8,
+        "caption": "Elbow macaroni in tomato sauce",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/8782f9827dfb4220bbd4cfddfcf658bd.webp",
+        "percentage": "22.17%"
+    },
+    {
+        "round": 8,
+        "caption": "Chili and macaroni",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/4ca7a9d39f412923a6d22a2490d9e489.webp",
+        "percentage": "77.83%"
+    },
+    {
+        "round": 9,
+        "caption": "White bread (1965)",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/bd678d30bfaf325166be697d5508a04f.webp",
+        "percentage": "78.95%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheese and veggie omelet",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b40c602c51b9bfad0a8233377345f0c9.webp",
+        "percentage": "21.05%"
+    },
+    {
+        "round": 10,
+        "caption": "C-Ration Camels",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/a27ca80a7803964bb4483cc2f8a59ab8.webp",
+        "percentage": "75.25%"
+    },
+    {
+        "round": 10,
+        "caption": "C-Ration Chesterfields",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/a311b590ab3b27aa0ad76bd63bfba3fc.webp",
+        "percentage": "24.75%"
+    }
+]

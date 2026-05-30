@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Burger",
+        "price_text": "ENG \u2022 \u00a34.20",
+        "image_url": "https://scrandle.com/media/o/Fpg0qU2WAAwUsio.webp",
+        "percentage": "10.7%"
+    },
+    {
+        "round": 1,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FKm3ZAkXIAE60Ce.webp",
+        "percentage": "19.4%"
+    },
+    {
+        "round": 2,
+        "caption": "Beet marinated chicken gyro",
+        "price_text": "USA \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/FnRx2SSWQAA4nrC.webp",
+        "percentage": "51.06%"
+    },
+    {
+        "round": 2,
+        "caption": "Fries with mayo",
+        "price_text": "NED \u2022 \u00a34.55",
+        "image_url": "https://scrandle.com/media/o/b4dad2f390e12d0d3f7dfb24d07775b3.webp",
+        "percentage": "29.83%"
+    },
+    {
+        "round": 3,
+        "caption": "Glystarkes and beer",
+        "price_text": "CYP \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/G6vx_RvXUAAtTl_.webp",
+        "percentage": "31.39%"
+    },
+    {
+        "round": 3,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GWEek2CWQAAp6qc.webp",
+        "percentage": "11.89%"
+    },
+    {
+        "round": 4,
+        "caption": "Chakundari chicken gyro",
+        "price_text": "ENG \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/FYtASTAXoAAbOFu.webp",
+        "percentage": "49.17%"
+    },
+    {
+        "round": 4,
+        "caption": "Chicken katsu curry box",
+        "price_text": "ENG \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/FhYCdzEXwAM_nBc.webp",
+        "percentage": "78.06%"
+    },
+    {
+        "round": 5,
+        "caption": "Potato sandwich",
+        "price_text": "EGY \u2022 \u00a30.55",
+        "image_url": "https://scrandle.com/media/o/Gm6cJ42WQAAwIpX.webp",
+        "percentage": "32.09%"
+    },
+    {
+        "round": 5,
+        "caption": "Minted mushy peas",
+        "price_text": "ENG \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/f3d1e2ddfee4d46d6e0e98adf011e938.webp",
+        "percentage": "10.23%"
+    },
+    {
+        "round": 6,
+        "caption": "Bocadillo",
+        "price_text": "ESP \u2022 \u00a34.35",
+        "image_url": "https://scrandle.com/media/o/Giy5Rq5WYAALXAW.webp",
+        "percentage": "55.22%"
+    },
+    {
+        "round": 6,
+        "caption": "Pork and stuffing baguette",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GcNUTfAWcAAEdFW.webp",
+        "percentage": "49.65%"
+    },
+    {
+        "round": 7,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FbVTM66WQAAmGRO.webp",
+        "percentage": "10.63%"
+    },
+    {
+        "round": 7,
+        "caption": "Potato wedges",
+        "price_text": "ENG \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FEJnCNGWUAAtdxz.webp",
+        "percentage": "37.99%"
+    },
+    {
+        "round": 8,
+        "caption": "Venezuelan-style hotdog",
+        "price_text": "USA \u2022 \u00a39.65",
+        "image_url": "https://scrandle.com/media/o/IMG_8309.webp",
+        "percentage": "48.11%"
+    },
+    {
+        "round": 8,
+        "caption": "Fish sandwich",
+        "price_text": "GER \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Gn2vdQtWsAEeKLs_gyX7GZl.webp",
+        "percentage": "22.6%"
+    },
+    {
+        "round": 9,
+        "caption": "Nachos",
+        "price_text": "SCO \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GLtV61qW8AEtv1N.webp",
+        "percentage": "33.45%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot chocolate",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/image0_GzohTTY.webp",
+        "percentage": "52.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheese and ham panini",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/Gr9-A67XwAAteXW.webp",
+        "percentage": "19.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Sausage and black pudding roll",
+        "price_text": "SCO \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FPqjMplXMAIWBpO.webp",
+        "percentage": "10.22%"
+    }
+]

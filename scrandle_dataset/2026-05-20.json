@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "The snoop dog",
+        "price_text": "WAL \u2022 \u00a37.50",
+        "image_url": "https://scrandle.com/media/o/30c26f5d82ba6c9aa1971da62fc24a4b.webp",
+        "percentage": "47.87%"
+    },
+    {
+        "round": 1,
+        "caption": "5 sugar doughnuts",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FPLWj1WXsAIzVy3.webp",
+        "percentage": "62.03%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheese and onion panini",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FZ4n77naAAATShW.webp",
+        "percentage": "24.55%"
+    },
+    {
+        "round": 2,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/GZooxHbWUAgu993.webp",
+        "percentage": "13.76%"
+    },
+    {
+        "round": 3,
+        "caption": "4 buffalo chicken tenders",
+        "price_text": "ENG \u2022 \u00a313.10",
+        "image_url": "https://scrandle.com/media/o/GPkQccuWYAAKh-H.webp",
+        "percentage": "54.73%"
+    },
+    {
+        "round": 3,
+        "caption": "Buffalo chicken and chips",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/GT-i39sXoAAJ4gO.webp",
+        "percentage": "86.93%"
+    },
+    {
+        "round": 4,
+        "caption": "Sausage",
+        "price_text": "POL \u2022 \u00a33.70",
+        "image_url": "https://scrandle.com/media/o/Fp0M9sgXsAIVmp5.webp",
+        "percentage": "40.76%"
+    },
+    {
+        "round": 4,
+        "caption": "Bacon cheeseburger",
+        "price_text": "ESP \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/GZ3bh7LWEAAlYk0.webp",
+        "percentage": "10.79%"
+    },
+    {
+        "round": 5,
+        "caption": "Salt and pepper calamari",
+        "price_text": "AUS \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/FOr967jXMAEubE5.webp",
+        "percentage": "44.74%"
+    },
+    {
+        "round": 5,
+        "caption": "Cheesy nachos",
+        "price_text": "ENG \u2022 \u00a34.70",
+        "image_url": "https://scrandle.com/media/o/Fcnb0c5WIAEbJSW.webp",
+        "percentage": "16.38%"
+    },
+    {
+        "round": 6,
+        "caption": "Tacos, a burrito and fries",
+        "price_text": "CAN \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/FRndHsSWQAAxN_a.webp",
+        "percentage": "77.45%"
+    },
+    {
+        "round": 6,
+        "caption": "Burger",
+        "price_text": "WAL \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/Fu9JVSlXwAAR-jv.webp",
+        "percentage": "54.29%"
+    },
+    {
+        "round": 7,
+        "caption": "Cheesy chips",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/Ft2Leh0XgAAriBZ.webp",
+        "percentage": "33.6%"
+    },
+    {
+        "round": 7,
+        "caption": "Medium rare steak roll",
+        "price_text": "NZL \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/FXxm4m2UEAIXE-b.webp",
+        "percentage": "47.15%"
+    },
+    {
+        "round": 8,
+        "caption": "Steak, bacon and onion baguette",
+        "price_text": "ENG \u2022 \u00a36.50",
+        "image_url": "https://scrandle.com/media/o/FJkhvi2WYAACbrZ.webp",
+        "percentage": "45.84%"
+    },
+    {
+        "round": 8,
+        "caption": "Pie, mash and liquor",
+        "price_text": "ENG \u2022 \u00a314.00",
+        "image_url": "https://scrandle.com/media/o/F78M1TPWIAAsGWT.webp",
+        "percentage": "12.22%"
+    },
+    {
+        "round": 9,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/F3lYBgvXUAAKsr8.webp",
+        "percentage": "47.43%"
+    },
+    {
+        "round": 9,
+        "caption": "Wigan kebab",
+        "price_text": "SCO \u2022 \u00a32.50",
+        "image_url": "https://scrandle.com/media/o/FKNNqBFWUAQPsba.webp",
+        "percentage": "9.7%"
+    },
+    {
+        "round": 10,
+        "caption": "Egg yolk onigiri",
+        "price_text": "JPN \u2022 \u00a30.80",
+        "image_url": "https://scrandle.com/media/o/Screenshot_2025-10-20_at_9.46.22_PM.webp",
+        "percentage": "42.51%"
+    },
+    {
+        "round": 10,
+        "caption": "Cheese and onion pie",
+        "price_text": "ENG \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/1000016802.webp",
+        "percentage": "10.75%"
+    }
+]

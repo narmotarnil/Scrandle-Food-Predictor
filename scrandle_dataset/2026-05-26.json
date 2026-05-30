@@ -1,0 +1,135 @@
+[
+    {
+        "round": 1,
+        "caption": "Steak and cheese pide",
+        "price_text": "NZL \u2022 \u00a38.55",
+        "image_url": "https://scrandle.com/media/o/WhatsApp_Image_2025-11-19_at_23.40.59.webp",
+        "percentage": "54.35%"
+    },
+    {
+        "round": 1,
+        "caption": "Thanksgiving Jiggs",
+        "price_text": "CAN \u2022 \u00a35.35",
+        "image_url": "https://scrandle.com/media/o/image4.webp",
+        "percentage": "68.14%"
+    },
+    {
+        "round": 2,
+        "caption": "Pie, chips, peas and gravy",
+        "price_text": "ENG \u2022 \u00a33.95",
+        "image_url": "https://scrandle.com/media/o/FQecYjuXoAA3Hac.webp",
+        "percentage": "55.94%"
+    },
+    {
+        "round": 2,
+        "caption": "Hot dog",
+        "price_text": "POL \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/att.-vE7TsPucpMe8uYeS1hX0GYcuKrS6t1OPotsny7ClQE.webp",
+        "percentage": "80.52%"
+    },
+    {
+        "round": 3,
+        "caption": "Sausage with red wine sauce",
+        "price_text": "FRA \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FNFoDdnXwAcDzLW.webp",
+        "percentage": "29.72%"
+    },
+    {
+        "round": 3,
+        "caption": "Five pieces of chicken",
+        "price_text": "ENG \u2022 \u00a39.45",
+        "image_url": "https://scrandle.com/media/o/GVv4yKlWkAEsWJc.webp",
+        "percentage": "57.97%"
+    },
+    {
+        "round": 4,
+        "caption": "Breakfast wrap",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FosLUFxXgAIxDuW.webp",
+        "percentage": "58.06%"
+    },
+    {
+        "round": 4,
+        "caption": "Bratwurst with a big pickle",
+        "price_text": "USA \u2022 \u00a37.70",
+        "image_url": "https://scrandle.com/media/o/PXL_20251024_021917914.webp",
+        "percentage": "23.96%"
+    },
+    {
+        "round": 5,
+        "caption": "Hawkey Porkey Bowl",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GnyQA9MWAAA5hb2.webp",
+        "percentage": "67.1%"
+    },
+    {
+        "round": 5,
+        "caption": "Red Leicester filled sausage roll",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FG1PNBZXwAcQ98Z.webp",
+        "percentage": "48.35%"
+    },
+    {
+        "round": 6,
+        "caption": "Tray of fries",
+        "price_text": "CAN \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GYREkRrWYAAfUnF_yPWBAnZ.webp",
+        "percentage": "18.11%"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza and beer",
+        "price_text": "USA \u2022 \u00a318.00",
+        "image_url": "https://scrandle.com/media/o/F6AmfI4XEAA3l8n.webp",
+        "percentage": "26.84%"
+    },
+    {
+        "round": 7,
+        "caption": "Burger and chips",
+        "price_text": "RSA \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/83423.webp",
+        "percentage": "58.43%"
+    },
+    {
+        "round": 8,
+        "caption": "The hawk burger",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GeIzIitXUAAK-yT.webp",
+        "percentage": "53.38%"
+    },
+    {
+        "round": 8,
+        "caption": "Cheese pizza",
+        "price_text": "BRA \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/FjFpEnqXwAALkNU.webp",
+        "percentage": "17.18%"
+    },
+    {
+        "round": 9,
+        "caption": "Cheeseburger with pickle",
+        "price_text": "USA \u2022 \u00a321.15",
+        "image_url": "https://scrandle.com/media/o/4aeba7bb28b2ccb65efdbd9d720dffe9.webp",
+        "percentage": "31.88%"
+    },
+    {
+        "round": 9,
+        "caption": "Toad in the hole",
+        "price_text": "ENG \u2022 \u00a38.75",
+        "image_url": "https://scrandle.com/media/o/GeijNx-W8AIhuZk.webp",
+        "percentage": "60.35%"
+    },
+    {
+        "round": 10,
+        "caption": "Double sausage, egg and hash brown muffin",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GoWYQJnXAAAfybr.webp",
+        "percentage": "57.2%"
+    },
+    {
+        "round": 10,
+        "caption": "Chicken Corner Kick Fries",
+        "price_text": "USA \u2022 \u00a38.85",
+        "image_url": "https://scrandle.com/media/o/GOd36Vyb0AEXq1r.webp",
+        "percentage": "85.18%"
+    }
+]

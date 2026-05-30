@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Ham and Cheese Wrap",
+        "price_text": "AUT \u2022 \u00a33.20",
+        "image_url": "https://scrandle.com/media/o/FNL9b0IXsAI_vcw.webp",
+        "percentage": "41.12%"
+    },
+    {
+        "round": 1,
+        "caption": "Hotdog",
+        "price_text": "USA \u2022 \u00a35.90",
+        "image_url": "https://scrandle.com/media/o/4de499af9f40f3568290290c13a5beb6.webp",
+        "percentage": "33.36%"
+    },
+    {
+        "round": 2,
+        "caption": "Hamyaki",
+        "price_text": "JPN \u2022 \u00a31.90",
+        "image_url": "https://scrandle.com/media/o/FOYJ0ZBXwAAzfH9.webp",
+        "percentage": "44.08%"
+    },
+    {
+        "round": 2,
+        "caption": "Sausage stick",
+        "price_text": "JPN \u2022 \u00a33.10",
+        "image_url": "https://scrandle.com/media/o/GqdpEIsa4AAdgIg.webp",
+        "percentage": "45.79%"
+    },
+    {
+        "round": 3,
+        "caption": "Grilled chicken sandwich",
+        "price_text": "USA \u2022 \u00a311.30",
+        "image_url": "https://scrandle.com/media/o/87071e62e69a30655aa5e183a229de20.webp",
+        "percentage": "31.59%"
+    },
+    {
+        "round": 3,
+        "caption": "Crispy chicken sandwich",
+        "price_text": "USA \u2022 \u00a311.30",
+        "image_url": "https://scrandle.com/media/o/cc67f1eda6a4b8249004f76541b0c8e1.webp",
+        "percentage": "29.42%"
+    },
+    {
+        "round": 4,
+        "caption": "Cheeseburger",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/02762be16769c702448df7a7ccf8e44c.webp",
+        "percentage": "10.7%"
+    },
+    {
+        "round": 4,
+        "caption": "Hot dog",
+        "price_text": "ENG \u2022 \u00a313.50",
+        "image_url": "https://scrandle.com/media/o/GruVM7kWYAA_wcN.webp",
+        "percentage": "12.52%"
+    },
+    {
+        "round": 5,
+        "caption": "A pie, a twix and a WKD",
+        "price_text": "ENG \u2022 \u00a37.80",
+        "image_url": "https://scrandle.com/media/o/FvDsrWmWwAIHRnh.webp",
+        "percentage": "32.59%"
+    },
+    {
+        "round": 5,
+        "caption": "Snack bag",
+        "price_text": "ENG \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FtLSHUkWcAI_rXU.webp",
+        "percentage": "21.63%"
+    },
+    {
+        "round": 6,
+        "caption": "Amazing onion sandwich",
+        "price_text": "CZE \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/0f52e3f04b807ea60b0d27c86a11326b.webp",
+        "percentage": "25.4%"
+    },
+    {
+        "round": 6,
+        "caption": "Bread with lard, onions and paprika",
+        "price_text": "HUN \u2022 \u00a30.80",
+        "image_url": "https://scrandle.com/media/o/d5cb655b5a65ed5fccebe2ba7e1f5d72.webp",
+        "percentage": "19.53%"
+    },
+    {
+        "round": 7,
+        "caption": "Dimmy roll",
+        "price_text": "AUS \u2022 \u00a34.80",
+        "image_url": "https://scrandle.com/media/o/af7db2cadc157127bc87090e6a99e05d.webp",
+        "percentage": "18.36%"
+    },
+    {
+        "round": 7,
+        "caption": "Wigan kebab",
+        "price_text": "ENG \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/FblHx_dXgAIsC42.webp",
+        "percentage": "16.46%"
+    },
+    {
+        "round": 8,
+        "caption": "Rat",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/80c5dd949a84b047840401f2ae4a1cd6.webp",
+        "percentage": "27.11%"
+    },
+    {
+        "round": 8,
+        "caption": "A red-necked phalarope",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/G0j4xTjaQAABnOo.webp",
+        "percentage": "38.3%"
+    },
+    {
+        "round": 9,
+        "caption": "4 spring rolls in chili sauce",
+        "price_text": "THA \u2022 \u00a30.45",
+        "image_url": "https://scrandle.com/media/o/FntkwZyXoAA__UI.webp",
+        "percentage": "24.06%"
+    },
+    {
+        "round": 9,
+        "caption": "Spicy sausage on a stick",
+        "price_text": "THA \u2022 \u00a30.10",
+        "image_url": "https://scrandle.com/media/o/FOY7EBAWQAI5eJP.webp",
+        "percentage": "40.33%"
+    },
+    {
+        "round": 10,
+        "caption": "Hot dog and juice box",
+        "price_text": "FIN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/1fdddf245e4bb91137daf08609ff78be.webp",
+        "percentage": "40.83%"
+    },
+    {
+        "round": 10,
+        "caption": "Prime and a hot dog",
+        "price_text": "ENG \u2022 \u00a311.20",
+        "image_url": "https://scrandle.com/media/o/FjZn-CSWQBAUXsB.webp",
+        "percentage": "27.24%"
+    }
+]

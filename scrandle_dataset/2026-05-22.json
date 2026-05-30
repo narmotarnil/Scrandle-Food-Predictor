@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Average of all Japanese scran",
+        "price_text": "JPN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/c5066645c360f3a29c1946602341b78d.webp",
+        "percentage": "59.47%"
+    },
+    {
+        "round": 1,
+        "caption": "Average of all Korean scran",
+        "price_text": "KOR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/033663676200ac4f8ebabaebc92f5dfa.webp",
+        "percentage": "66.9%"
+    },
+    {
+        "round": 2,
+        "caption": "Average of all Canadian scran",
+        "price_text": "CAN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/de98042f97df7b574e3e16cc8f47e75a.webp",
+        "percentage": "58.31%"
+    },
+    {
+        "round": 2,
+        "caption": "Average of all American items",
+        "price_text": "USA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b5e7e370bddf6e20c410b1d9a8c1d9cd.webp",
+        "percentage": "51.55%"
+    },
+    {
+        "round": 3,
+        "caption": "Average of all English scran",
+        "price_text": "ENG \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/0b5b30171bc65bd06e96ffa41578ca38.webp",
+        "percentage": "52.15%"
+    },
+    {
+        "round": 3,
+        "caption": "Average of all Welsh scran",
+        "price_text": "WAL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/033804f1652786642ae21dbc10439646.webp",
+        "percentage": "49.95%"
+    },
+    {
+        "round": 4,
+        "caption": "Average of all Scottish scran",
+        "price_text": "SCO \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/bd08d035e70b25a6263e6a8f06bbac08.webp",
+        "percentage": "38.81%"
+    },
+    {
+        "round": 4,
+        "caption": "Average of all Irish scran",
+        "price_text": "IRL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/0724066e50637bdc1715e1c9a073312c.webp",
+        "percentage": "43.53%"
+    },
+    {
+        "round": 5,
+        "caption": "Average of all Brazilian scran",
+        "price_text": "BRA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/b1b98e0cd220c87da6cecb5215a64cda.webp",
+        "percentage": "49.05%"
+    },
+    {
+        "round": 5,
+        "caption": "Average of all Mexican scran",
+        "price_text": "MEX \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/26253a073779b1a49ba848d79c953bcc.webp",
+        "percentage": "48.72%"
+    },
+    {
+        "round": 6,
+        "caption": "Average of all French scran",
+        "price_text": "FRA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/be84388043f161afbbf4a837d3ae75dd.webp",
+        "percentage": "34.67%"
+    },
+    {
+        "round": 6,
+        "caption": "Average of all Italian scran",
+        "price_text": "ITA \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/fed0eb8129df90a4cb2d6f9d8abf9ca0.webp",
+        "percentage": "43.57%"
+    },
+    {
+        "round": 7,
+        "caption": "Average of all Polish scran",
+        "price_text": "POL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/4b97c8fe9252e72a0fa63153f8464a63.webp",
+        "percentage": "49.16%"
+    },
+    {
+        "round": 7,
+        "caption": "Average of all Czech scran",
+        "price_text": "CZE \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/222437a14b58c8d9a23e51dd63d67564.webp",
+        "percentage": "46.61%"
+    },
+    {
+        "round": 8,
+        "caption": "Average of all Hungarian scran",
+        "price_text": "HUN \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/edc4a8b665f44c5a0a731a1a5a10acbf.webp",
+        "percentage": "23.48%"
+    },
+    {
+        "round": 8,
+        "caption": "Average of all Norwegian scran",
+        "price_text": "NOR \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/5ec83052944a1dd592d529895885a4ae.webp",
+        "percentage": "26.99%"
+    },
+    {
+        "round": 9,
+        "caption": "Average of all German scran",
+        "price_text": "GER \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/6a7ae6f96fef5820512c47b525a0d152.webp",
+        "percentage": "49.72%"
+    },
+    {
+        "round": 9,
+        "caption": "Average of all Dutch scran",
+        "price_text": "NED \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/2aafffc6b13120a0c2a36661af5710b1.webp",
+        "percentage": "44.54%"
+    },
+    {
+        "round": 10,
+        "caption": "Average of all Australian scran",
+        "price_text": "AUS \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/21c4082ae9aef773bf50c61e07f9cccf.webp",
+        "percentage": "57.89%"
+    },
+    {
+        "round": 10,
+        "caption": "Average of all Kiwi scran",
+        "price_text": "NZL \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/4a9cd21f4b2e395d9a0274bef5289561.webp",
+        "percentage": "54.07%"
+    }
+]
