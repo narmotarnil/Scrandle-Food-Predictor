@@ -7,6 +7,10 @@ from torch.utils.data import DataLoader
 from src.dataset import ScrandleDataset
 from src.models import ScrandleFusionRegressor
 
+# import src.dataset
+# from src.dataset import ScrandleDataset
+
+
 def main():
     # ==========================================
     # 1. HARDWARE SETUP (WSL2 ROCm / CUDA)
@@ -29,7 +33,14 @@ def main():
     val_dataset = ScrandleDataset(csv_file="data/val_split.csv", price_min=safe_min, price_max=safe_max)
 
     # Create DataLoaders (Batch size 16 is usually safe for 8GB+ VRAM with ConvNeXt-Tiny)
-    train_loader = DataLoader(train_dataset, batch_size=16, shuffle=True)
+    # train_loader = DataLoader(train_dataset, batch_size=16, shuffle=True)
+    train_loader = DataLoader(
+    train_dataset, 
+    batch_size=16, 
+    shuffle=True, 
+    num_workers=4, 
+    pin_memory=True
+    )
     val_loader = DataLoader(val_dataset, batch_size=16, shuffle=False)
 
     # ==========================================

@@ -1,3 +1,4 @@
+import os
 import torch
 from torch.utils.data import Dataset
 import pandas as pd
@@ -56,17 +57,29 @@ class ScrandleDataset(Dataset):
         return len(self.df)
 
     def __getitem__(self, idx):
+       
         row = self.df.iloc[idx]
         
-        # A. LOAD & TRANSFORM IMAGE
-        img_path = row['image_path']
+        
+        # 1. Get the directory where dataset.py lives
+        current_dir = os.path.dirname(os.path.abspath(__file__))
+        # 2. Go up one level to the project root
+        project_root = os.path.dirname(current_dir)
+        
+        # 3. Handle filename (handles Windows backslashes or Linux forward slashes)
+        raw_path = str(row['image_path'])
+        filename = os.path.basename(raw_path.replace('\\', '/'))
+        
+        # 4. Construct path (Now pointing to data/scrandle_images/filename)
+        img_path = os.path.join(project_root, 'data', 'scrandle_images', filename)
+        
         try:
             image = Image.open(img_path).convert("RGB")
             image = self.image_transforms(image)
         except Exception as e:
-            print(f"Error loading image {img_path}: {e}")
+            # If this prints, copy the path it failed on and check if that file exists!
+            print(f"CRITICAL ERROR: File not found at {img_path}")
             image = torch.zeros((3, 224, 224))
-
         # B. TOKENIZE TEXT CAPTION
         caption = str(row['caption'])
         text_encoding = self.tokenizer(
@@ -91,8 +104,13 @@ class ScrandleDataset(Dataset):
             
         price_tensor = torch.tensor([normalized_price], dtype=torch.float32)
 
+        # ==========================================
         # D. GET TARGET (Regression Percentage)
-        target_percentage = float(row['percentage']) 
+        # ==========================================
+        # THE FIX: Convert to string, strip the '%' symbol, then convert to float
+        raw_percentage = str(row['scran_percentage']).replace('%', '').strip()
+        target_percentage = float(raw_percentage) 
+        
         target_tensor = torch.tensor([target_percentage], dtype=torch.float32)
 
         return {
