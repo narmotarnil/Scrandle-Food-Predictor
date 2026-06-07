@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Chopped fried chicken",
+        "price_text": "MAS \u2022 \u00a31.70",
+        "image_url": "https://scrandle.com/media/o/GVw_NawbwAA4hSX.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round1_1.webp"
+    },
+    {
+        "round": 1,
+        "caption": "Lollies loaded bubble waffle",
+        "price_text": "WAL \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Gqc3GijXIAEJly5.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round1_2.webp"
+    },
+    {
+        "round": 2,
+        "caption": "Sausage and a beer",
+        "price_text": "DEN \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FPlb46sXsAcIRLE.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round2_1.webp"
+    },
+    {
+        "round": 2,
+        "caption": "Bratwurst",
+        "price_text": "USA \u2022 \u00a36.30",
+        "image_url": "https://scrandle.com/media/o/bfe9688e0340a5d80f7a6a9ce25952c6.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round2_2.webp"
+    },
+    {
+        "round": 3,
+        "caption": "Dirty Mac",
+        "price_text": "ENG \u2022 \u00a39.00",
+        "image_url": "https://scrandle.com/media/o/GKFOqHIWEAE6n6R.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round3_1.webp"
+    },
+    {
+        "round": 3,
+        "caption": "Hot Crab Mac 'n Cheese Sausage",
+        "price_text": "USA \u2022 \u00a311.55",
+        "image_url": "https://scrandle.com/media/o/2d52d83aa1431b0e8a4206a2a0f87002.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round3_2.webp"
+    },
+    {
+        "round": 4,
+        "caption": "Zapiekanka",
+        "price_text": "POL \u2022 \u00a32.60",
+        "image_url": "https://scrandle.com/media/o/FOoLpyVXsAkpwvB.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round4_1.webp"
+    },
+    {
+        "round": 4,
+        "caption": "Hotdog",
+        "price_text": "USA \u2022 \u00a31.50",
+        "image_url": "https://scrandle.com/media/o/IMG_8255.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round4_2.webp"
+    },
+    {
+        "round": 5,
+        "caption": "Bacon and cheddar sausage",
+        "price_text": "BRA \u2022 \u00a35.00",
+        "image_url": "https://scrandle.com/media/o/FwCwh_bWIAAghiJ.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round5_1.webp"
+    },
+    {
+        "round": 5,
+        "caption": "Hog roast",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/FEvWTGFXoAgyyDW.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round5_2.webp"
+    },
+    {
+        "round": 6,
+        "caption": "Spicy \"taco style\" hot dog",
+        "price_text": "USA \u2022 \u00a38.50",
+        "image_url": "https://scrandle.com/media/o/FSCNgHtWUAEm9Ci.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round6_1.webp"
+    },
+    {
+        "round": 6,
+        "caption": "Double cheeseburger with burger sauce",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/FezQxuzXwAIzfI0.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round6_2.webp"
+    },
+    {
+        "round": 7,
+        "caption": "Pizza",
+        "price_text": "USA \u2022 \u00a37.45",
+        "image_url": "https://scrandle.com/media/o/GNgFa8xW0AAsHQQ.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round7_1.webp"
+    },
+    {
+        "round": 7,
+        "caption": "Cotton candy fries",
+        "price_text": "CAN \u2022 \u00a36.75",
+        "image_url": "https://scrandle.com/media/o/fd0ef7a713125947c88e3bdc219bee51.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round7_2.webp"
+    },
+    {
+        "round": 8,
+        "caption": "Cheesy nachos",
+        "price_text": "ENG \u2022 \u00a33.00",
+        "image_url": "https://scrandle.com/media/o/Fh7okXuXwAIKIoK.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round8_1.webp"
+    },
+    {
+        "round": 8,
+        "caption": "Hotdog",
+        "price_text": "ENG \u2022 \u00a39.10",
+        "image_url": "https://scrandle.com/media/o/Gk-j1JlW0AAaJ1h.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round8_2.webp"
+    },
+    {
+        "round": 9,
+        "caption": "Pulled pork sandwich",
+        "price_text": "USA \u2022 \u00a312.00",
+        "image_url": "https://scrandle.com/media/o/FSFjb0MWUAIVFoy.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round9_1.webp"
+    },
+    {
+        "round": 9,
+        "caption": "Pie and beer",
+        "price_text": "SCO \u2022 No price data",
+        "image_url": "https://scrandle.com/media/o/be3d874f10e97c85e3104741c53731d8.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round9_2.webp"
+    },
+    {
+        "round": 10,
+        "caption": "Jockey whopper burger",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/Fsn_OtqXgAIcZOl.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round10_1.webp"
+    },
+    {
+        "round": 10,
+        "caption": "Chicken and beef burger combined",
+        "price_text": "ENG \u2022 \u00a310.00",
+        "image_url": "https://scrandle.com/media/o/Gu86jF7X0AESemG.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-07_round10_2.webp"
+    }
+]

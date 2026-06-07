@@ -1,0 +1,142 @@
+[
+    {
+        "round": 1,
+        "caption": "Pepperoni pizza cob",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/FHETrvGXoAA84gL.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round1_1.webp"
+    },
+    {
+        "round": 1,
+        "caption": "Pie, mash, peas and gravy",
+        "price_text": "ENG \u2022 \u00a38.00",
+        "image_url": "https://scrandle.com/media/o/GbexVmLbAAAs29_.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round1_2.webp"
+    },
+    {
+        "round": 2,
+        "caption": "Pork hamburger",
+        "price_text": "CZE \u2022 \u00a33.90",
+        "image_url": "https://scrandle.com/media/o/Gizu793W4AAbAfu.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round2_1.webp"
+    },
+    {
+        "round": 2,
+        "caption": "Classic hotdog and chips",
+        "price_text": "NZL \u2022 \u00a34.45",
+        "image_url": "https://scrandle.com/media/o/bab1deb6d994fe8751d93674bbeb7408.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round2_2.webp"
+    },
+    {
+        "round": 3,
+        "caption": "BBQ chicken wings",
+        "price_text": "SCO \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/F3Qd0nfWYAIfAxl.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round3_1.webp"
+    },
+    {
+        "round": 3,
+        "caption": "Herring and onion Fischbr\u00f6tchen",
+        "price_text": "GER \u2022 \u00a33.40",
+        "image_url": "https://scrandle.com/media/o/Gv1eZHLWEAAWYp4.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round3_2.webp"
+    },
+    {
+        "round": 4,
+        "caption": "Melon soda float",
+        "price_text": "JPN \u2022 \u00a32.80",
+        "image_url": "https://scrandle.com/media/o/adc42110fc721c8ebc50f7f7d3311a36.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round4_1.webp"
+    },
+    {
+        "round": 4,
+        "caption": "Cheese and onion baguette",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FNVDT1PXIAESAbF.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round4_2.webp"
+    },
+    {
+        "round": 5,
+        "caption": "Pie, mash, mushy peas and gravy",
+        "price_text": "ENG \u2022 \u00a36.00",
+        "image_url": "https://scrandle.com/media/o/Fhn9z3NX0AElXPf.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round5_1.webp"
+    },
+    {
+        "round": 5,
+        "caption": "Meatballs and pasta",
+        "price_text": "ENG \u2022 \u00a32.00",
+        "image_url": "https://scrandle.com/media/o/FQY5busX0AUAy86.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round5_2.webp"
+    },
+    {
+        "round": 6,
+        "caption": "BBQ pulled pork loaded fries",
+        "price_text": "ENG \u2022 \u00a35.50",
+        "image_url": "https://scrandle.com/media/o/GQSsltZXQAESwpS.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round6_1.webp"
+    },
+    {
+        "round": 6,
+        "caption": "Pizza slice",
+        "price_text": "GUA \u2022 \u00a30.95",
+        "image_url": "https://scrandle.com/media/o/FwHJVEGX0AEylvF.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round6_2.webp"
+    },
+    {
+        "round": 7,
+        "caption": "Sausage, egg and cheese breakfast special",
+        "price_text": "ENG \u2022 \u00a37.00",
+        "image_url": "https://scrandle.com/media/o/GVvSHwCWsAAyzYU.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round7_1.webp"
+    },
+    {
+        "round": 7,
+        "caption": "Spinach fatayer",
+        "price_text": "QAT \u2022 \u00a33.50",
+        "image_url": "https://scrandle.com/media/o/Fi07wKtXgAMNamO.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round7_2.webp"
+    },
+    {
+        "round": 8,
+        "caption": "2 inch sausage roll",
+        "price_text": "ENG \u2022 \u00a34.00",
+        "image_url": "https://scrandle.com/media/o/GYEXgEWWgAAy0DM.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round8_1.webp"
+    },
+    {
+        "round": 8,
+        "caption": "Pizza slice",
+        "price_text": "USA \u2022 \u00a34.45",
+        "image_url": "https://scrandle.com/media/o/9ce62125f8137a1501c50e86082bfcba.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round8_2.webp"
+    },
+    {
+        "round": 9,
+        "caption": "Greek pita wrap",
+        "price_text": "BEL \u2022 \u00a37.30",
+        "image_url": "https://scrandle.com/media/o/GizKVCUXMAAbqcR.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round9_1.webp"
+    },
+    {
+        "round": 9,
+        "caption": "Rocky mountain oysters",
+        "price_text": "USA \u2022 \u00a39.60",
+        "image_url": "https://scrandle.com/media/o/ca70bd6175d259a767b5dd3c23489bd6.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round9_2.webp"
+    },
+    {
+        "round": 10,
+        "caption": "Hot dog",
+        "price_text": "IOM \u2022 \u00a34.50",
+        "image_url": "https://scrandle.com/media/o/GS7uJ0eW8AA9KiT.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round10_1.webp"
+    },
+    {
+        "round": 10,
+        "caption": "Jambalaya",
+        "price_text": "USA \u2022 \u00a310.50",
+        "image_url": "https://scrandle.com/media/o/IMG_4266.webp",
+        "local_img_path": "data\\scrandle_images\\2026-06-02_round10_2.webp"
+    }
+]
